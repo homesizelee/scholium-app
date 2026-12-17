@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#141517" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="SCHOLIUM" />
+  <title>SCHOLIUM — Deutsch · 한국어 Academic Reading Studio</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Desktop Left Sidebar -->
+    <aside class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-mark">
+          <img src="./icons/icon.svg" alt="" width="32" height="32" />
+          <div>
+            <div class="brand-title">SCHOLIUM</div>
+            <div class="brand-sub">Musicology · Humanities</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lang-switcher" role="group" aria-label="Target Language">
+        <button class="lang-btn" data-lang="de">
+          <span class="lang-dot dot-de"></span>Deutsch
+        </button>
+        <button class="lang-btn" data-lang="ko">
+          <span class="lang-dot dot-ko"></span>한국어
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-view="home">
+          <span class="nav-icon" aria-hidden="true">◈</span>
+          <span class="nav-label">ホーム <small>Overview</small></span>
+        </button>
+        <button class="nav-item" data-view="vocab">
+          <span class="nav-icon" aria-hidden="true">⊞</span>
+          <span class="nav-label">語彙・暗記 <small>Lexicon &amp; SRS</small></span>
+        </button>
+        <button class="nav-item" data-view="grammar">
+          <span class="nav-icon" aria-hidden="true">§</span>
+          <span class="nav-label">文法・活用 <small>Grammar Lab</small></span>
+        </button>
+        <button class="nav-item" data-view="reader">
+          <span class="nav-icon" aria-hidden="true">¶</span>
+          <span class="nav-label">論文読解 <small>Annotated Excerpts</small></span>
+        </button>
+        <button class="nav-item" data-view="import">
+          <span class="nav-icon" aria-hidden="true">✦</span>
+          <span class="nav-label">PDF自動拡張 <small>PDF → Module</small></span>
+        </button>
+        <button class="nav-item" data-view="settings">
+          <span class="nav-icon" aria-hidden="true">⚙</span>
+          <span class="nav-label">設定・同期 <small>API &amp; Audio</small></span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="mini-stats" id="sidebarStats">
+          <div class="mini-stat">
+            <span class="mini-stat-val" id="statStreak">0</span>
+            <span class="mini-stat-lbl">日連続</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-val" id="statToday">0</span>
+            <span class="mini-stat-lbl">今日の学習</span>
+          </div>
+        </div>
+        <button class="theme-toggle-btn" id="themeToggleDesktop" title="テーマ切替 / Toggle Theme">
+          <span id="themeIconDesktop">☀</span>
+          <span id="themeLabelDesktop">Daylight Paper</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="main-shell">
+      <!-- Mobile / Top Header -->
+      <header class="top-header">
+        <div class="top-header-left">
+          <span class="mobile-brand">SCHOLIUM</span>
+          <span class="view-heading" id="viewHeading">ホーム · Overview</span>
+        </div>
+        <div class="top-header-right">
+          <div class="mobile-lang-pill" role="group" aria-label="Language Switch">
+            <button class="mobile-lang-btn" data-lang="de">DE</button>
+            <button class="mobile-lang-btn" data-lang="ko">KO</button>
+          </div>
+          <div class="exp-lang-pill" id="expLangToggle" role="group" aria-label="解説言語切替 / Explanation Language">
+            <button class="exp-lang-btn active" data-exp-lang="both" title="日本語と英語の両方を表示 / Show JA + EN">日+英</button>
+            <button class="exp-lang-btn" data-exp-lang="ja" title="日本語解説のみ表示 / Japanese Only">日</button>
+            <button class="exp-lang-btn" data-exp-lang="en" title="English explanations only">EN</button>
+          </div>
+          <button class="icon-btn" id="syncQuickBtn" title="クラウド同期 / Cloud Sync">↻ 同期</button>
+          <button class="icon-btn" id="speedQuickBtn" title="音声速度 / Audio Speed">0.85×</button>
+          <button class="icon-btn mobile-only" id="settingsQuickBtn" title="設定 / Settings" aria-label="設定">⚙</button>
+          <button class="icon-btn mobile-only" id="themeToggleMobile" title="テーマ切替" aria-label="テーマ切替">☀</button>
+        </div>
+      </header>
+
+      <!-- Scrollable View Container -->
+      <main class="view-container" id="viewContainer">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>モジュールを読み込んでいます… / Loading scholarly modules…</p>
+        </div>
+      </main>
+
+      <!-- Mobile Bottom Tab Bar -->
+      <nav class="mobile-tabbar" aria-label="Mobile Navigation">
+        <button class="tab-btn active" data-view="home">
+          <span class="tab-icon">◈</span>
+          <span class="tab-text">ホーム</span>
+        </button>
+        <button class="tab-btn" data-view="vocab">
+          <span class="tab-icon">⊞</span>
+          <span class="tab-text">語彙</span>
+        </button>
+        <button class="tab-btn" data-view="grammar">
+          <span class="tab-icon">§</span>
+          <span class="tab-text">文法</span>
+        </button>
+        <button class="tab-btn" data-view="reader">
+          <span class="tab-icon">¶</span>
+          <span class="tab-text">論文読解</span>
+        </button>
+        <button class="tab-btn" data-view="import">
+          <span class="tab-icon">✦</span>
+          <span class="tab-text">PDF拡張</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Modal Container (Add Vocab / Refresher Cheat Sheet) -->
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <div class="modal-card" id="modalCard" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

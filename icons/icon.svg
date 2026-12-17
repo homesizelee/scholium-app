@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#141517"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6b888"/>
+      <stop offset="100%" stop-color="#84bec7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="4"/>
+  <!-- Open book / musical staff motif -->
+  <path d="M118 168 C178 152, 226 160, 256 184 C286 160, 334 152, 394 168 L394 344 C334 328, 286 336, 256 360 C226 336, 178 328, 118 344 Z" fill="none" stroke="url(#accent)" stroke-width="14" stroke-linejoin="round"/>
+  <line x1="256" y1="184" x2="256" y2="360" stroke="url(#accent)" stroke-width="10"/>
+  <!-- DE / KO subtle letters -->
+  <text x="184" y="268" text-anchor="middle" fill="#d6b888" font-family="Georgia, serif" font-size="44" font-weight="700">DE</text>
+  <text x="328" y="268" text-anchor="middle" fill="#84bec7" font-family="Apple SD Gothic Neo, sans-serif" font-size="42" font-weight="700">한</text>
+  <!-- Bottom bar -->
+  <text x="256" y="420" text-anchor="middle" fill="#cfd8e6" font-family="Georgia, serif" font-size="34" letter-spacing="6" font-weight="600">SCHOLIUM</text>
+</svg>

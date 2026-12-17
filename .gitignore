@@ -1,0 +1,6 @@
+.DS_Store
+scripts/
+dist/
+build/
+*.pyc
+__pycache__/

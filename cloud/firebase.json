@@ -1,0 +1,21 @@
+{
+  "hosting": {
+    "public": "..",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "desktop/**",
+      "build/**",
+      "scripts/**",
+      "serve.py"
+    ],
+    "headers": [
+      {
+        "source": "**/*.@(json|js|css|html)",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-cache" }
+        ]
+      }
+    ]
+  }
+}
