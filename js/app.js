@@ -696,6 +696,49 @@ function buildSrsQueue() {
   state.srsFlipped = false;
 }
 
+function renderVocabExamples(v, { stopFlip = false } = {}) {
+  const sf = stopFlip ? 'data-stop-flip="1"' : '';
+  const extras = Array.isArray(v.extraExamples) ? v.extraExamples : [];
+  const total = (v.example ? 1 : 0) + extras.length;
+  const blocks = [];
+
+  if (v.example) {
+    blocks.push(`
+      <div class="vocab-example-box">
+        <div class="vocab-example-head">
+          <div style="min-width:0;flex:1;">
+            ${total > 1 ? `<div style="font-size:10.5px;font-weight:700;color:var(--text-muted);margin-bottom:3px;">例文 1 / ${total}</div>` : ''}
+            <span class="vocab-example-text">${esc(v.example)}</span>
+          </div>
+          <button class="speak-btn" data-speak="${esc(v.example)}" data-speak-lang="${v.language}" ${sf} title="例文を聴く">🔊</button>
+        </div>
+        ${renderBilingual(v.exampleJa, v.exampleEn, { muted: true, allowSplit: false })}
+      </div>
+    `);
+  }
+
+  extras.forEach((ex, i) => {
+    const num = (v.example ? 2 : 1) + i;
+    blocks.push(`
+      <div class="vocab-example-box" style="border-left:2px solid var(--amber);">
+        <div class="vocab-example-head">
+          <div style="min-width:0;flex:1;">
+            <div style="font-size:10.5px;font-weight:700;color:var(--amber);margin-bottom:3px;">✦ AI追加例文 ${num} / ${total}</div>
+            <span class="vocab-example-text">${esc(ex.example)}</span>
+          </div>
+          <div style="display:flex;gap:4px;flex-shrink:0;">
+            <button class="speak-btn" data-speak="${esc(ex.example)}" data-speak-lang="${v.language}" ${sf} title="追加例文を聴く">🔊</button>
+            <button class="icon-btn" data-del-extra-ex="${esc(v.id)}::${esc(ex.id)}" ${sf} title="この追加例文を削除" style="padding:3px 7px;font-size:11px;">×</button>
+          </div>
+        </div>
+        ${renderBilingual(ex.exampleJa, ex.exampleEn, { muted: true, allowSplit: false })}
+      </div>
+    `);
+  });
+
+  return blocks.join('');
+}
+
 function renderVocab() {
   const filtered = getFilteredVocab();
   const langPapers = state.papers.filter((p) => p.language === state.lang);
@@ -804,19 +847,10 @@ function renderVocab() {
                         ? renderBilingual(current.nuanceJa, current.nuanceEn, { muted: true })
                         : ''
                     }
-                    ${
-                      current.example
-                        ? `
-                          <div class="vocab-example-box">
-                            <div class="vocab-example-head">
-                              <span class="vocab-example-text">${esc(current.example)}</span>
-                              <button class="speak-btn" data-speak="${esc(current.example)}" data-speak-lang="${current.language}" data-stop-flip="1">🔊</button>
-                            </div>
-                            ${renderBilingual(current.exampleJa, current.exampleEn, { muted: true, allowSplit: false })}
-                          </div>
-                        `
-                        : ''
-                    }
+                    ${renderVocabExamples(current, { stopFlip: true })}
+                    <div style="display:flex;justify-content:flex-end;">
+                      <button class="btn btn-sm" data-ai-example="${esc(current.id)}" data-stop-flip="1" title="元の例文を残したまま別例文を追加">✦ 別例文を追加</button>
+                    </div>
                   </div>
                 `
             }
@@ -885,26 +919,14 @@ function renderVocab() {
                     ${renderBilingual(v.meaningJa, v.meaningEn, { allowSplit: false })}
                     ${v.nuanceJa || v.nuanceEn ? renderBilingual(v.nuanceJa, v.nuanceEn, { muted: true, allowSplit: false }) : ''}
 
-                    ${
-                      v.example
-                        ? `
-                          <div class="vocab-example-box">
-                            <div class="vocab-example-head">
-                              <span class="vocab-example-text">${esc(v.example)}</span>
-                              <button class="speak-btn" data-speak="${esc(v.example)}" data-speak-lang="${v.language}" title="例文を聴く">🔊</button>
-                            </div>
-                            ${renderBilingual(v.exampleJa, v.exampleEn, { muted: true, allowSplit: false })}
-                          </div>
-                        `
-                        : ''
-                    }
+                    ${renderVocabExamples(v)}
 
                     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:4px;">
                       <span style="font-size:11.5px;color:var(--text-muted);">
-                        ${['未学習', '学習中', '定着中', '習得済'][v.mastery || 0]}
+                        ${['未学習', '学習中', '定着中', '習得済'][v.mastery || 0]}${(v.extraExamples?.length || 0) > 0 ? ` · 例文${1 + v.extraExamples.length}件` : ''}
                       </span>
                       <div style="display:flex;gap:6px;">
-                        <button class="btn btn-sm" data-ai-example="${esc(v.id)}" title="APIで別例文を生成">✦ 別例文</button>
+                        <button class="btn btn-sm" data-ai-example="${esc(v.id)}" title="元の例文を残したままAPIで別例文を追加">✦ 別例文を追加</button>
                         ${v.sourceType !== 'seed' ? `<button class="btn btn-sm btn-danger" data-del-vocab="${esc(v.id)}">削除</button>` : ''}
                       </div>
                     </div>
@@ -2088,10 +2110,12 @@ function bindViewEvents() {
   document.querySelectorAll('[data-toggle-fav]').forEach((btn) => {
     btn.addEventListener('click', async (e) => {
       e.stopPropagation();
-      const card = state.vocab.find((v) => v.id === btn.dataset.toggleFav);
-      if (!card) return;
-      card.favorite = !card.favorite;
-      await saveVocabItem(card);
+      const idx = state.vocab.findIndex((v) => v.id === btn.dataset.toggleFav);
+      if (idx < 0) return;
+      const saved = await saveVocabItem({ ...state.vocab[idx], favorite: !state.vocab[idx].favorite });
+      state.vocab[idx] = saved;
+      const qIdx = state.srsQueue.findIndex((v) => v.id === saved.id);
+      if (qIdx >= 0) state.srsQueue[qIdx] = saved;
       scheduleAutoSync();
       render();
     });
@@ -2110,24 +2134,55 @@ function bindViewEvents() {
   });
 
   document.querySelectorAll('[data-ai-example]').forEach((btn) => {
-    btn.addEventListener('click', async () => {
-      const card = state.vocab.find((v) => v.id === btn.dataset.aiExample);
-      if (!card) return;
+    btn.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const idx = state.vocab.findIndex((v) => v.id === btn.dataset.aiExample);
+      if (idx < 0) return;
+      const card = state.vocab[idx];
       btn.disabled = true;
       btn.textContent = '生成中…';
       try {
         const res = await generateExtraExample({ settings: state.settings, card });
-        card.example = res.example;
-        card.exampleJa = res.exampleJa;
-        card.exampleEn = res.exampleEn;
-        await saveVocabItem(card);
-        showToast('新しい学術例文を生成しました');
+        const newEx = {
+          id: `ex_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+          example: (res.example || '').trim(),
+          exampleJa: (res.exampleJa || '').trim(),
+          exampleEn: (res.exampleEn || '').trim(),
+          createdAt: Date.now()
+        };
+        if (!newEx.example) throw new Error('生成された例文が空でした');
+        const nextExtras = [...(card.extraExamples || []), newEx];
+        const saved = await saveVocabItem({ ...card, extraExamples: nextExtras });
+        state.vocab[idx] = saved;
+        const qIdx = state.srsQueue.findIndex((v) => v.id === saved.id);
+        if (qIdx >= 0) state.srsQueue[qIdx] = saved;
+        showToast(`新しい学術例文を追加しました（計${(saved.example ? 1 : 0) + saved.extraExamples.length}件・自動同期）`);
+        scheduleAutoSync();
         render();
       } catch (err) {
         showToast(err.message, 4000);
         btn.disabled = false;
-        btn.textContent = '✦ 別例文';
+        btn.textContent = '✦ 別例文を追加';
       }
+    });
+  });
+
+  document.querySelectorAll('[data-del-extra-ex]').forEach((btn) => {
+    btn.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const [vocabId, exId] = String(btn.dataset.delExtraEx || '').split('::');
+      const idx = state.vocab.findIndex((v) => v.id === vocabId);
+      if (idx < 0 || !exId) return;
+      const card = state.vocab[idx];
+      const nextExtras = (card.extraExamples || []).filter((ex) => ex.id !== exId);
+      const saved = await saveVocabItem({ ...card, extraExamples: nextExtras });
+      state.vocab[idx] = saved;
+      const qIdx = state.srsQueue.findIndex((v) => v.id === saved.id);
+      if (qIdx >= 0) state.srsQueue[qIdx] = saved;
+      recordTombstone(exId);
+      showToast('追加例文を削除しました');
+      scheduleAutoSync();
+      render();
     });
   });
 

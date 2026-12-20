@@ -71,7 +71,14 @@ export function buildLocalSyncSnapshot({ vocab, excerpts, grammar, papers, stats
   for (const v of vocab) {
     if (v.sourceType !== 'seed') {
       userVocab.push(v);
-    } else if (v.reps > 0 || v.mastery > 0 || v.favorite || v.lastReviewedAt > 0 || v.updatedAt > 0) {
+    } else if (
+      v.reps > 0 ||
+      v.mastery > 0 ||
+      v.favorite ||
+      v.lastReviewedAt > 0 ||
+      v.updatedAt > 0 ||
+      (Array.isArray(v.extraExamples) && v.extraExamples.length > 0)
+    ) {
       vocabProgress[v.id] = {
         mastery: v.mastery || 0,
         intervalDays: v.intervalDays || 0,
@@ -80,10 +87,8 @@ export function buildLocalSyncSnapshot({ vocab, excerpts, grammar, papers, stats
         nextReviewAt: v.nextReviewAt || 0,
         lastReviewedAt: v.lastReviewedAt || 0,
         favorite: Boolean(v.favorite),
-        example: v.example || '',
-        exampleJa: v.exampleJa || '',
-        exampleEn: v.exampleEn || '',
-        updatedAt: v.updatedAt || v.lastReviewedAt || 0
+        extraExamples: Array.isArray(v.extraExamples) ? v.extraExamples : [],
+        updatedAt: v.updatedAt || v.lastReviewedAt || Date.now()
       };
     }
   }
@@ -133,6 +138,35 @@ export function buildLocalSyncSnapshot({ vocab, excerpts, grammar, papers, stats
   };
 }
 
+function mergeExtraExamples(localList, remoteList, tombstones, baseExample = '') {
+  const byKey = new Map();
+  const normBase = (baseExample || '').trim().toLowerCase();
+  const addList = (arr) => {
+    for (const ex of arr || []) {
+      if (!ex || !(ex.example || '').trim()) continue;
+      const id = ex.id || `ex_${ex.createdAt || 0}_${(ex.example || '').slice(0, 20)}`;
+      const delAt = tombstones?.[id] || 0;
+      const cAt = ex.createdAt || 0;
+      if (delAt > cAt) continue;
+      const normText = ex.example.trim().toLowerCase();
+      if (normBase && normText === normBase) continue;
+      const dedupeKey = normText;
+      if (!byKey.has(dedupeKey)) {
+        byKey.set(dedupeKey, {
+          id,
+          example: ex.example.trim(),
+          exampleJa: (ex.exampleJa || '').trim(),
+          exampleEn: (ex.exampleEn || '').trim(),
+          createdAt: cAt || Date.now()
+        });
+      }
+    }
+  };
+  addList(localList);
+  addList(remoteList);
+  return Array.from(byKey.values()).sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+}
+
 function mergeSrsFields(a, b) {
   const aTime = a.lastReviewedAt || 0;
   const bTime = b.lastReviewedAt || 0;
@@ -173,6 +207,7 @@ function mergeUserCollection(localList, remoteList, tombstones, isVocab = false)
       const base = rMod > lMod ? { ...existing, ...r } : { ...r, ...existing };
       if (isVocab) {
         Object.assign(base, mergeSrsFields(existing, r));
+        base.extraExamples = mergeExtraExamples(existing.extraExamples, r.extraExamples, tombstones, base.example);
       }
       base.updatedAt = Math.max(lMod, rMod);
       map.set(r.id, base);
@@ -203,16 +238,30 @@ export function mergeSyncIntoLocalState(localState, remoteSnap) {
     const rp = r.vocabProgress?.[v.id];
     if (!rp) return v;
     const srs = mergeSrsFields(v, rp);
+    // Also rescue any legacy remote custom `rp.example` into extraExamples without overwriting seed `v.example`
+    const remoteExtras = Array.isArray(rp.extraExamples) ? [...rp.extraExamples] : [];
+    const rpEx = (rp.example || '').trim();
+    if (rpEx && rpEx !== (v.example || '').trim()) {
+      remoteExtras.push({
+        id: `ex_legacy_${v.id}_${rp.updatedAt || 0}`,
+        example: rpEx,
+        exampleJa: (rp.exampleJa || '').trim(),
+        exampleEn: (rp.exampleEn || '').trim(),
+        createdAt: rp.updatedAt || Date.now()
+      });
+    }
+    const mergedExtras = mergeExtraExamples(v.extraExamples, remoteExtras, mergedTombstones, v.example);
+    const extrasChanged =
+      mergedExtras.length !== (v.extraExamples || []).length ||
+      mergedExtras.some((ex, i) => ex.id !== (v.extraExamples || [])[i]?.id);
     const rNewer = (rp.updatedAt || 0) > (v.updatedAt || 0);
-    if ((rp.lastReviewedAt || 0) > (v.lastReviewedAt || 0) || rNewer) {
+    if ((rp.lastReviewedAt || 0) > (v.lastReviewedAt || 0) || rNewer || extrasChanged) {
       progressUpdated += 1;
     }
     return {
       ...v,
       ...srs,
-      example: rNewer && rp.example ? rp.example : v.example,
-      exampleJa: rNewer && rp.exampleJa ? rp.exampleJa : v.exampleJa,
-      exampleEn: rNewer && rp.exampleEn ? rp.exampleEn : v.exampleEn
+      extraExamples: mergedExtras
     };
   });
 

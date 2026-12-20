@@ -7,7 +7,7 @@ const DB_VERSION = 1;
 const SETTINGS_KEY = 'scholium_settings_v1';
 const STATS_KEY = 'scholium_stats_v1';
 const SEED_VERSION_KEY = 'scholium_seed_version';
-const CURRENT_SEED_VERSION = '2026-12-20-v5.2-tts';
+const CURRENT_SEED_VERSION = '2026-12-20-v5.4-multiex';
 const SHUFFLE_KEY = 'scholium_shuffle_orders_v1';
 
 export const DEFAULT_SETTINGS = {
@@ -146,6 +146,17 @@ export function normalizeVocab(raw, idx = 0) {
     example: (raw.example || '').trim(),
     exampleJa: (raw.exampleJa || '').trim(),
     exampleEn: (raw.exampleEn || '').trim(),
+    extraExamples: Array.isArray(raw.extraExamples)
+      ? raw.extraExamples
+          .filter((ex) => ex && (ex.example || '').trim())
+          .map((ex, i) => ({
+            id: ex.id || `ex_${raw.id || 'v'}_${ex.createdAt || now}_${i}`,
+            example: (ex.example || '').trim(),
+            exampleJa: (ex.exampleJa || '').trim(),
+            exampleEn: (ex.exampleEn || '').trim(),
+            createdAt: typeof ex.createdAt === 'number' ? ex.createdAt : now
+          }))
+      : [],
     paperId: raw.paperId || '',
     sourceType: raw.sourceType || 'seed', // 'seed' | 'pdf' | 'manual'
     // SRS fields
@@ -304,9 +315,40 @@ export async function seedDatabase(preserveUserItems = false) {
     for (const item of seedList) map.set(item.id, item);
     for (const item of existingList) {
       if (item.sourceType !== 'seed' || map.has(item.id)) {
-        // Keep SRS progress & user-added items
+        // Keep SRS progress, extra AI examples, updatedAt & user-added items
         const base = map.get(item.id);
-        map.set(item.id, base ? { ...base, mastery: item.mastery, reps: item.reps, intervalDays: item.intervalDays, easeFactor: item.easeFactor, nextReviewAt: item.nextReviewAt, lastReviewedAt: item.lastReviewedAt, favorite: item.favorite, completed: item.completed, readCount: item.readCount, bookmarked: item.bookmarked } : item);
+        if (!base) {
+          map.set(item.id, item);
+        } else {
+          let extraExamples = Array.isArray(item.extraExamples) ? [...item.extraExamples] : [];
+          // Rescue legacy overwritten example from earlier versions into extraExamples!
+          const oldEx = (item.example || '').trim();
+          const baseEx = (base.example || '').trim();
+          if (oldEx && baseEx && oldEx !== baseEx && !extraExamples.some((e) => e.example === oldEx)) {
+            extraExamples.push({
+              id: `ex_rescued_${item.id}_${item.updatedAt || Date.now()}`,
+              example: oldEx,
+              exampleJa: (item.exampleJa || '').trim(),
+              exampleEn: (item.exampleEn || '').trim(),
+              createdAt: item.updatedAt || Date.now()
+            });
+          }
+          map.set(item.id, {
+            ...base,
+            mastery: item.mastery,
+            reps: item.reps,
+            intervalDays: item.intervalDays,
+            easeFactor: item.easeFactor,
+            nextReviewAt: item.nextReviewAt,
+            lastReviewedAt: item.lastReviewedAt,
+            favorite: item.favorite,
+            completed: item.completed,
+            readCount: item.readCount,
+            bookmarked: item.bookmarked,
+            ...(Array.isArray(base.extraExamples) || extraExamples.length ? { extraExamples } : {}),
+            updatedAt: item.updatedAt || item.lastReviewedAt || (extraExamples.length ? Date.now() : 0)
+          });
+        }
       }
     }
     return Array.from(map.values());

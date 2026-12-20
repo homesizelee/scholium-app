@@ -296,6 +296,8 @@ export async function generateExtraExample({ settings, card }) {
   "exampleJa": "自然な学術日本語訳",
   "exampleEn": "Accurate scholarly English translation"
 }`;
-  const userPrompt = `Word: ${card.term} (${card.reading || ''} ${card.hanja || ''})\nMeaning (JA): ${card.meaningJa}\nMeaning (EN): ${card.meaningEn}\nPrevious example to avoid repeating: ${card.example || 'none'}`;
+  const prevList = [card.example, ...(card.extraExamples || []).map((e) => e.example)].filter(Boolean);
+  const prevText = prevList.length ? prevList.map((s, i) => `${i + 1}. ${s}`).join('\n') : 'none';
+  const userPrompt = `Word: ${card.term} (${card.reading || ''} ${card.hanja || ''})\nMeaning (JA): ${card.meaningJa}\nMeaning (EN): ${card.meaningEn}\nExisting examples to avoid repeating (write a distinctly new context/sentence):\n${prevText}`;
   return await callLLM({ settings, systemPrompt, userPrompt, jsonMode: true });
 }
