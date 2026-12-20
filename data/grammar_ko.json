@@ -3342,9 +3342,2244 @@
       ]
     },
     {
-      "id": "grm_ko_03",
+      "id": "grm_ko_61",
       "language": "ko",
       "order": 23,
+      "level": "refresher",
+      "title": "띄어쓰기의 핵심 원리 — 조사는 붙이고, 의존명사는 띄운다",
+      "titleJa": "【基礎・命救い】分かち書き（띄어쓰기）の超入門ルール — 助詞はくっつけ、依存名詞は離す！",
+      "titleEn": "[Refresher] Korean Spacing (띄어쓰기) Made Simple: Attach Particles, Space Bound Nouns!",
+      "summaryJa": "韓国語の文章を開いて最初に驚くのが、英語のような「スペース（分かち書き＝띄어쓰기）」の存在です。日本語には分かち書きがないため、「どこで区切られているのか」「なぜここはくっついているのか」と戸惑いがちですが、実はこれこそ日本語話者にとって最強の読解ガイドになります！基本の鉄則はたった2つ。「助詞（은/는・이/가・을/를・에서など）は前の名詞にピタッとくっつける」「依存名詞（것・수・때・바・점など、前に修飾語が必要な名詞）は独立した単語なのでスペースで離す」。さらに単位や補助用言の境界も見えてくるため、このルールを知るだけで、ハングルの羅列が一瞬で「単語＋助詞」のきれいなブロックに見えてきます。",
+      "summaryEn": "One of the first things Japanese readers notice in Korean prose is English-like spacing—called 띄어쓰기 (ttuieosseugi). Far from being an obstacle, Korean spacing is actually a gift for reading academic texts, because it visually slices sentences into clean grammatical chunks. You only need two golden rules to understand 90% of spacing in papers: (1) Particles (조사 like 은/는, 이/가, 을/를, 의, 에서, 까지) ALWAYS attach directly to the preceding noun with no space, and (2) Bound nouns (의존명사 like 것, 수, 때, 바, 점, 때문, 뿐) are independent words, so they ALWAYS take a space after the preceding modifier. Master this distinction, and dense walls of Hangul immediately snap into crystal-clear units.",
+      "keyTipJa": "読解の超重要ワザ：スペースの直前が「은/는・이/가・을/를・에・에서・로・과・도・만」なら助詞なので、そこまでが1つの名詞句の終わり！逆に「할 수 있다」「본 바와 같이」「연구한 것」のように、連体形（-는/-(으)ㄴ/-(으)ㄹ）の直後にスペースがあって短い1文字が来ていたら、それは「依存名詞」のサインです。また `뿐/대로/만큼` は名詞の後ならくっつけ（음악뿐）、動詞の後なら離します（들을 뿐）。",
+      "keyTipEn": "Reading shortcut: whenever a chunk ends in a particle (은/는, 이/가, 을/를, 에, 에서, 으로, 도, 만), the space right after it marks the clean boundary of a noun phrase. Conversely, when a short 1-syllable word follows a space after a verb/adjective modifier (할 수, 본 바, 연구한 것), recognize it immediately as a bound noun. Watch out for dual-role words like 뿐, 대로, and 만큼: they attach to nouns (악보대로 'according to the score') but take a space after verb modifiers (들은 대로 'as heard').",
+      "tables": [
+        {
+          "titleJa": "分かち書きの5大ルール（くっつける vs 離す）",
+          "titleEn": "The 5 Core Rules of Korean Spacing (Attach vs. Space)",
+          "headers": [
+            "ルール分類",
+            "スペース",
+            "正しい表記",
+            "誤り・注意点",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            2
+          ],
+          "rows": [
+            [
+              "名詞 ＋ 助詞",
+              "くっつける",
+              "음악을 / 논문에서 / 작곡가까지",
+              "× 음악 을（助詞は離さない）",
+              "音楽を・論文で・作曲家まで / music (obj), in the paper, up to the composer"
+            ],
+            [
+              "連体形 ＋ 依存名詞",
+              "離す",
+              "할 수 있다 / 연구한 것 / 볼 때",
+              "× 할수있다（수・것・때は離す）",
+              "できる・研究したこと・見るとき / can do, what was studied, when seeing"
+            ],
+            [
+              "名詞 ＋ 単位名詞",
+              "原則離す",
+              "교향곡 한 곡 / 논문 세 편",
+              "数字付きは 3곡・제2악장 も許容",
+              "交響曲1曲・論文3編 / one symphony, three papers"
+            ],
+            [
+              "本用言 ＋ 補助用言",
+              "原則離す",
+              "읽어 보다 / 연구하고 있다",
+              "場合により 읽어보다 も許容",
+              "読んでみる・研究している / try reading, is researching"
+            ],
+            [
+              "固有語複合語・専門用語",
+              "くっつける",
+              "서양음악사 / 음악미학 / 협주곡",
+              "専門用語はひとまとまりで表記可",
+              "西洋音楽史・音楽美学・協奏曲 / Western music history, music aesthetics, concerto"
+            ],
+            [
+              "接続語・副詞句",
+              "単語ごとに離す",
+              "그 뿐만 아니라 → 그뿐만 아니라",
+              "뿐は代名詞 그 の後ろなので助詞扱い",
+              "それだけでなく / not only that"
+            ]
+          ]
+        },
+        {
+          "titleJa": "要注意！「名詞の後ろ（くっつける）」vs「用言の後ろ（離す）」で意味が変わる語",
+          "titleEn": "Tricky Pairs: Attached After Nouns (Particle) vs. Spaced After Verbs (Bound Noun)",
+          "headers": [
+            "キーワード",
+            "名詞＋くっつける（助詞）",
+            "連体形＋離す（依存名詞）",
+            "見分けのコツ",
+            "意味比較 (JA / EN)"
+          ],
+          "speakCols": [
+            1,
+            2
+          ],
+          "rows": [
+            [
+              "뿐（〜だけ）",
+              "악보뿐이다",
+              "연주할 뿐이다",
+              "前が名詞→密着 / 前が-ㄹ→離す",
+              "楽譜だけだ vs 演奏するだけだ / only the score vs. merely plays"
+            ],
+            [
+              "대로（〜の通り）",
+              "전통대로",
+              "들은 대로",
+              "前が名詞→密着 / 前が-은→離す",
+              "伝統通りに vs 聴いた通りに / according to tradition vs. as heard"
+            ],
+            [
+              "만큼（〜ほど）",
+              "기대만큼",
+              "노력한 만큼",
+              "前が名詞→密着 / 前が-은→離す",
+              "期待ほど vs 努力したほど / as much as expected vs. as much as one strove"
+            ],
+            [
+              "만（〜だけ／〜ぶり）",
+              "선율만 강조하다",
+              "십 년 만에 초연하다",
+              "限定「だけ」は密着 / 時間経過は離す",
+              "旋律だけ強調 vs 10年ぶりに初演 / only melody vs. premiered after 10 years"
+            ],
+            [
+              "지（疑問語尾 vs 時間）",
+              "무엇인지 알다",
+              "작곡한 지 오래되다",
+              "語尾 -는지 は密着 / 経過の 지 は離す",
+              "何か分かる vs 作曲してから久しい / know what it is vs. long since composing"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "이 악보를 자세히 살펴보면 작곡가가 의도한 바를 정확히 파악할 수 있다.",
+          "highlight": "악보를 / 의도한 바를 / 파악할 수 있다",
+          "ja": "この楽譜を詳しく見てみると、作曲家が意図したところを正確に把握することができる。（助詞 -를 は密着、依存名詞 바・수 は前と離す！）",
+          "en": "If we examine this score closely, we can accurately grasp what the composer intended."
+        },
+        {
+          "text": "당대 비평가들은 기존 형식대로 작곡할 뿐 새로운 어법을 수용하지 않았다.",
+          "highlight": "형식대로 / 작곡할 뿐",
+          "ja": "当時の批評家たちは既存の形式通りに作曲するだけで、新しい語法を受容しなかった。（名詞＋대로 は密着、連体形＋뿐 はスペース！）",
+          "en": "Contemporary critics merely composed according to existing forms and did not accept new idioms."
+        },
+        {
+          "text": "그는 유학에서 돌아온 지 삼 년 만에 교향곡 두 곡을 완성했다.",
+          "highlight": "돌아온 지 / 삼 년 만에 / 두 곡을",
+          "ja": "彼は留学から戻ってから3年ぶりに交響曲2曲を完成させた。（経過の 지・만、単位の 년・곡 はすべて独立してスペースが入る！）",
+          "en": "Three years after returning from studying abroad, he completed two symphonies."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "次の文で、分かち書き（띄어쓰기）が文法的に正しいものはどれですか？",
+          "promptEn": "Which of the following sentences uses grammatically correct Korean spacing?",
+          "targetText": "음악사를 이해할 수 있다.",
+          "options": [
+            {
+              "labelJa": "음악사를 이해할 수 있다.",
+              "labelEn": "음악사를 이해할 수 있다. (particle attached, bound noun 수 spaced)",
+              "correct": true
+            },
+            {
+              "labelJa": "음악사 를 이해 할수 있다.",
+              "labelEn": "음악사 를 이해 할수 있다. (particle spaced, 수 attached)",
+              "correct": false
+            },
+            {
+              "labelJa": "음악사를이해할 수있다.",
+              "labelEn": "음악사를이해할 수있다. (missing spaces between words)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！助詞「를」は前の名詞「음악사」にピタッとくっつけ（음악사를）、依存名詞「수」は独立した名詞なので前後をスペースで離します（이해할 수 있다）。",
+          "feedbackEn": "Correct! The object particle 를 attaches directly to 음악사 (음악사를), while the bound noun 수 is spaced as an independent word (이해할 수 있다)."
+        },
+        {
+          "promptJa": "「악보대로（楽譜通りに）」と「들은 대로（聴いた通りに）」でスペースの有無が違う理由はどれですか？",
+          "promptEn": "Why is '악보대로' written together while '들은 대로' has a space?",
+          "targetText": "악보대로 연주했다 / 들은 대로 기록했다",
+          "options": [
+            {
+              "labelJa": "長い単語は離し、短い単語はくっつけるから",
+              "labelEn": "Longer words are spaced while shorter words are attached",
+              "correct": false
+            },
+            {
+              "labelJa": "名詞の後ろの 대로 は助詞（密着）、動詞連体形の後ろの 대로 は依存名詞（離す）だから",
+              "labelEn": "After a noun, 대로 is a particle (attached); after a verb modifier, 대로 is a bound noun (spaced)",
+              "correct": true
+            },
+            {
+              "labelJa": "過去形の前だけスペースを入れる特別ルールだから",
+              "labelEn": "A special rule requires a space only after past tense forms",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！대로・뿐・만큼 は「名詞の後ろでは助詞（くっつける）」「用言の連体形の後ろでは依存名詞（離す）」という美しい対称ルールを持っています。",
+          "feedbackEn": "Correct! Words like 대로, 뿐, and 만큼 act as particles after nouns (attached: 악보대로) and as bound nouns after modifiers (spaced: 들은 대로)."
+        },
+        {
+          "promptJa": "「音楽の研究をする際に（〜するときに）」を正しい分かち書きで書いたものはどれですか？",
+          "promptEn": "Which option shows the correct spacing for 'when researching music'?",
+          "targetText": "음악을 연구할 때",
+          "options": [
+            {
+              "labelJa": "음악 을 연구 할때",
+              "labelEn": "음악 을 연구 할때",
+              "correct": false
+            },
+            {
+              "labelJa": "음악을 연구할때",
+              "labelEn": "음악을 연구할때",
+              "correct": false
+            },
+            {
+              "labelJa": "음악을 연구할 때",
+              "labelEn": "음악을 연구할 때",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！助詞「을」はくっつけて「음악을」、依存名詞「때（とき）」は動詞連体形「연구할」から離して「연구할 때」と書くのが標準です。",
+          "feedbackEn": "Correct! Attach the particle 을 (음악을) and place a space before the bound noun 때 (연구할 때)."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_62",
+      "language": "ko",
+      "order": 24,
+      "level": "refresher",
+      "title": "관형격 조사 '의'의 3가지 발음과 학술문에서의 생략 원리",
+      "titleJa": "【基礎・命救い】「の（의）」の3通りの発音と省略ルール（なぜ論文では「의」が消えたり [에] と読むのか）",
+      "titleEn": "[Refresher] Three Pronunciations & Omission Rules of \"의\" (of) in Academic Korean",
+      "summaryJa": "韓国語を学び直すと、たった1文字の「의」に何度も驚かされます。まず発音が1つではなく、場所と役割によって「[의]（語頭）・[이]（語中や子音付き）・[에]（助詞の『〜の』）」と3通りに変化します！学会発表や音声を聞いて「음악의」が「으마게（ウマゲ）」に聞こえるのは、まさにこのルールのためです。さらに論文を読むと、日本語なら必ず「の」が入るはずの箇所（韓国の音楽、ベートーヴェンの交響曲など）で「의」がバッサリ省略され、名詞がスペースでズラリと並びます。逆に「의」が残されている箇所は意味上の大切な区切り目です。この「発音3ルール」と「省略の感覚」を押さえると、リスニングも読解も一気にネイティブの感覚に近づきます。",
+      "summaryEn": "Few single syllables puzzle returning learners as much as 의. First, its pronunciation shifts in three predictable ways depending on position and grammar: [ɰi] at the start of a word (의미 'meaning'), [i] inside a word or with an initial consonant (주의 [주이] '-ism', 희망 [히망] 'hope'), and [e] when functioning as the possessive particle 'of' (음악의 [으마게]). Second, academic Korean aggressively omits 의 where Japanese always keeps の: instead of chaining three or four 의s in a row, Korean stacks nouns with spaces (한국 전통 음악 'Korean traditional music') and saves a single 의 for the final key link. Understanding both pronunciation and omission unlocks smooth listening and reading.",
+      "keyTipJa": "論文リーディングの重要チェック：①名詞がスペースで連続していたら（例：`19세기 독일 낭만주의 음악`）、頭の中で日本語の「の」を補って左から訳す！②文中で「의」がわざわざ書かれていたら、そこが「所有・主体・対象」の重要な区切り目（例：`음악의 미학적 가치`）。③音声を聞くとき `[에]` と聞こえても、場所の「에」か所有の「의」かを後ろが名詞か動詞かで見分けましょう！",
+      "keyTipEn": "Quick reading & listening checklist: (1) When nouns appear side by side with spaces (19세기 독일 음악), mentally supply 'of' or treat them as a compound modifier. (2) When 의 DOES appear in a paper, it signals a key structural link—often subject-like (작곡가의 의도 'the composer's intent') or object-like (작품의 분석 'analysis of the work'). (3) When listening, if you hear [e] right before another noun, it is almost certainly the particle 의 rather than the location marker 에.",
+      "tables": [
+        {
+          "titleJa": "「의」の3通りの発音ルール完全マップ",
+          "titleEn": "Complete Map of the Three Pronunciations of 의",
+          "headers": [
+            "位置・役割",
+            "標準・自然発音",
+            "学術・音楽学の例",
+            "実際の発音",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            2
+          ],
+          "rows": [
+            [
+              "① 語頭の「의」（子音なし）",
+              "[의]（そのまま）",
+              "의미 / 의도 / 의식",
+              "[의미] / [의도] / [의식]",
+              "意味・意図・意識 / meaning, intention, consciousness"
+            ],
+            [
+              "② 語中（2音節以降）の「의」",
+              "[이]（[의]も許容）",
+              "낭만주의 / 논의 / 의의",
+              "[낭만주이] / [노니] / [의이]",
+              "ロマン主義・議論・意義 / Romanticism, discussion, significance"
+            ],
+            [
+              "③ 子音＋ㅢ（희/늬 など）",
+              "必ず [이]（例外なし）",
+              "희곡 / 유희 / 무늬",
+              "[히곡] / [유히] / [무니]",
+              "戯曲・遊戯・模様 / play/drama, playfulness, pattern"
+            ],
+            [
+              "④ 助詞の「의」（〜の）",
+              "[에]（[의]も許容）",
+              "음악의 / 베토벤의 / 연구의",
+              "[으마게] / [베토베네] / [연구에]",
+              "音楽の・ベートーヴェンの・研究の / of music, Beethoven's, of research"
+            ],
+            [
+              "⑤ 語頭＋助詞のコンボ！",
+              "前 [의]・後 [에]",
+              "의의의 발견",
+              "[의이에 발견]",
+              "意義の発見 / discovery of significance"
+            ]
+          ]
+        },
+        {
+          "titleJa": "論文での「의」省略パターン vs 明示パターン",
+          "titleEn": "When Academic Korean Omits 의 vs. Keeps 의",
+          "headers": [
+            "パターン",
+            "韓国語の自然な表現",
+            "「의」の扱い",
+            "日本語訳",
+            "英語訳"
+          ],
+          "speakCols": [
+            1
+          ],
+          "rows": [
+            [
+              "国名・時代＋名詞",
+              "한국 전통 음악 / 조선 시대",
+              "ほぼ必ず省略",
+              "韓国の伝統音楽／朝鮮の時代",
+              "Korean traditional music / Joseon era"
+            ],
+            [
+              "人名＋作品ジャンル",
+              "베토벤 교향곡 / 쇼팽 녹턴",
+              "省略がとても多い",
+              "ベートーヴェンの交響曲／ショパンのノクターン",
+              "Beethoven's symphony / Chopin's nocturne"
+            ],
+            [
+              "名詞の3〜4連打",
+              "19세기 독일 음악의 특징",
+              "最後の1か所だけ残す",
+              "19世紀ドイツ音楽の特徴",
+              "characteristics of 19th-century German music"
+            ],
+            [
+              "主体・所有を強調",
+              "작곡가의 의도 / 청중의 반응",
+              "明示する（の＝が）",
+              "作曲家の意図／聴衆の反応",
+              "the composer's intent / audience's reaction"
+            ],
+            [
+              "抽象名詞＋分析・変化",
+              "선율의 변화 / 형식의 해체",
+              "明示すると明快",
+              "旋律の変化／形式の解体",
+              "change of melody / deconstruction of form"
+            ],
+            [
+              "一人称の縮約形",
+              "나의 → 내 / 저의 → 제",
+              "融合して1文字化",
+              "私の（普通体／謙譲体）",
+              "my (plain / humble)"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "19세기 유럽 낭만주의 음악의 핵심 의의는 개인의 감정 표현에 있다.",
+          "highlight": "낭만주의[낭만주이] / 음악의[으마게] / 의의는[의이는] / 개인의[개이네]",
+          "ja": "19世紀ヨーロッパのロマン主義音楽の核心的意義は、個人の感情表現にある。（前の名詞群では「의」を省略し、핵심の前と개인の後だけに配置！）",
+          "en": "The core significance of 19th-century European Romantic music lies in the expression of individual emotion."
+        },
+        {
+          "text": "본 논문은 베토벤 후기 현악사중주의 형식적 특징과 작곡가의 의도를 탐구한다.",
+          "highlight": "베토벤 후기 현악사중주의 / 작곡가의 의도",
+          "ja": "本論文は、ベートーヴェン後期の弦楽四重奏曲の形式的特徴と作曲家の意図を探求する。",
+          "en": "This paper explores the formal characteristics of Beethoven's late string quartets and the composer's intentions."
+        },
+        {
+          "text": "오페라 부파는 희극적 유희와 당대 사회의 풍자를 결합한 장르이다.",
+          "highlight": "희극적[히극쩍] / 유희[유히] / 사회의[사훼에]",
+          "ja": "オペラ・ブッファは、喜劇的遊戯と当時の社会の風刺を結合したジャンルである。（子音＋ㅢの「희」は必ず [히]！）",
+          "en": "Opera buffa is a genre that combines comic playfulness with satire of contemporary society."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「민주주의（民主主義）」と「음악의（音楽の）」の自然な発音の組み合わせとして正しいのはどれですか？",
+          "promptEn": "Which pair shows the natural pronunciation of '민주주의' (democracy) and '음악의' (of music)?",
+          "targetText": "민주주의 사회와 음악의 역할",
+          "options": [
+            {
+              "labelJa": "[민주주에] / [으마기]",
+              "labelEn": "[min-ju-ju-e] / [eu-ma-gi]",
+              "correct": false
+            },
+            {
+              "labelJa": "[민주주이] / [으마게]",
+              "labelEn": "[min-ju-ju-i] / [eu-ma-ge]",
+              "correct": true
+            },
+            {
+              "labelJa": "[민주주의] / [으마그이]",
+              "labelEn": "[min-ju-ju-ui] / [eu-ma-geu-i]",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！語中（2音節以降）の「의」は [이]（민주주의→[민주주이]）、助詞「〜の」の「의」は [에]（음악의→[으마게]）と発音するのが現代韓国語の最も自然な音です。",
+          "feedbackEn": "Correct! Non-initial 의 inside a word naturally simplifies to [i] ([min-ju-ju-i]), while the possessive particle 의 is pronounced [e] ([eu-ma-ge])."
+        },
+        {
+          "promptJa": "子音＋ㅢを含む「희곡（戯曲）」や「희망（希望）」の「희」の正しい標準発音はどれですか？",
+          "promptEn": "What is the required standard pronunciation of '희' in words like '희곡' (drama) and '희망' (hope)?",
+          "targetText": "희곡과 음악의 결합",
+          "options": [
+            {
+              "labelJa": "必ず [히]（희곡 → [히곡], 희망 → [히망]）",
+              "labelEn": "Always [hi] (희곡 → [hi-gok], 희망 → [hi-mang])",
+              "correct": true
+            },
+            {
+              "labelJa": "必ず [헤]（희곡 → [헤곡], 희망 → [헤망]）",
+              "labelEn": "Always [he] (희곡 → [he-gok], 희망 → [he-mang])",
+              "correct": false
+            },
+            {
+              "labelJa": "必ず [흐이] と2拍に分ける",
+              "labelEn": "Always split into two syllables [heu-i]",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！初声に子音（ㅇ以外）がついた「ㅢ」は、例外なく単母音 [ㅣ] として発音されます（희망 [히망], 유희 [유히], 무늬 [무니]）。",
+          "feedbackEn": "Correct! Whenever ㅢ combines with any initial consonant (other than silent ㅇ), it is ALWAYS pronounced simply as [i]: 희곡 [hi-gok], 무늬 [mu-ni]."
+        },
+        {
+          "promptJa": "「韓国の伝統音楽の特徴」を、韓国語の学術論文として最も自然でスッキリした表現にしたものはどれですか？",
+          "promptEn": "Which phrasing is the most natural and idiomatic academic Korean for 'characteristics of Korean traditional music'?",
+          "targetText": "한국 전통 음악의 특징",
+          "options": [
+            {
+              "labelJa": "한국의 전통의 음악의 특징",
+              "labelEn": "한국의 전통의 음악의 특징 (repeating 의 three times)",
+              "correct": false
+            },
+            {
+              "labelJa": "한국의 전통 음악 특징",
+              "labelEn": "한국의 전통 음악 특징 (putting 의 only on the first noun)",
+              "correct": false
+            },
+            {
+              "labelJa": "한국 전통 음악의 특징",
+              "labelEn": "한국 전통 음악의 특징 (stacking modifiers and keeping 의 at the key link)",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！韓国語は「의」の連打を嫌います。「한국 전통 음악」のように密接な語はスペースで並べ、最後の中心名詞「특징」につなぐ1か所だけに「의」を置くのが論文の王道スタイルです！",
+          "feedbackEn": "Correct! Academic Korean avoids stacking 의 repeatedly. Combining '한국 전통 음악' with spaces and placing a single 의 before 특징 is crisp and natural."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_63",
+      "language": "ko",
+      "order": 25,
+      "level": "refresher",
+      "title": "필수 정도·빈도·시간 부사 (가장/매우/거의/전혀/이미/아직/여전히/비로소)",
+      "titleJa": "【基礎・命救い】基本の程度・頻度・時間副詞（가장 / 매우 / 거의 / 전혀 / 이미 / 아직 / 여전히 / 비로소）",
+      "titleEn": "[Refresher] Essential Degree, Frequency & Time Adverbs (가장 / 매우 / 거의 / 전혀 / 이미 / 아직 / 여전히 / 비로소)",
+      "summaryJa": "韓国語の論文や解説記事を読んでいて、名詞や動詞は漢字の知識で推測できても、「固有語の副詞」が抜けると筆者のニュアンスや時間軸が一気にぼやけてしまいます。「가장（最も）」「매우（非常に）」「거의（ほとんど）」「전혀（全く〜ない）」のような程度副詞と、「이미（すでに）」「아직（まだ）」「여전히（依然として）」「비로소（ようやく・初めて）」のような時間副詞は、文の主張の強さや歴史的変化のタイミングを決める超重要パーツです。特に「전혀」「결코」「아직」は文末の否定表現とセットで現れるため、文の前半で見つけた瞬間に「あ、最後に否定が来るな！」と予測できる読解の羅針盤になります。",
+      "summaryEn": "Even when Sino-Korean nouns let you guess a sentence's topic, missing native Korean adverbs blurs the author's tone, degree of emphasis, and historical timeline. Core degree adverbs like 가장 (most), 매우 (very), 거의 (almost), and 전혀 (not at all) calibrate the strength of a claim, while time adverbs like 이미 (already), 아직 (still/not yet), 여전히 (still/as before), and 비로소 (only then / for the first time) anchor historical developments in musicology prose. Better yet, negative-polarity adverbs like 전혀, 결코, and 아직 (with negation) forecast a negative predicate at the very end of the sentence, giving you a massive head start when reading long clauses.",
+      "keyTipJa": "一発で文末を予知する副詞チェック：①「전혀（全く）」「결코（決して）」「별로（あまり）」を見たら、文末はほぼ100%否定（-지 않다 / 없다 / 못하다）！②「아직（まだ）」は否定と組むと「まだ〜ない」、肯定と組むと「まだ〜している」。③歴史記述の黄金語「비로소（ようやく〜して初めて）」は「-어야 비로소 / -에야 비로소」の形で「ここで初めて転換点が起きた！」と強調するときに頻出します。",
+      "keyTipEn": "Forecasting checklist: (1) Whenever you spot 전혀 (not at all), 결코 (never/by no means), or 별로 (not particularly), expect a negative ending (-지 않다, 없다, 못하다) at the end of the clause. (2) Distinguish 아직 (still / not yet—often negative) from 여전히 (still, remaining unchanged as before—usually affirmative). (3) In music history, 비로소 ('only then / finally') frequently pairs with -(어)야 or -에야 to pinpoint an exact historical turning point.",
+      "tables": [
+        {
+          "titleJa": "超頻出・程度＆頻度副詞（論文の主張の強さを見抜く）",
+          "titleEn": "High-Frequency Degree & Frequency Adverbs",
+          "headers": [
+            "韓国語",
+            "日本語訳",
+            "英語訳",
+            "よく組む表現・注意点",
+            "学術ミニ用例"
+          ],
+          "speakCols": [
+            0,
+            4
+          ],
+          "rows": [
+            [
+              "가장",
+              "最も・一番",
+              "most",
+              "形容詞・動詞の前（話し言葉は 제일）",
+              "가장 중요한 작품（最も重要な作品）"
+            ],
+            [
+              "매우",
+              "非常に・とても",
+              "very / highly",
+              "書き言葉の標準（口語は 아주/너무）",
+              "매우 독창적인 양식（非常に独創的な様式）"
+            ],
+            [
+              "상당히 / 다소",
+              "相当に／多少・やや",
+              "considerably / somewhat",
+              "論文のトーン調整（強め vs 控えめ）",
+              "다소 보수적인 경향（やや保守的な傾向）"
+            ],
+            [
+              "거의",
+              "ほとんど・ほぼ",
+              "almost / nearly",
+              "肯定にも否定（거의 없다）にも使える",
+              "자료가 거의 남아 있지 않다（資料がほぼ残っていない）"
+            ],
+            [
+              "전혀",
+              "全く（〜ない）",
+              "(not) at all",
+              "必ず否定表現と呼応！",
+              "전혀 다른 해석（全く異なる解釈）／전혀 없다"
+            ],
+            [
+              "자주 / 흔히",
+              "よく・しばしば／広く",
+              "often / commonly",
+              "反復・一般的傾向を示す",
+              "자주 연주되는 레퍼토리（よく演奏されるレパートリー）"
+            ],
+            [
+              "항상 / 결코",
+              "常に／決して（〜ない）",
+              "always / never",
+              "결코 は必ず否定と呼応",
+              "결코 간과할 수 없다（決して見過ごせない）"
+            ]
+          ]
+        },
+        {
+          "titleJa": "歴史記述に必須！時間・転換点の副詞",
+          "titleEn": "Essential Time & Turning-Point Adverbs for Historical Prose",
+          "headers": [
+            "韓国語",
+            "日本語訳",
+            "英語訳",
+            "ニュアンス・呼応パターン",
+            "学術ミニ用例"
+          ],
+          "speakCols": [
+            0,
+            4
+          ],
+          "rows": [
+            [
+              "이미",
+              "すでに・もはや",
+              "already",
+              "完了済みの事実（書き言葉は 기왕/벌써 も）",
+              "이미 18세기에 확립되었다（すでに18世紀に確立された）"
+            ],
+            [
+              "아직",
+              "まだ（〜ない／〜ている）",
+              "still / (not) yet",
+              "未完了の否定（아직 없다）に超頻出",
+              "아직 충분히 연구되지 않았다（まだ十分研究されていない）"
+            ],
+            [
+              "여전히",
+              "依然として・今もなお",
+              "still / as ever",
+              "過去から現在まで状態が変わらない",
+              "오늘날에도 여전히 사랑받는다（今日もなお愛されている）"
+            ],
+            [
+              "비로소",
+              "ようやく・〜して初めて",
+              "only then / for the first time",
+              "-어야 / -에야 と組んで転換点を強調",
+              "20세기에 들어 비로소 주목받았다（20世紀に入りようやく注目された）"
+            ],
+            [
+              "점차 / 차츰",
+              "次第に・徐々に",
+              "gradually",
+              "歴史的な漸進的変化を表す",
+              "조성이 점차 해체되었다（調性が次第に解体された）"
+            ],
+            [
+              "마침내 / 결국",
+              "ついに／結局",
+              "finally / eventually",
+              "長い過程の到達点を示す",
+              "마침내 독자적 어법을 완성했다（ついに独自の語法を完成させた）"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "이 주제는 음악학계에서 매우 중요하지만, 아직 체계적인 연구가 거의 이루어지지 않았다.",
+          "highlight": "매우 / 아직 / 거의",
+          "ja": "このテーマは音楽学界において非常に重要だが、まだ体系的な研究がほとんど行われていない。",
+          "en": "Although this topic is highly important in musicology, systematic research has scarcely been conducted yet."
+        },
+        {
+          "text": "바흐의 마태 수난곡은 사후에 거의 잊혔다가, 1829년 멘델스존의 재연을 계기로 비로소 재평가되었다.",
+          "highlight": "거의 / 비로소",
+          "ja": "バッハの『マタイ受難曲』は没後にほとんど忘れられていたが、1829年のメンデルスゾーンによる再演を契機にようやく再評価された。",
+          "en": "Bach's St. Matthew Passion was nearly forgotten after his death, and was only re-evaluated following Mendelssohn's 1829 revival."
+        },
+        {
+          "text": "그의 작품은 초연 당시에는 전혀 이해받지 못했으나, 오늘날에는 가장 위대한 걸작으로 여전히 연주된다.",
+          "highlight": "전혀 / 가장 / 여전히",
+          "ja": "彼の作品は初演当時には全く理解されなかったが、今日では最も偉大な傑作として依然として演奏されている。",
+          "en": "His work was not understood at all at its premiere, yet today it is still performed as one of the greatest masterpieces."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「20世紀後半になってようやく（初めて）この資料が公開された」という歴史的転換点を表すのに最も適切な副詞はどれですか？",
+          "promptEn": "Which adverb best expresses the historical turning point 'only then / for the first time' in 'Only in the late 20th century was this source made public'?",
+          "targetText": "20세기 후반에 들어서야 (   ) 이 자료가 공개되었다.",
+          "options": [
+            {
+              "labelJa": "비로소（ようやく・初めて）",
+              "labelEn": "비로소 (only then / for the first time)",
+              "correct": true
+            },
+            {
+              "labelJa": "이미（すでに）",
+              "labelEn": "이미 (already)",
+              "correct": false
+            },
+            {
+              "labelJa": "여전히（依然として）",
+              "labelEn": "여전히 (still / as before)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！「-어야 / -에야 비로소」は「〜してようやく／〜になって初めて」を表す論文の超頻出コンビです。歴史上の重要な転換点を示すサインとして覚えておきましょう！",
+          "feedbackEn": "Correct! '-(어)야 / -에야 비로소' ('only after... / only then') is a staple expression in academic writing for highlighting a crucial historical turning point."
+        },
+        {
+          "promptJa": "文中に「전혀」や「결코」が出てきたとき、文末にはどのような述語が来ると予測できますか？",
+          "promptEn": "When you encounter '전혀' or '결코' inside a Korean sentence, what kind of ending should you expect at the end of the clause?",
+          "targetText": "두 양식의 관련성은 전혀 입증되지 않았다.",
+          "options": [
+            {
+              "labelJa": "必ず過去形（-았/었다）が来る",
+              "labelEn": "Always a past-tense verb",
+              "correct": false
+            },
+            {
+              "labelJa": "否定表現（-지 않다 / 없다 / 못하다 など）が来る",
+              "labelEn": "A negative predicate (-지 않다, 없다, 못하다, etc.)",
+              "correct": true
+            },
+            {
+              "labelJa": "必ず疑問文（-는가?）になる",
+              "labelEn": "Always a question ending (-는가?)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！전혀（全く〜ない）・결코（決して〜ない）・별로（あまり〜ない）は否定呼応副詞と呼ばれ、文末に否定表現を呼び込みます（例外的に 전혀 다르다「全く異なる」のように意味自体が否定的な語とも組みます）。",
+          "feedbackEn": "Correct! 전혀 ('not at all'), 결코 ('by no means'), and 별로 ('not particularly') are negative-polarity adverbs that pair with negative predicates (or inherently contrastive words like 다르다 'different')."
+        },
+        {
+          "promptJa": "「当時の録音は今なお（依然として）高い資料的価値を持つ」で空欄に入る最も自然な副詞はどれですか？",
+          "promptEn": "Which adverb best fits 'The recording from that era still (as ever) holds high archival value'?",
+          "targetText": "당시의 녹음은 오늘날에도 (   ) 높은 자료적 가치를 지닌다.",
+          "options": [
+            {
+              "labelJa": "전혀",
+              "labelEn": "전혀 (not at all)",
+              "correct": false
+            },
+            {
+              "labelJa": "거의",
+              "labelEn": "거의 (almost)",
+              "correct": false
+            },
+            {
+              "labelJa": "여전히",
+              "labelEn": "여전히 (still / as before)",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！「여전히」は「昔と変わらず今でもなお（依然として）」という意味で、肯定文で継続性を表すときに大活躍します。ちなみに「아직」も「まだ」ですが、否定文（아직 밝혀지지 않았다）で使う比率が非常に高いです。",
+          "feedbackEn": "Correct! 여전히 ('still / remaining unchanged') is ideal for affirmative statements showing continuity from the past to the present."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_64",
+      "language": "ko",
+      "order": 26,
+      "level": "refresher",
+      "title": "사람·작품·분야를 만드는 핵심 접미사 (-자/-가/-인/-기/-품/-집/-물/-계)",
+      "titleJa": "【基礎・命救い】「人・もの・作品・界」を作る基本接尾辞（-자 / -가 / -인 / -기 / -품 / -집 / -물 / -계）",
+      "titleEn": "[Refresher] Word-Building Suffixes for People, Works & Fields (-자 / -가 / -인 / -기 / -품 / -집 / -물 / -계)",
+      "summaryJa": "韓国語の学術用語は、実は日本語の漢字熟語とそっくりの「ブロック構造」でできています！単語の最後に1文字くっつく接尾辞（접미사）の意味を知っているだけで、初めて見るハングル語彙でも「あ、これは『人』だ」「これは『作品集』だ」「これは『業界・分野』だ」と一瞬でカテゴリを特定できます。特に音楽学・人文学の論文や辞典で毎日出会うのが、人を表す「-자（者）・-가（家）・-인（人）」、モノや作品・時代を表す「-기（器/機/期）・-품（品）・-집（集）・-물（物）」、そして分野を表す「-계（界）」の8大接尾辞です。辞書を引く回数も激減し、これらを頭に入れておくだけで、読解の語彙力が一気に何倍にも跳ね上がります！",
+      "summaryEn": "Korean academic vocabulary is built from modular Sino-Korean blocks almost identical to Japanese compounds. Just by recognizing the final 1-syllable suffix (접미사), you can instantly classify unfamiliar Hangul nouns—telling at a glance whether a word refers to a person, an instrument, a published collection, or an entire field. In musicology and the humanities, eight powerhouse suffixes appear on nearly every page: -자 (者), -가 (家), and -인 (人) for people; -기 (器/機/期), -품 (品), -집 (集), and -물 (物) for tools, works, anthologies, and artifacts; and -계 (界) for worlds or domains. Mastering these eight building blocks multiplies your sight-reading vocabulary overnight.",
+      "keyTipJa": "接尾辞の落とし穴チェック：①同じ「人」でも `-자（者）` は行為の主体（연구자・연주자・청자）、`-가（家）` は専門的芸術家・プロ（작곡가・비평가・성악가）、`-인（人）` は属性・出身（예술인・한국인・현대인）と綺麗に使い分けられます！② `-기` は漢字が複数あるので文脈で判定：`현악기`（器＝楽器）、`녹음기`（機＝機械）、`낭만기/후기`（期＝時代）、`전기`（記＝伝記）。後ろ1文字を見るクセをつけましょう！",
+      "keyTipEn": "Quick suffix distinctions: (1) Among 'person' suffixes, -자 (者) marks an actor/role (연구자 researcher, 연주자 performer), -가 (家) marks a specialist/artist (작곡가 composer, 비평가 critic), and -인 (人) marks identity or belonging (예술인 artist, 현대인 modern person). (2) Because -기 maps to multiple Hanja, use context to tell apart 器 (현악기 string instrument), 機 (녹음기 recorder), 期 (초기/후기 early/late period), and 記 (전기 biography).",
+      "tables": [
+        {
+          "titleJa": "「人」を作る接尾辞（-자 / -가 / -인 と仲間たち）",
+          "titleEn": "Person-Forming Suffixes (-자 / -가 / -인 & Friends)",
+          "headers": [
+            "接尾辞",
+            "対応漢字",
+            "ニュアンス",
+            "音楽学・人文学の頻出語",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            0,
+            3
+          ],
+          "rows": [
+            [
+              "-자",
+              "者",
+              "〜する人・役割の主体",
+              "연구자 / 연주자 / 청자 / 지휘자",
+              "研究者・演奏者・聴者・指揮者 / researcher, performer, listener, conductor"
+            ],
+            [
+              "-가",
+              "家",
+              "専門家・芸術家",
+              "작곡가 / 음악가 / 비평가 / 이론가",
+              "作曲家・音楽家・批評家・理論家 / composer, musician, critic, theorist"
+            ],
+            [
+              "-인",
+              "人",
+              "属性・国籍・時代の人",
+              "예술인 / 한국인 / 현대인 / 지식인",
+              "芸術人・韓国人・現代人・知識人 / artist, Korean, modern person, intellectual"
+            ],
+            [
+              "-원",
+              "員",
+              "組織・団体のメンバー",
+              "단원 / 연구원 / 회원",
+              "団員・研究員・会員 / ensemble member, fellow, member"
+            ],
+            [
+              "-객",
+              "客",
+              "訪れる人・鑑賞する客",
+              "관객 / 청중（衆）/ 방청객",
+              "観客・聴衆・傍聴客 / audience, listeners, studio audience"
+            ]
+          ]
+        },
+        {
+          "titleJa": "「もの・作品・書物・界」を作る接尾辞（-기 / -품 / -집 / -물 / -계）",
+          "titleEn": "Suffixes for Instruments, Works, Collections, Artifacts & Fields",
+          "headers": [
+            "接尾辞",
+            "対応漢字",
+            "カテゴリ",
+            "音楽学・人文学の頻出語",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            0,
+            3
+          ],
+          "rows": [
+            [
+              "-기",
+              "器 / 機 / 期 / 記",
+              "楽器・機械・時期・記録",
+              "현악기 / 축음기 / 후기 / 전기",
+              "弦楽器・蓄音機・後期・伝記 / string instrument, phonograph, late period, biography"
+            ],
+            [
+              "-품",
+              "品",
+              "作品・出来上がったもの",
+              "작품 / 소품 / 명품 / 유품",
+              "作品・小品・名品・遺品 / work, miniature piece, masterpiece, relic"
+            ],
+            [
+              "-집",
+              "集",
+              "作品集・論文集・全集",
+              "악보집 / 가곡집 / 논문집 / 전집",
+              "楽譜集・歌曲集・論文集・全集 / scorebook, songbook, collected papers, complete works"
+            ],
+            [
+              "-물",
+              "物",
+              "有形物・著作物・記録物",
+              "출판물 / 기록물 / 저작물 / 유물",
+              "出版物・記録物・著作物・遺物 / publication, archival record, copyrighted work, artifact"
+            ],
+            [
+              "-계",
+              "界 / 系",
+              "業界・分野／系統",
+              "음악계 / 학계 / 예술계 / 유럽계",
+              "音楽界・学界・芸術界・ヨーロッパ系 / music world, academia, art world, European lineage"
+            ],
+            [
+              "-학 / -론",
+              "学 / 論",
+              "学問分野／理論書",
+              "음악학 / 민족음악학 / 형식론",
+              "音楽学・民族音楽学・形式論 / musicology, ethnomusicology, theory of form"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "당대 음악계와 학계에서는 이 작곡가의 후기 작품을 담은 전집 출판물을 높이 평가했다.",
+          "highlight": "음악계 / 학계 / 작곡가 / 후기 / 작품 / 전집 / 출판물",
+          "ja": "当時の音楽界と学界では、この作曲家の後期作品を収めた全集出版物を高く評価した。",
+          "en": "Contemporary music circles and academia highly praised the complete-works publication containing this composer's late pieces."
+        },
+        {
+          "text": "연주자와 청자 사이의 소통은 현악기의 미세한 음색 변화와 비평가의 해석을 통해 더욱 깊어진다.",
+          "highlight": "연주자 / 청자 / 현악기 / 비평가",
+          "ja": "演奏者と聴者の間のコミュニケーションは、弦楽器の微細な音色変化と批評家の解釈を通じていっそう深まる。",
+          "en": "Communication between performer and listener deepens further through subtle timbral nuances of string instruments and critics' interpretations."
+        },
+        {
+          "text": "근대 예술인들은 축음기 녹음물과 가곡집을 활용하여 서양 음악을 대중에게 소개했다.",
+          "highlight": "예술인 / 축음기 / 녹음물 / 가곡집",
+          "ja": "近代の芸術人たちは、蓄音機の録音物と歌曲集を活用して西洋音楽を大衆に紹介した。",
+          "en": "Modern artists introduced Western music to the public by utilizing phonograph recordings and song collections."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「현악기（弦楽器）」「축음기（蓄音機）」「초기（初期）」の語末にある「-기」の組み合わせとして正しいのはどれですか？",
+          "promptEn": "What are the respective Hanja meanings of '-기' in 현악기, 축음기, and 초기?",
+          "targetText": "초기 현악기와 축음기 녹음",
+          "options": [
+            {
+              "labelJa": "記（記録）・期（時代）・器（楽器）",
+              "labelEn": "record / period / instrument",
+              "correct": false
+            },
+            {
+              "labelJa": "器（楽器）・機（機械）・期（時代）",
+              "labelEn": "instrument (器) / machine (機) / period (期)",
+              "correct": true
+            },
+            {
+              "labelJa": "すべて同じ「機（機械）」",
+              "labelEn": "All three mean 'machine' (機)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！ハングルでは同じ「기」ですが、文脈から `현악기`（弦楽**器**）、`축음기`（蓄音**機**）、`초기`（初**期**）と一瞬で見分けられます。漢字語は日本語の知識がそのまま最強の武器になります！",
+          "feedbackEn": "Correct! Although written identically as 기 in Hangul, context immediately distinguishes 器 (현악기 string instrument), 機 (축음기 phonograph), and 期 (초기 early period)."
+        },
+        {
+          "promptJa": "「作曲家・音楽理論家・批評家」のように、芸術・知的分野の専門家を表す接尾辞はどれですか？",
+          "promptEn": "Which suffix forms specialist/artist nouns such as composer, music theorist, and critic?",
+          "targetText": "작곡( ) / 이론( ) / 비평( )",
+          "options": [
+            {
+              "labelJa": "-물（物）",
+              "labelEn": "-물 (thing/object)",
+              "correct": false
+            },
+            {
+              "labelJa": "-계（界）",
+              "labelEn": "-계 (world/domain)",
+              "correct": false
+            },
+            {
+              "labelJa": "-가（家）",
+              "labelEn": "-가 (家: specialist/artist)",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！日本語と同じく「家（-가）」をつけて `작곡가`（作曲家）、`이론가`（理論家）、`비평가`（批評家）、`성악가`（声楽家）を作ります。",
+          "feedbackEn": "Correct! Just like Japanese 家, Korean attaches -가 to form 작곡가 (composer), 이론가 (theorist), and 비평가 (critic)."
+        },
+        {
+          "promptJa": "「악보집（楽譜集）」と「출판물（出版物）」の接尾辞の意味として正しい組み合わせはどれですか？",
+          "promptEn": "What do the suffixes in '악보집' and '출판물' signify?",
+          "targetText": "희귀 악보집과 근대 출판물",
+          "options": [
+            {
+              "labelJa": "-집＝「集（まとめた本・作品集）」 / -물＝「物（有形物・印刷物）」",
+              "labelEn": "-집 = collection/anthology (集) / -물 = physical item/artifact (物)",
+              "correct": true
+            },
+            {
+              "labelJa": "-집＝「家（建物）」 / -물＝「水（液体）」",
+              "labelEn": "-집 = house / -물 = water",
+              "correct": false
+            },
+            {
+              "labelJa": "-집＝「執筆者」 / -물＝「音楽界」",
+              "labelEn": "-집 = author / -물 = music world",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！固有語の 집（家）・물（水）と見た目が同じなので要注意ですが、漢字語の後ろにつく接尾辞 `-집（集）` は「〜集（악보집・논문집・전집）」、`-물（物）` は「〜物（출판물・기록물・저작물）」を意味します！",
+          "feedbackEn": "Correct! Don't confuse them with native words 집 (house) and 물 (water): as Sino-Korean suffixes, -집 means 'collection' (集) and -물 means 'artifact/publication' (物)."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_65",
+      "language": "ko",
+      "order": 27,
+      "level": "refresher",
+      "title": "두음법칙의 원리 — 어두의 ㄹ·ㄴ이 변하는 규칙 (역사/이론/여자/노인)",
+      "titleJa": "【基礎・命救い】頭音法則（두음법칙）の秘密 — なぜ「李」が 이、「歴史」が 역사、「理論」が 이론 になるのか！",
+      "titleEn": "[Refresher] Initial Sound Rule (두음법칙): Why 李 → 이, 歴史 → 역사, and 理論 → 이론",
+      "summaryJa": "韓国語の漢字語を見ていて「なぜ『理論』は 리론 ではなく 이론？」「なぜ『論文』は 론문 ではなく 논문 なのに、『序論』は 서론 と ㄹ に戻るの？」と不思議に思ったことはありませんか？そのすべての謎を一発で解くカギが、韓国語の「頭音法則（두음법칙）」です！韓国語では伝統的に、単語のいちばん頭（語頭）で「ㄹ（r/l）」や「ㄴ（n）＋イ系母音」を発音するのを避ける性質があります。そのため語頭では「ㄹ→ㅇ または ㄴ」「ㄴ→ㅇ」に姿を変えますが、単語の2文字目以降に入ると本来の「ㄹ・ㄴ」が元気に復活するのです。これを知ると、バラバラに見えた漢字語が一気につながります！",
+      "summaryEn": "Have you ever wondered why 'theory' (理論) is spelled 이론 instead of 리론, why 'paper' (論文) is 논문 while 'introduction' (序論) switches back to 서론, or why the surname 李 is 이 (Lee/Yi)? The answer is one wonderfully systematic rule: 두음법칙 (the Initial Sound Rule). Standard South Korean avoids starting a Sino-Korean word with ㄹ (r/l) or with ㄴ before i/y-sounds. At the very beginning of a word, ㄹ drops before i/y-vowels (력사 → 역사 'history', 리론 → 이론 'theory') and turns into ㄴ before other vowels (로인 → 노인, 론문 → 논문), while ㄴ drops before i/y-vowels (녀성 → 여성 'woman'). Inside a compound word, however, the original ㄹ or ㄴ springs right back!",
+      "keyTipJa": "3つの鉄則と2つの例外：①語頭で「ㄹ＋이/야/여/요/유/예」→「ㅇ」（역사・이론・유행・예시）。②語頭で「ㄹ＋あとの母音」→「ㄴ」（논문・노동・낙원・낭만）。③語頭で「ㄴ＋이/야/여/요/유」→「ㅇ」（여성・연대）。ただし【例外1】西洋外来語には適用しない（리듬・라디오・로맨틱・레퀴엠）！また【例外2】北朝鮮の文献（조선어）では頭音法則を適用しないため `력사・리론・녀성・로동` と書かれます。研究資料を読むときに超役立ちます！",
+      "keyTipEn": "Three rules & two vital exceptions: (1) Initial ㄹ + i/y → silent ㅇ (역사, 이론, 예시). (2) Initial ㄹ + other vowels → ㄴ (논문, 노동, 낭만). (3) Initial ㄴ + i/y → silent ㅇ (여성, 연대). Crucial exceptions: [1] Western loanwords ignore this rule (리듬 rhythm, 레퀴엠 requiem, 로맨틱 romantic). [2] North Korean publications do NOT apply 두음법칙, so you will encounter 력사, 리론, 녀성, and 로동 in North Korean musicological archives—knowing this lets you read both effortlessly!",
+      "tables": [
+        {
+          "titleJa": "頭音法則の3パターン（語頭で変化 → 語中で元の姿に復活！）",
+          "titleEn": "The 3 Patterns of 두음법칙 (Changed Initially → Restored Word-Internally)",
+          "headers": [
+            "ルール",
+            "漢字（本来の音）",
+            "語頭の姿（変化後）",
+            "語中の姿（復活！）",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            2,
+            3
+          ],
+          "rows": [
+            [
+              "ㄹ＋이/야/여/요/유/예 → ㅇ",
+              "歴 (력)",
+              "역사（歴史）",
+              "경력 / 이력（経歴・履歴）",
+              "歴史 vs 経歴・履歴 / history vs. career"
+            ],
+            [
+              "ㄹ＋이/야/여/요/유/예 → ㅇ",
+              "理 (리)",
+              "이론（理論）",
+              "원리 / 논리（原理・論理）",
+              "理論 vs 原理・論理 / theory vs. principle, logic"
+            ],
+            [
+              "ㄹ＋이/야/여/요/유/예 → ㅇ",
+              "例 (례) / 流 (류)",
+              "예시 / 유행（例示・流行）",
+              "사례 / 주류（事例・主流）",
+              "例示・流行 vs 事例・主流 / example, trend vs. case, mainstream"
+            ],
+            [
+              "ㄹ＋その他母音 → ㄴ",
+              "論 (론)",
+              "논문 / 논의（論文・議論）",
+              "서론 / 결론 / 음악론",
+              "論文・議論 vs 序論・結論・音楽論 / paper vs. intro, conclusion"
+            ],
+            [
+              "ㄹ＋その他母音 → ㄴ",
+              "浪 (랑) / 労 (로)",
+              "낭만 / 노동（浪漫・労働）",
+              "방랑 / 근로（放浪・勤労）",
+              "ロマン・労働 vs 放浪・勤労 / Romanticism, labor vs. wandering"
+            ],
+            [
+              "ㄴ＋이/야/여/요/유 → ㅇ",
+              "女 (녀) / 年 (년)",
+              "여성 / 연대（女性・年代）",
+              "남녀 / 중년 / 2025년",
+              "女性・年代 vs 男女・中年・2025年 / woman, era vs. men & women, year"
+            ]
+          ]
+        },
+        {
+          "titleJa": "頭音法則の「例外」チェック（外来語・単位・人名・北朝鮮表記）",
+          "titleEn": "Exceptions to 두음법칙 (Loanwords, Counters, Names & North Korean Texts)",
+          "headers": [
+            "例外カテゴリ",
+            "表記例",
+            "なぜ変化しない？",
+            "対比する通常語",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            1,
+            3
+          ],
+          "rows": [
+            [
+              "西洋外来語（音楽用語）",
+              "리듬 / 레퀴엠 / 로맨틱",
+              "外来語は原音尊重で ㄹ 維持",
+              "낭만주의（浪漫主義：漢字語）",
+              "リズム・レクイエム・ロマンティック / rhythm, requiem, romantic"
+            ],
+            [
+              "西洋作曲家名",
+              "리스트 / 라벨 / 로시니",
+              "人名外来語も ㄹ をそのまま",
+              "이순신 / 이황（韓国姓の 李）",
+              "リスト・ラヴェル・ロッシーニ / Liszt, Ravel, Rossini"
+            ],
+            [
+              "依存名詞（単位の 年・里）",
+              "몇 년 / 10년 / 1920년대",
+              "数字等の後ろの単位は ㄴ 維持",
+              "연대 / 연간（年代・年間：語頭）",
+              "何年・10年・1920年代 / how many years, 1920s"
+            ],
+            [
+              "接頭辞の後ろの結合",
+              "신여성（新女性）/ 음악이론",
+              "独立単語感が強い複合語は頭音維持",
+              "남녀（男女：完全な1熟語）",
+              "新女性・音楽理論 / New Woman, music theory"
+            ],
+            [
+              "北朝鮮の文献（参考）",
+              "력사 / 리론 / 로동 / 녀성",
+              "北朝鮮規範は頭音法則なし",
+              "역사 / 이론 / 노동 / 여성（韓国）",
+              "歴史・理論・労働・女性 / history, theory, labor, woman"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "본 논문은 서양 음악 이론의 역사적 변천을 다양한 사례를 통해 고찰한다.",
+          "highlight": "논문 / 이론 / 역사적 / 사례",
+          "ja": "本論文は、西洋音楽理論の歴史的変遷を多様な事例を通じて考察する。（論→논、理→이、歴→역、一方 事例の 例 は語中なので 례 のまま！）",
+          "en": "This paper examines the historical transformation of Western music theory through diverse case studies."
+        },
+        {
+          "text": "19세기 낭만주의 시대의 여성 작곡가들은 주류 음악계의 편견 속에서 독자적 어법을 개척했다.",
+          "highlight": "낭만주의 / 여성 / 주류",
+          "ja": "19世紀ロマン主義時代の女性作曲家たちは、主流音楽界の偏見の中で独自の語法を開拓した。（浪→낭、女→여、一方 主流の 流 は語中なので 류！）",
+          "en": "Female composers of the 19th-century Romantic era pioneered their own musical idioms amid the prejudices of the mainstream music world."
+        },
+        {
+          "text": "서론에서 제기한 문제는 결론에 이르러 리스트의 교향시와 리듬 구조 분석으로 해소된다.",
+          "highlight": "서론 / 결론 / 리스트 / 리듬",
+          "ja": "序論で提起した問題は、結論に至ってリストの交響詩とリズム構造の分析によって解消される。（語中の 론 は ㄹ、外来語の 리스트・리듬 も ㄹ！）",
+          "en": "The problem raised in the introduction is resolved in the conclusion through an analysis of Liszt's symphonic poems and rhythmic structure."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "漢字の「論（本来の音：론）」が単語の頭と後ろに来るとき、正しい組み合わせはどれですか？",
+          "promptEn": "Which pair correctly shows the Hanja '論' (base sound 론) at the beginning vs. inside a word?",
+          "targetText": "논문의 서론과 결론",
+          "options": [
+            {
+              "labelJa": "론문（論文） / 서논（序論）",
+              "labelEn": "론문 / 서논",
+              "correct": false
+            },
+            {
+              "labelJa": "논문（論文） / 서론（序論）",
+              "labelEn": "논문 (initial ㄹ→ㄴ) / 서론 (medial ㄹ kept)",
+              "correct": true
+            },
+            {
+              "labelJa": "온문（論文） / 서온（序論）",
+              "labelEn": "온문 / 서온",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！語頭では「ㄹ＋ㅗ」が「ㄴ」に変わって `논문`（論文）・`논의`（議論）になりますが、2文字目以降では本来の「ㄹ」が復活して `서론`（序論）・`결론`（結論）・`음악론`（音楽論）になります。",
+          "feedbackEn": "Correct! Initially, ㄹ before ㅗ turns into ㄴ (논문, 논의), whereas word-internally the original ㄹ returns (서론, 결론, 음악론)."
+        },
+        {
+          "promptJa": "同じ「女（녀）」を含む熟語のうち、頭音法則が正しく適用されているペアはどれですか？",
+          "promptEn": "Which pair correctly applies the initial sound rule to the character 女 (base sound 녀)?",
+          "targetText": "여성 성악가와 남녀 혼성 합창",
+          "options": [
+            {
+              "labelJa": "여성（女性） / 남녀（男女）",
+              "labelEn": "여성 (initial ㄴ drops before ㅕ) / 남녀 (medial ㄴ kept)",
+              "correct": true
+            },
+            {
+              "labelJa": "녀성（女性） / 남여（男女）",
+              "labelEn": "녀성 / 남여",
+              "correct": false
+            },
+            {
+              "labelJa": "너성（女性） / 남녀（男女）",
+              "labelEn": "너성 / 남녀",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！語頭の「ㄴ＋여」は「ㅇ」に変わって `여성`（女性）・`여자`（女子）になりますが、熟語の後ろに入ると `남녀`（男女）・`소녀`（少女）のように本来の「녀」が現れます。",
+          "feedbackEn": "Correct! Word-initial ㄴ drops before ㅕ (여성, 여자), while word-internally it remains 녀 (남녀, 소녀)."
+        },
+        {
+          "promptJa": "「ロマン主義（浪漫主義）」と「ロマンティック（romantic）」の韓国語表記として正しいのはどれですか？",
+          "promptEn": "Which option correctly spells the Sino-Korean 'Romanticism' (浪漫主義) and the Western loanword 'romantic'?",
+          "targetText": "낭만주의 시대의 로맨틱한 선율",
+          "options": [
+            {
+              "labelJa": "랑만주의 / 노맨틱",
+              "labelEn": "랑만주의 / 노맨틱",
+              "correct": false
+            },
+            {
+              "labelJa": "낭만주의 / 노맨틱",
+              "labelEn": "낭만주의 / 노맨틱",
+              "correct": false
+            },
+            {
+              "labelJa": "낭만주의 / 로맨틱",
+              "labelEn": "낭만주의 (Sino-Korean: ㄹ→ㄴ) / 로맨틱 (loanword: ㄹ kept)",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！漢字語の「浪漫主義」には頭音法則が働くので `낭만주의`、一方英語由来の外来語「romantic」には頭音法則が働かないので `로맨틱` と書きます。この対比は音楽学で超頻出です！",
+          "feedbackEn": "Correct! Sino-Korean 浪漫主義 follows 두음법칙 (낭만주의), whereas the Western loanword 'romantic' preserves initial ㄹ (로맨틱)."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_66",
+      "language": "ko",
+      "order": 28,
+      "level": "refresher",
+      "title": "일본어 한자음으로 한국어 한자어를 예측하는 대응 법칙",
+      "titleJa": "【基礎・命救い】日本語の漢字音から韓国語ハングル音を予測する「漢字音対応チートシート」",
+      "titleEn": "[Refresher] Japanese-to-Korean Sino-Korean Sound Correspondence Cheat Sheet",
+      "summaryJa": "日本語話者が韓国語の学術論文を読むとき、実は最強の「裏ワザ」を持っています。韓国語の学術語彙の約70%は日本語と同じ漢字語であり、しかも両者の発音には古代中国語（中古音）に由来する驚くほど規則的な対応法則があるのです！たとえば日本語で「〜つ・〜ち」で終わる漢字（律・術・発・実・一）は、韓国語ではほぼ100%「ㄹパッチム（율・술・발・실・일）」になります。日本語の「〜く・〜き」は「ㄱパッチム（악・곡・학・식）」、長音の「〜う（こう・しょう・ちょう・えい）」は「ㅇパッチム（향・상・청・영）」に大変身！この法則を知るだけで、知らないハングルを頭の中で日本語の漢字に瞬時に逆変換できるようになります。",
+      "summaryEn": "As a Japanese speaker, you possess a hidden superpower for reading Korean academic prose: roughly 70% of Korean scholarly vocabulary shares the exact same Sino-Korean roots as Japanese—and their sounds follow remarkably predictable historical correspondences! Because Korean preserved Middle Chinese syllable-final consonants as batchim while Japanese expanded them into two morae, you can decode Hangul compounds on sight: Japanese -tsu/-chi endings map almost 100% to ㄹ batchim (旋律 선율, 芸術 예술, 発達 발달); Japanese -ku/-ki map to ㄱ batchim (音楽 음악, 形式 형식); and long -ō/-ei endings mostly map to ㅇ batchim (交響 교향, 影響 영향). Once you internalize this cheat sheet, unfamiliar Hangul words click instantly into recognizable Kanji.",
+      "keyTipJa": "未知のハングル漢字語を3秒で解読する手順：①まず語末のパッチムを見る！`ㄹ`→「つ/ち」（선율＝旋律、예술＝芸術）、`ㄱ`→「く/き」（형식＝形式、민족＝民族）、`ㅇ`→「長音う/い」（영향＝影響、정서＝情緒）、`ㅂ`→「う/つ（合・法・立・集）」（합창＝合唱、독립＝独立）。②次に語頭の子音を対応させ、日本語の漢字熟語を声に出して当てはめると驚くほど当たります！",
+      "keyTipEn": "Three-second Kanji decoding method: (1) Look at the batchim first! Final ㄹ screams Japanese -tsu/-chi (선율 旋律, 실증 実証); final ㄱ screams -ku/-ki (형식 形式, 악곡 楽曲); final ㅇ screams long vowels -ō/-ei (영향 影響, 상업 商業); final ㅂ points to -p roots like 合/法/立/集 (합창 合唱, 기법 技法). (2) Match the initial consonant, say the candidate Kanji compound aloud in Japanese, and watch the meaning snap right into focus!",
+      "tables": [
+        {
+          "titleJa": "語末パッチムの黄金対応ルール（ここを覚えるだけで語彙力3倍！）",
+          "titleEn": "Golden Batchim Correspondences (Japanese Ending ↔ Korean Batchim)",
+          "headers": [
+            "日本語の漢字音（末尾）",
+            "韓国語パッチム",
+            "対応する学術・音楽語例",
+            "漢字",
+            "英語訳"
+          ],
+          "speakCols": [
+            2
+          ],
+          "rows": [
+            [
+              "〜つ / 〜ち（律・術・発・実・質）",
+              "ㄹ（ほぼ100%！）",
+              "선율 / 예술 / 발달 / 실제 / 질서",
+              "旋律・芸術・発達・実際・秩序",
+              "melody, art, development, reality, order"
+            ],
+            [
+              "〜く / 〜き（楽・曲・学・式・族）",
+              "ㄱ（超規則的！）",
+              "음악 / 작곡 / 학술 / 형식 / 민족",
+              "音楽・作曲・学術・形式・民族",
+              "music, composition, scholarship, form, nation"
+            ],
+            [
+              "〜う / 〜い（長音：響・象・影・聴・声）",
+              "ㅇ（ng由来）",
+              "교향곡 / 상징 / 영향 / 청중 / 성악",
+              "交響曲・象徴・影響・聴衆・声楽",
+              "symphony, symbol, influence, audience, vocal music"
+            ],
+            [
+              "〜う / 〜つ（合・法・集・立・入・習）",
+              "ㅂ（もと-p音）",
+              "합창 / 기법 / 작품집 / 독립 / 연습",
+              "合唱・技法・作品集・独立・練習",
+              "chorus, technique, anthology, independence, practice"
+            ],
+            [
+              "〜ん（文・伝・変・論・漢）",
+              "ㄴ（n由来）",
+              "문학 / 전통 / 변화 / 이론 / 반주",
+              "文学・伝統・変化・理論・伴奏",
+              "literature, tradition, change, theory, accompaniment"
+            ],
+            [
+              "〜ん（音・心・感・談・鑑・範）",
+              "ㅁ（m由来）",
+              "음향 / 심리 / 감정 / 감상 / 규범",
+              "音響・心理・感情・鑑賞・規範",
+              "acoustics, psychology, emotion, appreciation, norm"
+            ]
+          ]
+        },
+        {
+          "titleJa": "語頭子音の対応マップ（日本語の五十音 → 韓国語ハングル子音）",
+          "titleEn": "Initial Consonant Map (Japanese Kana Rows ↔ Korean Consonants)",
+          "headers": [
+            "日本語の行",
+            "韓国語の主な子音",
+            "見分けのコツ",
+            "学術・音楽語例",
+            "漢字 (JA / EN)"
+          ],
+          "speakCols": [
+            3
+          ],
+          "rows": [
+            [
+              "か行（か〜こ）",
+              "ㄱ / ㅎ / ㅋ",
+              "学・和・形・響・韓は ㅎ！",
+              "가곡 / 교향곡 / 화성 / 형식 / 학문",
+              "歌曲・交響曲・和声・形式・学問 / song, symphony, harmony, form, learning"
+            ],
+            [
+              "さ行（さ〜そ）",
+              "ㅅ / ㅈ / ㅊ",
+              "作・創・初は ㅈ/ㅊ、西・思は ㅅ",
+              "서양 / 사상 / 작곡 / 창작 / 초연",
+              "西洋・思想・作曲・創作・初演 / West, thought, compose, creation, premiere"
+            ],
+            [
+              "た行（た〜と）",
+              "ㄷ / ㅌ / ㅈ / ㅊ",
+              "伝・調・聴は ㅈ/ㅊ、大・特は ㄷ/ㅌ",
+              "대중 / 특징 / 전통 / 조성 / 청중",
+              "大衆・特徴・伝統・調性・聴衆 / public, trait, tradition, tonality, audience"
+            ],
+            [
+              "は行（は〜ほ）",
+              "ㅂ / ㅍ",
+              "濁音「ば/び」も ㅂ/ㅍ に合流",
+              "발견 / 비평 / 변화 / 표현 / 풍부",
+              "発見・批評・変化・表現・豊富 / discovery, criticism, change, expression, rich"
+            ],
+            [
+              "ま行・な行",
+              "ㅁ / ㄴ（頭音注意）",
+              "語頭 ㄴ+이/여 は ㅇ に変化",
+              "민요 / 문학 / 내면 / 연대（年代）",
+              "民謡・文学・内面・年代 / folk song, literature, interiority, era"
+            ],
+            [
+              "ら行",
+              "ㄹ（語頭は ㄴ/ㅇ）",
+              "頭音法則で語頭のみ変身",
+              "원리 / 선율 / 이론（理論）/ 낭만（浪漫）",
+              "原理・旋律・理論・浪漫 / principle, melody, theory, Romantic"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "선율과 화성의 질서 있는 발달은 고전주의 기악 형식의 핵심 원리이다.",
+          "highlight": "선율(旋律) / 화성(和声) / 질서(秩序) / 발달(発達) / 기악(器楽) / 형식(形式)",
+          "ja": "旋律と和声の秩序ある発達は、古典主義器楽形式の核心原理である。（「つ・ち→ㄹ」「く・き→ㄱ」「長音→ㅇ」がすべて登場！）",
+          "en": "The orderly development of melody and harmony is a core principle of Classical instrumental form."
+        },
+        {
+          "text": "합창 기법의 독립적 전개는 르네상스 성악 음악의 음향적 풍부함을 극대화했다.",
+          "highlight": "합창(合唱) / 기법(技法) / 독립(独立) / 성악(声楽) / 음향(音響)",
+          "ja": "合唱技法の独立的展開は、ルネサンス声楽音楽の音響的豊富さを極大化した。（「合・法・立→ㅂパッチム」「音→ㅁパッチム」に注目！）",
+          "en": "The independent development of choral technique maximized the acoustic richness of Renaissance vocal music."
+        },
+        {
+          "text": "당대 청중의 심리적 감정과 민족적 정서가 작품집 곳곳에 상징적으로 투영되었다.",
+          "highlight": "청중(聴衆) / 심리(心理) / 감정(感情) / 민족(民族) / 작품집(作品集) / 상징(象徴)",
+          "ja": "当時の聴衆の心理的感情と民族的情緒が、作品集の随所に象徴的に投影された。",
+          "en": "The psychological emotions of contemporary audiences and national sentiment were symbolically projected throughout the anthology."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "漢字音対応ルールを使うと、未知の語「실증적（実証的）」や「일치（一致）」の語末パッチムが「ㄹ」になっている理由はどれですか？",
+          "promptEn": "According to the Sino-Korean sound correspondence rule, why do words like 실증 (empirical) and 일치 (agreement) have a ㄹ batchim?",
+          "targetText": "실증적 자료와 문헌 기록의 일치",
+          "options": [
+            {
+              "labelJa": "日本語で「〜つ・〜ち（実じつ・一いち）」と読む漢字は、韓国語でほぼ100%「ㄹパッチム」になるから",
+              "labelEn": "Characters ending in -tsu/-chi in Japanese (実, 一) map almost 100% to ㄹ batchim in Korean",
+              "correct": true
+            },
+            {
+              "labelJa": "日本語の「〜く・〜き」が「ㄹパッチム」になるから",
+              "labelEn": "Japanese -ku/-ki endings map to ㄹ batchim",
+              "correct": false
+            },
+            {
+              "labelJa": "韓国語の形容詞はすべて「ㄹパッチム」を持つから",
+              "labelEn": "All Korean adjectives require a ㄹ batchim",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！日本語の「つ・ち」＝韓国語の「ㄹパッチム」は最強の対応法則です。실（実）・일（一）・율（律）・술（術）・발（発）・달（達）・절（絶）など、すべてこの法則で一発解読できます！",
+          "feedbackEn": "Correct! Japanese -tsu/-chi ↔ Korean final ㄹ is one of the most reliable rules in East Asian linguistics (실 実, 일 一, 율 律, 술 術, 발 発)."
+        },
+        {
+          "promptJa": "漢字音対応ルールから推測して、「음향（音響）」「감정（感情）」「심리（心理）」の1文字目がすべて「ㅁパッチム」なのはなぜですか？",
+          "promptEn": "Why do the first syllables of 음향 (acoustics), 감정 (emotion), and 심리 (psychology) all end in ㅁ batchim?",
+          "targetText": "공연장의 음향과 청중의 심리",
+          "options": [
+            {
+              "labelJa": "日本語の長音（〜う）はすべて「ㅁパッチム」になるから",
+              "labelEn": "All Japanese long vowels become ㅁ batchim",
+              "correct": false
+            },
+            {
+              "labelJa": "日本語では「ん」に合流した漢字音のうち、もともと唇を閉じる「-m」で終わる漢字（音・感・心）だから",
+              "labelEn": "They come from historical -m endings (音, 感, 心), which merged into 'n' in Japanese but stay ㅁ in Korean",
+              "correct": true
+            },
+            {
+              "labelJa": "音楽用語だけ特別に「ㅁパッチム」を使うから",
+              "labelEn": "Music terms uniquely take ㅁ batchim",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！日本語は昔の「-n」と「-m」を両方「ん」にしてしまいましたが、韓国語は今も「ㄴ（文 문・伝 전）」と「ㅁ（音 음・心 심・感 감・鑑 감）」を綺麗に区別しています。",
+          "feedbackEn": "Correct! While Japanese merged historical -n and -m into 'n', Korean still preserves both ㄴ (문 文, 전 伝) and ㅁ (음 音, 심 心, 감 感)."
+        },
+        {
+          "promptJa": "音楽論文で「기법（技法）」「합창（合唱）」「도입（導入）」のように「ㅂパッチム」が現れたとき、日本語の漢字音ではどのような音に対応していることが多いですか？",
+          "promptEn": "When you see a ㅂ batchim in Sino-Korean terms like 기법 (技法), 합창 (合唱), and 도입 (導入), what Japanese endings do they typically match?",
+          "targetText": "새로운 화성 기법의 도입과 합창",
+          "options": [
+            {
+              "labelJa": "「〜く・〜き」（楽・曲・式）",
+              "labelEn": "-ku / -ki (楽, 曲, 式)",
+              "correct": false
+            },
+            {
+              "labelJa": "「〜ん」（文・論・心）",
+              "labelEn": "-n (文, 論, 心)",
+              "correct": false
+            },
+            {
+              "labelJa": "「〜う / 〜つ」（もとハ行の法ほう・合ごう・入にゅう・立りつ・集しゅうなど）",
+              "labelEn": "-u / -tsu from historical -p (法, 合, 入, 立, 集)",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！昔の日本語で「はふ（法）・がふ（合）・にふ（入）・しふ（集）」とハ行で書いていた漢字は、韓国語ではそのまま「ㅂパッチム（법・합・입・집）」として生き残っています！",
+          "feedbackEn": "Correct! Characters historically ending in -p (written with は/ふ in old Japanese kana: 法, 合, 入, 立, 集) retain their ㅂ batchim in Korean (법, 합, 입, 립, 집)."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_67",
+      "language": "ko",
+      "order": 29,
+      "level": "refresher",
+      "title": "희망·시도·의도의 기본 표현 (-고 싶다 / -고 싶어하다 / -어 보다 / -(으)려 하다)",
+      "titleJa": "【基礎・命救い】希望・試行・意図の超基本パターン（-고 싶다 / -고 싶어하다 / -어 보다 / -(으)려 하다）",
+      "titleEn": "[Refresher] Core Desire, Attempt & Intention Patterns (-고 싶다 / -고 싶어하다 / -어 보다 / -(으)려 하다)",
+      "summaryJa": "論文の序論で筆者が「本稿では〜を分析してみたい／〜しようとする」と述べたり、伝記や歴史記述で「作曲家は〜したがった／〜しようとした」と語るとき、必ず登場するのが希望・試行・意図の4大基本パターンです。「-고 싶다（〜したい）」「-고 싶어하다（〜したがる）」「-어 보다（〜してみる）」「-(으)려 하다（〜しようとする）」は初級文法でありながら、学術文章でも驚くほど頻繁に使われます。とくに素晴らしいのが、「私（1人称）は -고 싶다、彼（3人称）は -고 싶어하다」という人称の使い分けが、日本語の「したい／したがる」と100%同じロジックである点！日本語感覚をそのまま活かせば一瞬でマスターできます。",
+      "summaryEn": "Whenever an author opens a paper with 'I would like to examine...' or narrates a composer's artistic goals ('Beethoven wanted to...', 'Debussy attempted to...'), four foundational patterns do all the heavy lifting: -고 싶다 (want to [1st/2nd person]), -고 싶어하다 (wants to [3rd person]), -어 보다 (try doing), and -(으)려 하다 (intend / attempt to). Best of all for Japanese speakers, Korean mirrors Japanese person-restrictions 100%: just as Japanese separates 〜したい from 〜したがる, Korean uses -고 싶다 (adjective-like) for the speaker's own desire and -고 싶어하다 (verb-like) for a third party's desire. Meanwhile, 살펴보다 ('examine') and -(으)려 한다 ('aims to') appear in almost every Korean academic introduction.",
+      "keyTipJa": "論文リーディングの重要ポイント：①「-고 싶다」は形容詞扱いなので現在形がそのまま `보고 싶다`（連体形 `보고 싶은`）、一方「-고 싶어하다」は動詞扱いなので現在形が `보고 싶어한다`（連体形 `보고 싶어하는`）になります。②論文の序論では「본고에서는 ~을 살펴보려 한다（本稿では〜を見てみようとする）」や「~을 비교해 보고자 한다（〜を比較してみたいと思う）」が鉄板フレーズ！③「-(으)려 하다」は「〜しようとしたが（結局できなかった）」という未遂の文脈（-려 했으나）でも頻出します。",
+      "keyTipEn": "Academic reading checklist: (1) -고 싶다 behaves like an adjective (present tense 싶다, modifier 싶은), whereas -고 싶어하다 behaves like an action verb (present tense 싶어한다, modifier 싶어하는). (2) In introductions, watch for the classic frames 살펴보려 한다 ('intends to examine') and 분석해 보고자 한다 ('seeks to try analyzing'). (3) In historical narratives, -(으)려 했으나 / -(으)려 했지만 frequently signals an attempted plan that met an obstacle ('tried to..., but...').",
+      "tables": [
+        {
+          "titleJa": "希望・試行・意図の4大パターン完全整理",
+          "titleEn": "Complete Guide to the 4 Desire, Attempt & Intention Patterns",
+          "headers": [
+            "文型",
+            "意味 (JA / EN)",
+            "接続・人称ルール",
+            "学術・音楽用例",
+            "品詞タイプ・注意点"
+          ],
+          "speakCols": [
+            0,
+            3
+          ],
+          "rows": [
+            [
+              "-고 싶다",
+              "〜したい / want to",
+              "動詞語幹＋고 싶다（1人称・疑問の2人称）",
+              "초판 악보를 직접 보고 싶다",
+              "形容詞扱い（싶은 / 싶었다）"
+            ],
+            [
+              "-고 싶어하다",
+              "〜したがる / wants to",
+              "動詞語幹＋고 싶어하다（3人称の希望）",
+              "작곡가는 민요를 도입하고 싶어했다",
+              "動詞扱い（싶어한다 / 싶어하는）"
+            ],
+            [
+              "-어/아/해 보다",
+              "〜してみる / try doing",
+              "ㅏ/ㅗ→아、その他→어、하다→해",
+              "두 판본을 비교해 보았다",
+              "살펴보다（詳しく見る）は1語化！"
+            ],
+            [
+              "-(으)려 하다",
+              "〜しようとする / intend to",
+              "母音・ㄹ→려 / 子音→으려",
+              "본고에서는 음계를 분석하려 한다",
+              "論文の序論で超頻出の簡潔形"
+            ],
+            [
+              "-(으)려고 하다",
+              "〜しようとする / plan to",
+              "-(으)려 하다 の完全形",
+              "새로운 양식을 창조하려고 했다",
+              "書き言葉・話し言葉ともに万能"
+            ],
+            [
+              "-고자 하다（発展）",
+              "〜しようとする（格式） / seek to",
+              "動詞語幹＋고자 하다（パッチム不問）",
+              "그 의의를 규명하고자 한다",
+              "論文の冒頭・要旨で最頻出の硬め表現"
+            ]
+          ]
+        },
+        {
+          "titleJa": "学術論文でよく使う「-어 보다」＆「-(으)려 하다」活用早見表",
+          "titleEn": "High-Frequency Conjugation Table for -어 보다 & -(으)려 하다",
+          "headers": [
+            "基本動詞",
+            "意味",
+            "-어 보다（〜してみる）",
+            "-(으)려 하다（〜しようとする）",
+            "論文での定番訳"
+          ],
+          "speakCols": [
+            0,
+            2,
+            3
+          ],
+          "rows": [
+            [
+              "살피다",
+              "調べる・見る",
+              "살펴보다（1語扱い）",
+              "살펴보려 한다",
+              "詳しく見てみようとする"
+            ],
+            [
+              "듣다（ㄷ不規則）",
+              "聴く",
+              "들어 보다",
+              "들으려 하다",
+              "聴いてみる／聴こうとする"
+            ],
+            [
+              "찾다",
+              "探す",
+              "찾아보다",
+              "찾으려 하다",
+              "探してみる／探そうとする"
+            ],
+            [
+              "읽다",
+              "読む",
+              "읽어 보다",
+              "읽으려 하다",
+              "読んでみる／読もうとする"
+            ],
+            [
+              "만들다（ㄹ脱落注意）",
+              "作る",
+              "만들어 보다",
+              "만들려 하다（ㄹの後は려）",
+              "作ってみる／作ろうとする"
+            ],
+            [
+              "분석하다",
+              "分析する",
+              "분석해 보다",
+              "분석하려 하다",
+              "分析してみる／分析しようとする"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "본고에서는 판소리 창법의 음향적 특징을 세 가지 측면에서 살펴보려 한다.",
+          "highlight": "살펴보려 한다",
+          "ja": "本稿では、パンソリ唱法の音響的特徴を三つの側面から詳しく見てみようとする。",
+          "en": "In this paper, I intend to examine the acoustic characteristics of pansori vocal technique from three perspectives."
+        },
+        {
+          "text": "드뷔시는 기존 독일 화성학의 규칙에서 벗어나고 싶어했고, 동양 음계에서 새로운 가능성을 찾아보았다.",
+          "highlight": "벗어나고 싶어했고 / 찾아보았다",
+          "ja": "ドビュッシーは既存のドイツ和声学の規則から抜け出したがっており、東洋の音階に新しい可能性を探ってみた。（3人称なので -고 싶어했다！）",
+          "en": "Debussy wanted to break free from the rules of conventional German harmony and tried exploring new possibilities in East Asian scales."
+        },
+        {
+          "text": "필자는 당대 신문 기사를 직접 읽어 보고, 초연 당시 청중이 듣고 싶어 했던 음악이 무엇인지 밝히고 싶다.",
+          "highlight": "읽어 보고 / 듣고 싶어 했던 / 밝히고 싶다",
+          "ja": "筆者は当時の新聞記事を直接読んでみて、初演当時の聴衆が聴きたがっていた音楽が何であったかを明らかにしたい。",
+          "en": "By reading contemporary newspaper articles firsthand, I wish to clarify what kind of music audiences at the premiere wanted to hear."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「モーツァルトはウィーンで独立した音楽家として生きたがった」という3人称の希望を表すのに文法的に正しいのはどれですか？",
+          "promptEn": "Which option is grammatically correct for the third-person desire 'Mozart wanted to live as an independent musician in Vienna'?",
+          "targetText": "모차르트는 빈에서 독립된 음악가로 (        ).",
+          "options": [
+            {
+              "labelJa": "살고 싶었다（1人称の希望）",
+              "labelEn": "살고 싶었다 (1st-person desire)",
+              "correct": false
+            },
+            {
+              "labelJa": "살고 싶어했다（3人称の希望）",
+              "labelEn": "살고 싶어했다 (3rd-person desire)",
+              "correct": true
+            },
+            {
+              "labelJa": "살아 보았다（〜してみた）",
+              "labelEn": "살아 보았다 (tried living)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！主語が3人称（モーツァルト）の希望を客観的に述べるときは、日本語の「生きたがった」と同じく「-고 싶어하다（過去形：-고 싶어했다）」を使うのが鉄則です！",
+          "feedbackEn": "Correct! Just like Japanese 〜したがった, Korean uses -고 싶어하다 (past: -고 싶어했다) when reporting a third person's desire."
+        },
+        {
+          "promptJa": "動詞「듣다（聴く）」と「만들다（作る）」に「-(으)려 하다（〜しようとする）」をつけた正しい組み合わせはどれですか？",
+          "promptEn": "Which option correctly attaches -(으)려 하다 ('intend to') to 듣다 (listen) and 만들다 (make)?",
+          "targetText": "녹음을 (     ) / 새 악기를 (     )",
+          "options": [
+            {
+              "labelJa": "들으려 하다 / 만들려 하다",
+              "labelEn": "들으려 하다 (ㄷ→ㄹ before vowel 으) / 만들려 하다 (ㄹ takes 려 directly)",
+              "correct": true
+            },
+            {
+              "labelJa": "듣려 하다 / 만들으려 하다",
+              "labelEn": "듣려 하다 / 만들으려 하다",
+              "correct": false
+            },
+            {
+              "labelJa": "드려 하다 / 만드려 하다",
+              "labelEn": "드려 하다 / 만드려 하다",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！`듣다` はㄷ不規則動詞なので母音「으」の前でㄷがㄹに変わり `들으려 하다` に。一方 `만들다` のようなㄹ語幹は「으」を入れずそのまま `만들려 하다` になります！",
+          "feedbackEn": "Correct! 듣다 is ㄷ-irregular, so ㄷ turns into ㄹ before 으 (들으려 하다); ㄹ-stems like 만들다 attach -려 directly without 으 (만들려 하다)."
+        },
+        {
+          "promptJa": "論文の序論「본고에서는 두 작곡가의 서신을 비교해 보려 한다.」の正確な日本語訳はどれですか？",
+          "promptEn": "What is the accurate translation of '본고에서는 두 작곡가의 서신을 비교해 보려 한다.'?",
+          "targetText": "본고에서는 두 작곡가의 서신을 비교해 보려 한다.",
+          "options": [
+            {
+              "labelJa": "本稿では、二人の作曲家の書簡をすでに比較し終えた。",
+              "labelEn": "This paper has already finished comparing the two composers' letters.",
+              "correct": false
+            },
+            {
+              "labelJa": "本稿では、二人の作曲家の書簡を比較してはならない。",
+              "labelEn": "This paper must not compare the two composers' letters.",
+              "correct": false
+            },
+            {
+              "labelJa": "本稿では、二人の作曲家の書簡を比較してみようとする。",
+              "labelEn": "In this paper, I intend to try comparing the two composers' letters.",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！「비교해 보다（比較してみる）」＋「-(으)려 한다（〜しようとする）」の合体形です。韓国語の論文の序論では、`살펴보려 한다 / 분석해 보려 한다 / 비교해 보려 한다` が挨拶のように毎回登場します！",
+          "feedbackEn": "Correct! It combines 비교해 보다 ('try comparing') with -(으)려 한다 ('intend to')—a hallmark opening formula in Korean academic papers."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_68",
+      "language": "ko",
+      "order": 30,
+      "level": "refresher",
+      "title": "일본어와 뜻이 다른 주의 한자어와 음악학 외래어 표기법",
+      "titleJa": "【基礎・命救い】日本語と似て非なる「要注意そっくり漢字語」＆音楽学外来語のハングル表記ルール",
+      "titleEn": "[Refresher] False-Friend Sino-Korean Words & Musicology Loanword Spelling Rules",
+      "summaryJa": "漢字語が日本語とそっくりなのは韓国語の最大の強みですが、だからこそ油断するとハマるのが「漢字は同じなのに意味が違うそっくり語（フォールス・フレンド）」です！たとえば `공부（工夫）` は「勉強」、`애인（愛人）` は普通の「恋人」、`인사（人事）` は「挨拶」、`방학（放学）` は「夏休み・冬休み」を意味します。また、音楽学の論文には作曲家名や音楽用語の外来語が大量に出てきますが、韓国語はカタカナの長音「ー」を使わず、ドイツ語・イタリア語・フランス語の原語発音に忠実に表記するため、`베토벤（ベートーヴェン）`・`모차르트（モーツァルト）`・`쇼팽（ショパン）`・`드뷔시（ドビュッシー）` のように独特の綴りになります。この2つのコツを押さえれば、誤読と人名迷子がゼロになります！",
+      "summaryEn": "Shared Sino-Korean vocabulary is a huge advantage for Japanese readers, but it comes with a handful of famous 'false friends'—words sharing the same Kanji with completely different everyday meanings. For instance, 공부 (工夫) means 'studying,' 애인 (愛人) simply means 'romantic partner' (no affair implied!), 인사 (人事) means 'greeting,' and 방학 (放学) means 'school vacation.' Meanwhile, musicology papers are packed with European composer names and musical terms. Unlike Japanese katakana, Korean loanword orthography omits long-vowel bars, avoids tense consonants (ㄲ/ㄸ/ㅃ/ㅆ/ㅉ), and stays close to original German, Italian, and French pronunciation—giving us 베토벤, 모차르트, 쇼팽, and 드뷔시. Master both sets of rules and you will never misread a name or false friend again.",
+      "keyTipJa": "音楽学外来語を一発で読む4つの鍵：①長音記号がない（`베토벤`＝ベートーヴェン、`슈베르트`＝シューベルト、`멜로디`＝メロディー）。②原則、濃音（ㄲ/ㄸ/ㅃ/ㅆ/ㅉ）を使わない（`바흐`、`오페라`、`클래식`）。③英語の f / v / z はそれぞれ `ㅍ / ㅂ / ㅈ`（`플루트`、`바이올린`、`재즈`）。④ドイツ語の ch は `ㅎ`（`바흐`）、z は `ㅊ`（`모차르트`）、イタリア語の z/c は `ㅊ`（`콘체르토`、`스케르초`）。声に出して読むと一瞬で誰の曲か分かります！",
+      "keyTipEn": "Four keys to decoding Korean musicology loanwords: (1) No long-vowel marks (베토벤 Beethoven, 슈베르트 Schubert, 오케스트라 orchestra). (2) Tense consonants are avoided in standard loanwords (바흐 Bach, 오페라 opera, 클래식 classical). (3) Foreign f → ㅍ, v → ㅂ, z → ㅈ (플루트 flute, 바이올린 violin, 재즈 jazz). (4) German ch → ㅎ (바흐), German/Italian z/ce → ㅊ (모차르트 Mozart, 콘체르토 concerto, 스케르초 scherzo). Always sound them out aloud—your ear will recognize them immediately!",
+      "tables": [
+        {
+          "titleJa": "日本語話者が絶対にハマる「要注意そっくり漢字語」7選",
+          "titleEn": "7 Classic Japanese–Korean False Friends & Homophone Traps",
+          "headers": [
+            "韓国語（漢字）",
+            "韓国語での意味",
+            "日本語とのズレ（要注意！）",
+            "音楽学・大学での実例",
+            "英語訳"
+          ],
+          "speakCols": [
+            0,
+            3
+          ],
+          "rows": [
+            [
+              "공부（工夫）",
+              "勉強・学問・修業",
+              "×工夫（工夫は 고안 / 궁리）",
+              "빈에서 작곡 공부를 했다",
+              "study / training"
+            ],
+            [
+              "애인（愛人）",
+              "恋人（ごく普通・健全！）",
+              "×不倫相手（不倫は 불륜）",
+              "오페라 속 주인공과 애인",
+              "lover / sweetheart"
+            ],
+            [
+              "인사（人事）",
+              "挨拶（＋人事異動）",
+              "序文の「挨拶」も 인사말！",
+              "연주 후 청중에게 인사했다",
+              "greeting / bow"
+            ],
+            [
+              "방학（放学）",
+              "夏休み・冬休みなどの長期休暇",
+              "×放課後（放課後は 방과 후）",
+              "여름 방학 동안 자료를 조사했다",
+              "school vacation / break"
+            ],
+            [
+              "기분（気分）",
+              "気持ち・機嫌",
+              "×体調（体調不良は 몸 상태）",
+              "밝은 선율이 기분을 전환한다",
+              "mood / feeling"
+            ],
+            [
+              "무리（無理）",
+              "無茶・行き過ぎ・過度",
+              "×不可能（不可能は 불가능）",
+              "무리한 해석은 피해야 한다",
+              "excessive / forced (interpretation)"
+            ],
+            [
+              "사고（思考 / 事故）",
+              "思考（＋事故）",
+              "同音異義！감상（鑑賞/感想）も同様",
+              "음악적 사고의 전환",
+              "musical thinking (vs. accident)"
+            ]
+          ]
+        },
+        {
+          "titleJa": "音楽学の外来語・作曲家名ハングル表記ルール早見表",
+          "titleEn": "Musicology Loanword & Composer Name Spelling Cheat Sheet",
+          "headers": [
+            "表記ルール",
+            "ハングル表記",
+            "日本語カタカナ",
+            "原語 (EN / Orig.)",
+            "読み取りのポイント"
+          ],
+          "speakCols": [
+            1
+          ],
+          "rows": [
+            [
+              "ドイツ語 ch→ㅎ / v→ㅂ",
+              "바흐 / 베토벤 / 바그너",
+              "バッハ／ベートーヴェン／ワーグナー",
+              "Bach / Beethoven / Wagner",
+              "v・w は ㅂ、長音なし・濃音なし"
+            ],
+            [
+              "ドイツ語 z→ㅊ / 語末→트",
+              "모차르트 / 슈베르트 / 리스트",
+              "モーツァルト／シューベルト／リスト",
+              "Mozart / Schubert / Liszt",
+              "「ツァ」は 차、語末 t は 트"
+            ],
+            [
+              "フランス語原音重視",
+              "쇼팽 / 드뷔시 / 라벨 / 베를리오즈",
+              "ショパン／ドビュッシー／ラヴェル",
+              "Chopin / Debussy / Ravel / Berlioz",
+              "in→팽、u→뷔、v→ㅂ"
+            ],
+            [
+              "イタリア語音楽用語",
+              "콘체르토 / 스케르초 / 카덴차 / 오페라",
+              "コンチェルト／スケルツォ／カデンツァ",
+              "concerto / scherzo / cadenza / opera",
+              "ce→체、zo→초、za→차"
+            ],
+            [
+              "英語 f→ㅍ / th→ㄷ・ㅅ",
+              "플루트 / 심포니 / 리듬 / 테마",
+              "フルート／シンフォニー／リズム／テーマ",
+              "flute / symphony / rhythm / theme",
+              "外来語は語頭 ㄹ そのまま！"
+            ],
+            [
+              "長音なし＆濃音なし",
+              "소나타 / 멜로디 / 하모니 / 클래식",
+              "ソナタ／メロディー／ハーモニー／クラシック",
+              "sonata / melody / harmony / classic",
+              "カタカナより1〜2文字短く見える"
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "쇼팽과 드뷔시의 피아노 음악을 공부할 때는 무리한 이분법적 해석을 경계해야 한다.",
+          "highlight": "쇼팽 / 드뷔시 / 공부할 / 무리한",
+          "ja": "ショパンとドビュッシーのピアノ音楽を勉強するときは、無理のある（強引な）二分法的解釈を警戒しなければならない。",
+          "en": "When studying the piano music of Chopin and Debussy, one must guard against forced dichotomous interpretations."
+        },
+        {
+          "text": "모차르트의 오페라에서 주인공이 애인과 재회하는 장면은 섬세한 음악적 사고를 보여 준다.",
+          "highlight": "모차르트 / 오페라 / 애인 / 음악적 사고",
+          "ja": "モーツァルトのオペラで主人公が恋人と再会する場面は、繊細な音楽的思考を示している。（애인＝恋人、사고＝思考！）",
+          "en": "The scene in Mozart's opera where the protagonist reunites with their beloved demonstrates subtle musical thinking."
+        },
+        {
+          "text": "바흐의 콘체르토와 베토벤의 스케르초는 여름 방학 음악학 세미나의 핵심 감상 곡목이다.",
+          "highlight": "바흐 / 콘체르토 / 베토벤 / 스케르초 / 방학 / 감상",
+          "ja": "バッハのコンチェルトとベートーヴェンのスケルツォは、夏休みの音楽学セミナーの核心的な鑑賞曲目である。",
+          "en": "Bach's concertos and Beethoven's scherzos are core listening repertoire for the summer-break musicology seminar."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "音楽史の論文に出てきた「독일에서 화성학을 공부했다.」の正しい訳はどれですか？",
+          "promptEn": "What is the accurate translation of '독일에서 화성학을 공부했다.'?",
+          "targetText": "독일에서 화성학을 공부했다.",
+          "options": [
+            {
+              "labelJa": "ドイツで和声学を工夫（発明）した。",
+              "labelEn": "Devised/invented harmony in Germany.",
+              "correct": false
+            },
+            {
+              "labelJa": "ドイツで和声学を勉強した。",
+              "labelEn": "Studied harmony in Germany.",
+              "correct": true
+            },
+            {
+              "labelJa": "ドイツで和声学を公表した。",
+              "labelEn": "Published harmony in Germany.",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！韓国語の「공부（工夫）」は100%「勉強・学修」という意味です。日本語の「工夫を凝らす」の意味で使うことはないので要注意！",
+          "feedbackEn": "Correct! In Korean, 공부 (工夫) always means 'to study / academic training,' never 'to devise' as in Japanese."
+        },
+        {
+          "promptJa": "オペラのあらすじに「주인공은 애인을 그리워하며 아리아를 부른다.」とありました。「애인」の正しい意味はどれですか？",
+          "promptEn": "In an opera synopsis, '주인공은 애인을 그리워하며 아리아를 부른다.' What does '애인' mean here?",
+          "targetText": "주인공은 애인을 그리워하며 아리아를 부른다.",
+          "options": [
+            {
+              "labelJa": "恋人（ごく普通の恋愛相手・愛する人）",
+              "labelEn": "Lover / beloved / romantic partner (completely standard)",
+              "correct": true
+            },
+            {
+              "labelJa": "不倫相手・愛人（秘密の関係）",
+              "labelEn": "Mistress / illicit affair partner",
+              "correct": false
+            },
+            {
+              "labelJa": "音楽愛好家（パトロン）",
+              "labelEn": "Music lover / patron",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！韓国語の「애인（愛人）」は健全でロマンチックな「恋人・愛する人」を意味します。伝記やリブレットの翻訳で「不倫相手」と誤訳しないよう気をつけましょう！",
+          "feedbackEn": "Correct! Korean 애인 simply means 'beloved / romantic partner' with no illicit connotation—a classic false friend for Japanese readers."
+        },
+        {
+          "promptJa": "ハングル表記「드뷔시」「바흐」「스케르초」の正しい組み合わせはどれですか？",
+          "promptEn": "Which option correctly identifies the musical names '드뷔시', '바흐', and '스케르초'?",
+          "targetText": "드뷔시 / 바흐 / 스케르초",
+          "options": [
+            {
+              "labelJa": "ドヴォルザーク／ブラームス／スコア",
+              "labelEn": "Dvořák / Brahms / score",
+              "correct": false
+            },
+            {
+              "labelJa": "ドニゼッティ／バルトーク／スケッチ",
+              "labelEn": "Donizetti / Bartók / sketch",
+              "correct": false
+            },
+            {
+              "labelJa": "ドビュッシー／バッハ／スケルツォ",
+              "labelEn": "Debussy / Bach / scherzo",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！フランス語の Debussy は `드뷔시`、ドイツ語の Bach（ch→ㅎ）は `바흐`、イタリア語の scherzo（zo→초）は `스케르초` です。原語の発音を思い浮かべながら読むとスッキリ解読できます！",
+          "feedbackEn": "Correct! 드뷔시 = Debussy, 바흐 = Bach (German ch → ㅎ), and 스케르초 = scherzo (Italian zo → 초)."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_69",
+      "language": "ko",
+      "order": 31,
+      "level": "refresher",
+      "title": "여격·출처 조사 (-에게 / -한테 / -께 / -에게서 / -(으)로부터) 완전 구분",
+      "titleJa": "【基礎・命救い】「誰に・どこから」の授受・起点助詞（-에게 / -한테 / -께 / -에게서 / -(으)로부터）完全使い分け",
+      "titleEn": "[Refresher] Dative & Source Particles: \"To Whom\" & \"From Where\" (-에게 / -한테 / -께 / -에게서 / -(으)로부터)",
+      "summaryJa": "日本語では「先生に聞く」も「音楽史に影響を与える」も「ソウルに行く」も全部「〜に」1つで済みますが、韓国語にはここにはっきりした境界線があります！相手が「人・生き物」なら `-에게（書き言葉）／-한테（話し言葉）／-께（尊敬）` を使い、相手が「場所・時間・モノ・抽象概念」なら `-에` を使うのです。同様に「〜から」を表す起点助詞も、人から受け取る・影響を受けるなら `-에게서（口語：-한테서）`、文献・時代・伝統・人などあらゆる対象にフォーマルに使える論文最強の表現が `-(으)로부터` です。この「人 vs モノ」のスイッチと「書き言葉 vs 話し言葉」のレイヤーさえ押さえれば、影響関係や出典を述べる学術文が100%正確に読めます！",
+      "summaryEn": "Japanese uses a single particle に for 'ask the teacher,' 'influence music history,' and 'go to Seoul,' but Korean draws a sharp line between animate and inanimate targets. For people and living beings, Korean uses -에게 (written/standard), -한테 (spoken), or -께 (honorific); for places, times, objects, and abstract concepts, it uses -에. The same split applies to 'from': -에게서 (spoken -한테서) marks a person as the source ('learned from a teacher'), while -(으)로부터 is the ultimate formal all-purpose source particle in academic writing, working smoothly with people, eras, traditions, and primary sources alike. Mastering this animate/inanimate switch makes tracing influences and citations effortless.",
+      "keyTipJa": "2大ワナに要注意！①「-에게」と「-에」の混同：人・集団（`청중에게`、`후대 작곡가에게`）には `-에게`、抽象概念・場所（`음악사에`、`서양에`）には `-에`！②「-께」と「-께서」の混同：`스승님께` は「師匠**に**（相手）」ですが、`스승님께서` は「師匠**が**（尊敬の主語）」！たった1文字の「서」ですが、`-에게서`（〜から）と違い、`-께서` は「〜から」ではなく主語の「〜様が」なので絶対に見間違えないようにしましょう！",
+      "keyTipEn": "Watch out for two classic traps! (1) Animate vs. inanimate: use -에게 for people/groups (청중에게 'to the audience') and -에 for places or abstract nouns (음악사에 'on music history'). (2) Never confuse -께 ('to [honorific]') with -께서! Unlike -에게서 ('from a person'), -께서 does NOT mean 'from'—it is the honorific SUBJECT particle ('[honored person] is the one who...'). For 'from an honored person,' academic Korean uses -(으)로부터!",
+      "tables": [
+        {
+          "titleJa": "「〜に（相手）」の助詞4兄弟（人 vs モノ・書き言葉 vs 話し言葉）",
+          "titleEn": "The 4 'To' Particles (Animate vs. Inanimate & Written vs. Spoken)",
+          "headers": [
+            "助詞",
+            "対象",
+            "文体・敬意",
+            "学術・音楽用例",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            0,
+            3
+          ],
+          "rows": [
+            [
+              "-에게",
+              "人・生き物・人集団",
+              "書き言葉・論文標準",
+              "청중에게 깊은 감동을 주었다",
+              "聴衆に深い感動を与えた / moved the audience deeply"
+            ],
+            [
+              "-한테",
+              "人・生き物",
+              "話し言葉・会話専用",
+              "선배한테 악보를 빌렸다",
+              "先輩に楽譜を借りた / borrowed a score from a senior"
+            ],
+            [
+              "-께",
+              "目上の人（尊敬対象）",
+              "尊敬（書き・話し両方）",
+              "스승님께 작품을 헌정했다",
+              "師匠に作品を献呈した / dedicated a work to one's mentor"
+            ],
+            [
+              "-에（対比！）",
+              "モノ・場所・時間・抽象",
+              "標準（非生物）",
+              "후대 음악사에 영향을 미쳤다",
+              "後代の音楽史に影響を及ぼした / influenced later music history"
+            ],
+            [
+              "※ -께서（要注意）",
+              "目上の人（主語！）",
+              "尊敬の主語（×〜から）",
+              "교수님께서 강연하셨다",
+              "教授がご講演なさった / The professor gave a lecture"
+            ]
+          ]
+        },
+        {
+          "titleJa": "「〜から（起点・出どころ）」の助詞完全使い分け",
+          "titleEn": "Complete Guide to 'From' (Source & Origin) Particles",
+          "headers": [
+            "助詞",
+            "接続ルール",
+            "対象・文体",
+            "学術・音楽用例",
+            "意味 (JA / EN)"
+          ],
+          "speakCols": [
+            0,
+            3
+          ],
+          "rows": [
+            [
+              "-에게서",
+              "パッチム不問",
+              "人・生き物（書き言葉）",
+              "하이든에게서 대위법을 배웠다",
+              "ハイドンから対位法を学んだ / learned counterpoint from Haydn"
+            ],
+            [
+              "-한테서",
+              "パッチム不問",
+              "人・生き物（話し言葉）",
+              "지휘자한테서 조언을 들었다",
+              "指揮者から助言を聞いた / heard advice from the conductor"
+            ],
+            [
+              "-(으)로부터",
+              "母音・ㄹ→로부터 / 子音→으로부터",
+              "人・時代・文献・抽象すべて（論文最強！）",
+              "민요로부터 영감을 얻었다 / 전통으로부터",
+              "民謡から霊感を得た・伝統から / drew inspiration from folk songs"
+            ],
+            [
+              "-에서",
+              "パッチム不問",
+              "場所・組織・文献からの出発点",
+              "고문헌에서 발췌한 기록",
+              "古文献から抜粋した記録 / record excerpted from an old text"
+            ],
+            [
+              "-부터",
+              "パッチム不問",
+              "時間・順序の出発点",
+              "19세기 초부터 유행했다",
+              "19世紀初めから流行した / became popular from the early 19th c."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "베토벤은 스승 하이든에게서 고전 형식을 배웠으며, 그의 음악은 후대 작곡가들에게 지대한 영향을 미쳤다.",
+          "highlight": "하이든에게서 / 후대 작곡가들에게",
+          "ja": "ベートーヴェンは師ハイドンから古典形式を学び、彼の音楽は後代の作曲家たちに多大な影響を及ぼした。（どちらも「人」なので -에게서 / -에게！）",
+          "en": "Beethoven learned Classical form from his teacher Haydn, and his music exerted an enormous influence on later composers."
+        },
+        {
+          "text": "브람스는 슈만 부부께 깊은 경의를 표했고, 북독일 합창 전통으로부터 풍부한 음악적 영감을 얻었다.",
+          "highlight": "슈만 부부께 / 전통으로부터",
+          "ja": "ブラームスはシューマン夫妻に深い敬意を表し、北ドイツの合唱伝統から豊かな音楽的霊感を得た。",
+          "en": "Brahms expressed deep respect to the Schumanns and drew rich musical inspiration from the North German choral tradition."
+        },
+        {
+          "text": "18세기 후반부터 형성된 공공 연주회 문화는 귀족뿐만 아니라 시민 계층에게도 음악 향유의 기회를 열었다.",
+          "highlight": "18세기 후반부터 / 시민 계층에게도",
+          "ja": "18世紀後半から形成された公共演奏会文化は、貴族だけでなく市民階層にも音楽享受の機会を開いた。",
+          "en": "The public concert culture that formed from the late 18th century opened opportunities to enjoy music not only to aristocrats but also to the bourgeois class."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "次の2つの文の空欄に入る助詞の正しい組み合わせはどれですか？①「聴衆に伝える（人）」②「音楽史に影響を及ぼす（抽象概念）」",
+          "promptEn": "Choose the correct particle pair for (1) 'convey to the audience' (people) and (2) 'influence music history' (abstract noun).",
+          "targetText": "① 청중(   ) 전달하다 / ② 음악사(   ) 영향을 미치다",
+          "options": [
+            {
+              "labelJa": "① -에게 / ② -에",
+              "labelEn": "(1) -에게 (animate) / (2) -에 (inanimate)",
+              "correct": true
+            },
+            {
+              "labelJa": "① -에 / ② -에게",
+              "labelEn": "(1) -에 / (2) -에게",
+              "correct": false
+            },
+            {
+              "labelJa": "① -께서 / ② -에게서",
+              "labelEn": "(1) -께서 / (2) -에게서",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！韓国語では人・人間集団には `-에게`（청중에게）、モノ・場所・抽象概念には `-에`（음악사에）を明確に使い分けます。",
+          "feedbackEn": "Correct! Korean strictly distinguishes animate targets with -에게 (청중에게) from inanimate/abstract targets with -에 (음악사에)."
+        },
+        {
+          "promptJa": "論文の文脈で「既存の伝統から脱皮した（抜け出した）」をフォーマルに表すとき、空欄に入る正しい形はどれですか？",
+          "promptEn": "Which form correctly completes the formal academic sentence 'broke away from existing tradition'?",
+          "targetText": "기존의 전통(       ) 탈피했다.",
+          "options": [
+            {
+              "labelJa": "-로부터（母音・ㄹ語末の形）",
+              "labelEn": "-로부터",
+              "correct": false
+            },
+            {
+              "labelJa": "-으로부터（子音パッチム ㅇ の後ろ）",
+              "labelEn": "-으로부터 (after consonant batchim ㅇ)",
+              "correct": true
+            },
+            {
+              "labelJa": "-한테서（人に対する話し言葉）",
+              "labelEn": "-한테서 (colloquial for people)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！`전통` にはパッチム（ㅇ）があるので `-으로부터` をつけます（전통으로부터）。もしパッチムなし（민요）やㄹパッチム（인물）なら `-로부터`（민요로부터 / 인물로부터）になります！",
+          "feedbackEn": "Correct! Because 전통 ends in a non-ㄹ consonant batchim (ㅇ), it takes -으로부터 (전통으로부터). Vowel-final or ㄹ-final nouns take -로부터 (민요로부터, 인물로부터)."
+        },
+        {
+          "promptJa": "「스승님께서 새로운 악보를 주셨다.」と「스승님께 새 작품을 바쳤다.」の助詞の役割の違いとして正しいのはどれですか？",
+          "promptEn": "What is the grammatical difference between '-께서' and '-께' in these two sentences?",
+          "targetText": "스승님께서 주셨다 vs. 스승님께 바쳤다",
+          "options": [
+            {
+              "labelJa": "「-께서」は「〜から（起点）」、「-께」は「〜が（主語）」",
+              "labelEn": "-께서 means 'from' and -께 marks the subject",
+              "correct": false
+            },
+            {
+              "labelJa": "どちらも全く同じ「〜に」という意味",
+              "labelEn": "Both mean 'to' with identical function",
+              "correct": false
+            },
+            {
+              "labelJa": "「-께서」は尊敬の主語「〜様が」、「-께」は尊敬の相手「〜様に」",
+              "labelEn": "-께서 is the honorific subject ('[teacher] gave'), while -께 is the honorific recipient ('dedicated to [teacher]')",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！超重要ポイントです。`-에게서` は「〜から」ですが、`-께서` は「〜から」ではなく尊敬の主語（이/가 の尊敬形）！一方 `-께` は「〜に（에게 の尊敬形）」です。",
+          "feedbackEn": "Correct! Unlike -에게서 ('from'), -께서 is the honorific subject particle (honorific equivalent of 이/가), whereas -께 is the honorific recipient particle ('to')."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_70",
+      "language": "ko",
+      "order": 32,
+      "level": "refresher",
+      "title": "수식어는 앞, 서술어는 끝 — 일본어와 100% 일치하는 SOV 어순 직독직해",
+      "titleJa": "【基礎・命救い】「修飾語は必ず前・述語は必ず最後」— 日本語と100%同じSOV語順で左からスッと読む基礎練習",
+      "titleEn": "[Refresher] Modifiers First, Predicate Last: Reading Korean Smoothly Left-to-Right via SOV Order",
+      "summaryJa": "英語やドイツ語の論文を読むときは、関係代名詞で後ろから前に返り読みをしたり、動詞の位置を頭の中で並べ替えたりする必要がありますよね。ところが韓国語は、日本語とほぼ100%同じ「SOV語順（主語・目的語・述語）」と「修飾語は必ず前」という構造を共有しています！つまり、どんなに長く見える音楽学の学術文でも、助詞とスペースの切れ目ごとにチャンク（意味のカタマリ）を区切りさえすれば、英語のような返り読みを一切せず、左から右へ日本語と同じ順番でスッと直読直解できるのです。このモジュールでは、長い文を恐れずに「骨格（主題＋末尾の述語）と修飾のカッコ」で一気に見通す基礎トレーニングを行います！",
+      "summaryEn": "When reading English or German scholarship, Japanese speakers constantly have to jump backward over relative clauses and reorder verbs. Korean removes that entire mental hurdle: it shares virtually 100% identical head-final SOV (Subject–Object–Verb) syntax with Japanese! Every adjective, adverb, possessive, and multi-line relative clause comes BEFORE the noun it modifies, and the main predicate—carrying tense, negation, and author stance—always anchors the very end of the sentence. That means even a 30-word musicology sentence can be read effortlessly from left to right, chunk by chunk, without ever backtracking. Learn to spot the sentence skeleton (topic + final predicate) and bracket modifiers, and long Korean prose opens up immediately.",
+      "keyTipJa": "長い学術文を一瞬で攻略する3ステップ：①まず「은/는（〜は）」を探して文の主人公をつかみ、そのまま目を文末に飛ばして「肯定か・否定か・推量か（述語）」を確認！②「-는 / -(으)ㄴ / -(으)ㄹ（〜する／〜した）」を見つけたら、直後の名詞までを `[ ... ]` でカッコくくりする（後ろから訳し上げる必要ゼロ！）。③「-지만（〜だが）」「-기 때문에（〜なので）」「-(으)며（〜しつつ）」の接続語尾で文を前後に割れば、どんな長文も短い単文の足し算に分解できます！",
+      "keyTipEn": "Three-step method for long academic sentences: (1) Spot the topic marker (은/는) to grab the subject, then glance straight at the final predicate to check polarity (affirmative vs. negative) and stance. (2) Whenever you see a modifier ending (-는, -(으)ㄴ, -(으)ㄹ), bracket everything up to the following noun as one left-to-right unit—zero English-style inversion needed! (3) Slice complex sentences at connective endings like -지만 ('but'), -기 때문에 ('because'), and -(으)며 ('while/and'), turning giant paragraphs into bite-sized blocks.",
+      "tables": [
+        {
+          "titleJa": "日韓100%一致！基本SOV語順＆修飾の鉄則マップ",
+          "titleEn": "100% Japanese–Korean Parallel SOV Structure & Modifier Map",
+          "headers": [
+            "文のパーツ",
+            "配置ルール",
+            "韓国語の例",
+            "日本語の1対1直訳",
+            "英語語順との違い"
+          ],
+          "speakCols": [
+            2
+          ],
+          "rows": [
+            [
+              "① 主題・主語",
+              "文頭（은/는・이/가）",
+              "베토벤은",
+              "ベートーヴェンは",
+              "英語と同じく文頭"
+            ],
+            [
+              "② 時間・場所",
+              "動詞より前（에/에서）",
+              "1824년 빈에서",
+              "1824年 ウィーンで",
+              "英語では文末に回りがち"
+            ],
+            [
+              "③ 連体修飾節",
+              "必ず名詞の前！（-는/-은/-을）",
+              "[합창이 포함된] 교향곡을",
+              "[合唱が含まれた] 交響曲を",
+              "英語は symphony [that includes...]"
+            ],
+            [
+              "④ 副詞・手段",
+              "述語の直前（(으)로）",
+              "성공적으로",
+              "成功裏に",
+              "修飾する動詞の前に置く"
+            ],
+            [
+              "⑤ 述語（結論）",
+              "必ず文の一番最後！",
+              "초연했다.",
+              "初演した。",
+              "時制・否定・推量はすべて末尾"
+            ],
+            [
+              "⑥ 否定・モダリティ",
+              "述語のさらに後ろ！",
+              "초연하지 못했을 것이다.",
+              "初演できなかっただろう。",
+              "左から順に 否定→過去→推量 と積み上がる"
+            ]
+          ]
+        },
+        {
+          "titleJa": "実践！長い音楽学の文を「左からスッと読む」チャンク分解モデル",
+          "titleEn": "Practice: Left-to-Right Chunk Breakdown of a Full Musicology Sentence",
+          "headers": [
+            "順番",
+            "韓国語チャンク",
+            "文法サイン",
+            "そのまま日本語へ！",
+            "英語対応（並べ替えが必要）"
+          ],
+          "speakCols": [
+            1
+          ],
+          "rows": [
+            [
+              "チャンク1",
+              "이 논문은",
+              "主題（-은）",
+              "この論文は",
+              "This paper..."
+            ],
+            [
+              "チャンク2",
+              "[조선 후기에 형성된]",
+              "過去連体修飾（-된）",
+              "[朝鮮後期に形成された]",
+              "...that was formed in the late Joseon era"
+            ],
+            [
+              "チャンク3",
+              "판소리 장단의 구조가",
+              "従属節の主語（-가）",
+              "パンソリ長短の構造が",
+              "how the structure of pansori jangdan"
+            ],
+            [
+              "チャンク4",
+              "현대 창작 국악에",
+              "対象（-에）",
+              "現代創作国楽に",
+              "on contemporary creative gugak"
+            ],
+            [
+              "チャンク5",
+              "어떻게 계승되었는지",
+              "間接疑問（-는지）",
+              "どのように継承されたのか（を）",
+              "(how it) was inherited"
+            ],
+            [
+              "チャンク6",
+              "체계적으로 분석한다.",
+              "副詞＋末尾述語",
+              "体系的に分析する。",
+              "systematically analyzes..."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "베토벤은 [청력을 상실한] 말년에도 [인류애를 노래한] 교향곡을 완성했다.",
+          "highlight": "베토벤은 / [청력을 상실한] 말년에도 / [인류애를 노래한] 교향곡을 / 완성했다",
+          "ja": "ベートーヴェンは、[聴力を喪失した]晩年にも、[人類愛を歌った]交響曲を完成させた。（左から1ミリも戻らず日本語と完全一致！）",
+          "en": "Even in his final years after losing his hearing, Beethoven completed a symphony that sang of human brotherhood."
+        },
+        {
+          "text": "이 연구는 [기존 학계에서 간과해 온] 근대 음반 자료를 바탕으로 [당대 대중음악의 수용 양상을] 새롭게 조명한다.",
+          "highlight": "이 연구는 / [기존 학계에서 간과해 온] 근대 음반 자료를 / 새롭게 조명한다",
+          "ja": "この研究は、[既存学界で見過ごされてきた]近代音盤資料をもとに、[当時の大衆音楽の受容様相を]新たに照射する。",
+          "en": "Based on modern phonograph records that existing scholarship has overlooked, this study sheds new light on how popular music was received at the time."
+        },
+        {
+          "text": "그의 음악은 [비록 초연 당시에는 혹평을 받았지만], [시대를 앞서간 독창성 덕분에] 오늘날까지 널리 연주되고 있다.",
+          "highlight": "그의 음악은 / 혹평을 받았지만 / 독창성 덕분에 / 널리 연주되고 있다",
+          "ja": "彼の音楽は、[たとえ初演当時には酷評を受けたが]、[時代を先取りした独創性のおかげで]、今日まで広く演奏されている。",
+          "en": "Although his music received harsh criticism at its premiere, thanks to originality ahead of its time, it is still widely performed today."
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「19세기에 활동한 작곡가가 남긴 악보를 분석했다.」で、後ろの「악보（楽譜）」を直接修飾しているカタマリはどれですか？",
+          "promptEn": "In '19세기에 활동한 작곡가가 남긴 악보를 분석했다.', which chunk directly modifies the noun '악보' (score)?",
+          "targetText": "19세기에 활동한 작곡가가 남긴 악보를 분석했다.",
+          "options": [
+            {
+              "labelJa": "분석했다（文末の述語）",
+              "labelEn": "분석했다 (the final predicate)",
+              "correct": false
+            },
+            {
+              "labelJa": "[19세기에 활동한 작곡가가 남긴]（19世紀に活動した作曲家が残した）",
+              "labelEn": "[19세기에 활동한 작곡가가 남긴] ('left behind by a composer active in the 19th century')",
+              "correct": true
+            },
+            {
+              "labelJa": "악보를（目的語そのもの）",
+              "labelEn": "악보를 (the object noun itself)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！韓国語の修飾語は日本語と100%同じく「必ず名詞の前」に来ます。二重の入れ子構造 `[ [19세기에 활동한] 작곡가가 남긴 ] 악보` も、左から「19世紀に活動した・作曲家が残した・楽譜」とそのまま読めます！",
+          "feedbackEn": "Correct! Just like Japanese, Korean modifiers ALWAYS precede their head noun—even nested relative clauses read smoothly straight from left to right."
+        },
+        {
+          "promptJa": "文「이 작품은 서양의 형식을 따랐지만, 결코 전통의 정신을 버리지 않았다.」を読むとき、文全体の最終的な結論（肯定か否定か）を決めるのはどの部分ですか？",
+          "promptEn": "In '이 작품은 서양의 형식을 따랐지만, 결코 전통의 정신을 버리지 않았다.', which part determines the final polarity (affirmative vs. negative) of the main clause?",
+          "targetText": "이 작품은 서양의 형식을 따랐지만, 결코 전통의 정신을 버리지 않았다.",
+          "options": [
+            {
+              "labelJa": "文頭の「이 작품은」",
+              "labelEn": "The opening topic '이 작품은'",
+              "correct": false
+            },
+            {
+              "labelJa": "前半の「따랐지만（従ったが）」",
+              "labelEn": "The first clause '따랐지만'",
+              "correct": false
+            },
+            {
+              "labelJa": "文末の「버리지 않았다（捨てなかった）」",
+              "labelEn": "The very end '버리지 않았다' ('did not abandon')",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！SOV言語の鉄則通り、文の最終的な結論・否定・時制はすべて一番最後の述語（버리지 않았다）に集約されます。しかも後半に副詞 `결코（決して）` があるので、読み進める途中で「最後が否定だな！」と先読みもできます！",
+          "feedbackEn": "Correct! In SOV syntax, the final predicate (버리지 않았다) carries the ultimate polarity and tense—and the adverb 결코 ('never') tips you off early that negation is coming!"
+        },
+        {
+          "promptJa": "次の日本語「本論文は、当時の新聞に掲載された演奏評を精密に検討する。」と1対1で語順が完全一致する韓国語文はどれですか？",
+          "promptEn": "Which Korean sentence matches the exact left-to-right SOV word order of 'This paper closely examines concert reviews published in contemporary newspapers'?",
+          "targetText": "본 논문은 당대 신문에 실린 연주평을 면밀히 검토한다.",
+          "options": [
+            {
+              "labelJa": "본 논문은 당대 신문에 실린 연주평을 면밀히 검토한다.",
+              "labelEn": "본 논문은 / 당대 신문에 실린 / 연주평을 / 면밀히 / 검토한다.",
+              "correct": true
+            },
+            {
+              "labelJa": "본 논문은 검토한다 면밀히 연주평을 실린 당대 신문에.",
+              "labelEn": "SVO English-style word order",
+              "correct": false
+            },
+            {
+              "labelJa": "검토한다 본 논문은 연주평을 당대 신문에 실린 면밀히.",
+              "labelEn": "VSO word order",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！「본 논문은（本論文は）／ 당대 신문에 실린（当時の新聞に掲載された）／ 연주평을（演奏評を）／ 면밀히（精密に）／ 검토한다（検討する）」と見事な1対1対応です。この語順の一致こそ、日本語話者が韓国語を最速で読める最大の強みです！",
+          "feedbackEn": "Correct! Every single chunk aligns 1-to-1 with Japanese from left to right: topic → relative clause → object → adverb → final predicate."
+        }
+      ]
+    },
+    {
+      "id": "grm_ko_03",
+      "language": "ko",
+      "order": 33,
       "level": "essential",
       "title": "학술 문체(해라체)와 동사·형용사 활용",
       "titleJa": "学術論文の基本文体（해라체：-는다/-ㄴ다/-다）と動詞・形容詞の活用",
@@ -3464,7 +5699,7 @@
     {
       "id": "grm_ko_07",
       "language": "ko",
-      "order": 24,
+      "order": 34,
       "level": "essential",
       "title": "불규칙 활용 (ㅂ / ㄷ / 르 / ㅎ / ㄹ 不規則活用)",
       "titleJa": "読解で辞書を引くための5大不規則活用（ㅂ・ㄷ・르・ㅎ・ㄹ）",
@@ -3565,7 +5800,7 @@
     {
       "id": "grm_ko_20",
       "language": "ko",
-      "order": 25,
+      "order": 35,
       "level": "essential",
       "title": "보조용언 완전 공략: -고 있다 / -어 있다 / -어 가다·오다 / -어 보다",
       "titleJa": "【読解基盤】補助用言の完全攻略（進行・結果状態・歴史的推移 -어 오다/가다）",
@@ -3659,7 +5894,7 @@
     {
       "id": "grm_ko_21",
       "language": "ko",
-      "order": 26,
+      "order": 36,
       "level": "essential",
       "title": "사동 표현(-이/히/리/기- · -게 하다 · -시키다)과 피동 구별",
       "titleJa": "【読解基盤】使役表現（-시키다 / -게 하다 / 接尾辞）と受動の見分け方",
@@ -3737,7 +5972,7 @@
     {
       "id": "grm_ko_22",
       "language": "ko",
-      "order": 27,
+      "order": 37,
       "level": "essential",
       "title": "조건 · 가정 · 양보 구문: -(으)면 / -더라도 / -(으)ㄹ지라도",
       "titleJa": "【読解基盤】条件・仮定・譲歩の完全整理（-(으)면 / -더라도 / -아도）",
@@ -3831,7 +6066,7 @@
     {
       "id": "grm_ko_23",
       "language": "ko",
-      "order": 28,
+      "order": 38,
       "level": "essential",
       "title": "의도 · 목적 구문: -고자 / -기 위해(서) / -(으)려고 / -도록",
       "titleJa": "【読解基盤】論文の目的・意図表現（-고자 / -기 위해 / -도록）",
@@ -3926,7 +6161,7 @@
     {
       "id": "grm_ko_24",
       "language": "ko",
-      "order": 29,
+      "order": 39,
       "level": "essential",
       "title": "자격 · 수단 · 기준의 복합조사: -(으)로서 / -(으)로써 / -에 따라 / -에 의해",
       "titleJa": "【読解基盤】資格・手段・基準の複合助詞（-(으)로서 vs -(으)로써 / -에 의해）",
@@ -4030,7 +6265,7 @@
     {
       "id": "grm_ko_25",
       "language": "ko",
-      "order": 30,
+      "order": 40,
       "level": "essential",
       "title": "비교 · 대조 · 한정 구문: -에 비해 / -보다 / -만큼 / -만 / -뿐 / -밖에",
       "titleJa": "【読解基盤】比較・対照・限定表現（-에 비해 / -보다 / -에 불과하다 / -밖에）",
@@ -4124,7 +6359,7 @@
     {
       "id": "grm_ko_26",
       "language": "ko",
-      "order": 31,
+      "order": 41,
       "level": "essential",
       "title": "과거 회상 관형사형(-던 / -았(었)던)과 시간 관계 표현",
       "titleJa": "【読解基盤】過去回想の連体形（-던 / -았(었)던）と時間関係（-기 전 / -(으)ㄴ 후 / -는 동안）",
@@ -4218,7 +6453,7 @@
     {
       "id": "grm_ko_41",
       "language": "ko",
-      "order": 32,
+      "order": 42,
       "level": "essential",
       "title": "나머지 불규칙 활용(ㅅ/으/러/여)과 함정 규칙 동사 완전 정리",
       "titleJa": "【読解基盤】残りの不規則活用＆要注意規則活用（ㅅ・으・러・여不規則の辞書復元法）",
@@ -4432,7 +6667,7 @@
     {
       "id": "grm_ko_42",
       "language": "ko",
-      "order": 33,
+      "order": 43,
       "level": "essential",
       "title": "의무·필요·허가·금지·불필요: -아야/어야 하다 · -(으)면 안 되다 · -지 않아도 되다",
       "titleJa": "【読解基盤】義務・必要・許可・禁止・不要（〜すべきだ / 〜してはならない / 〜なくてもよい）",
@@ -4625,7 +6860,7 @@
     {
       "id": "grm_ko_43",
       "language": "ko",
-      "order": 34,
+      "order": 44,
       "level": "essential",
       "title": "변화와 전환 표현: -아/어지다('~해지다') vs -게 되다('~하게 되다') vs -(으)로 변하다",
       "titleJa": "【読解基盤】変化・移行の表現（-아/어지다「〜くなる」・-게 되다「〜するようになる」）",
@@ -4818,7 +7053,7 @@
     {
       "id": "grm_ko_44",
       "language": "ko",
-      "order": 35,
+      "order": 45,
       "level": "essential",
       "title": "이유·원인의 정밀한 구별: -아서 vs -(으)니까 vs -(으)므로 vs -기 때문에 vs -(으)로 인해",
       "titleJa": "【読解基盤】理由・原因の精密な使い分け（-아서 / -(으)니까 / -(으)므로 / -기 때문에 / -(으)로 인해）",
@@ -5019,7 +7254,7 @@
     {
       "id": "grm_ko_45",
       "language": "ko",
-      "order": 36,
+      "order": 46,
       "level": "essential",
       "title": "역접·대비·양보의 정밀 구별: -지만 vs -(으)나 vs -는데 vs -는 반면 vs -에도 불구하고",
       "titleJa": "【読解基盤】逆接・対比・譲歩の精密な使い分け（-지만 / -(으)나 / -는데 / -는 반면 / -에도 불구하고）",
@@ -5218,7 +7453,7 @@
     {
       "id": "grm_ko_46",
       "language": "ko",
-      "order": 37,
+      "order": 47,
       "level": "essential",
       "title": "동시·계기·전환·지속의 연결어미: -(으)면서 · -자 · -다가 · -고서 · -(으)ㄴ 채",
       "titleJa": "【読解基盤】同時・継起・転換・持続の接続語尾（-(으)면서・-자・-다가・-고서・-(으)ㄴ 채）",
@@ -5417,7 +7652,7 @@
     {
       "id": "grm_ko_47",
       "language": "ko",
-      "order": 38,
+      "order": 48,
       "level": "essential",
       "title": "정도·도달·극한의 표현: -(으)ㄹ 정도로 · -도록 · -(으)ㄹ 만큼 · -기까지 하다",
       "titleJa": "【読解基盤】程度・到達・限界・極限の表現（-(으)ㄹ 정도로・-도록・-(으)ㄹ 만큼・-기까지 하다）",
@@ -5616,7 +7851,7 @@
     {
       "id": "grm_ko_48",
       "language": "ko",
-      "order": 39,
+      "order": 49,
       "level": "essential",
       "title": "선택·열거·대표·포함 구문: -거나 · -든지 · -을 비롯하여 · -을 포함하여 · -뿐만 아니라",
       "titleJa": "【読解基盤】選択・列挙・代表・包含の構文（-거나・-든지・-을 비롯하여・-을 포함하여）",
@@ -5811,7 +8046,7 @@
     {
       "id": "grm_ko_49",
       "language": "ko",
-      "order": 40,
+      "order": 50,
       "level": "essential",
       "title": "뉘앙스를 살리는 보조용언: -어 놓다/두다 · -어 버리다 · -어 내다 · -어 보이다",
       "titleJa": "【読解基盤】結果保持・完了・達成・印象の補助用言（-어 놓다/두다・-어 버리다・-어 내다・-어 보이다）",
@@ -6009,7 +8244,7 @@
     {
       "id": "grm_ko_50",
       "language": "ko",
-      "order": 41,
+      "order": 51,
       "level": "essential",
       "title": "격조사와 보조사의 겹침: 에서는 / 으로도 / 만은 / 조차 / 마저 / 까지도",
       "titleJa": "【読解基盤】格助詞と補助詞の重ね技（에서는 / 으로도 / 만은 / 조차 / 마저 / 까지도）",
@@ -6208,7 +8443,7 @@
     {
       "id": "grm_ko_04",
       "language": "ko",
-      "order": 42,
+      "order": 52,
       "level": "academic",
       "title": "관형사형 (連体形: -(으)ㄴ / -는 / -(으)ㄹ / -던)",
       "titleJa": "連体形（名詞を修飾する活用：-(으)ㄴ / -는 / -(으)ㄹ）",
@@ -6308,7 +8543,7 @@
     {
       "id": "grm_ko_05",
       "language": "ko",
-      "order": 43,
+      "order": 53,
       "level": "academic",
       "title": "명사화 & 논리 연결어미 (名詞化と論証接続語尾)",
       "titleJa": "名詞化（-기 / -(으)ㅁ / -는 것）と論文の論理接続語尾",
@@ -6426,7 +8661,7 @@
     {
       "id": "grm_ko_06",
       "language": "ko",
-      "order": 44,
+      "order": 54,
       "level": "academic",
       "title": "피동(受動) & 학술 상투 표현 (Citation & Hedging)",
       "titleJa": "受動表現（-되다 / -어지다）と先行研究引用・論証の定型句",
@@ -6530,7 +8765,7 @@
     {
       "id": "grm_ko_08",
       "language": "ko",
-      "order": 45,
+      "order": 55,
       "level": "academic",
       "title": "인용 표현 (間接引用: -다고 / -라고 / -는지 / -다는 점)",
       "titleJa": "先行研究の引用構文（-다고 / -라고 / -다는 점에서）",
@@ -6624,7 +8859,7 @@
     {
       "id": "grm_ko_09",
       "language": "ko",
-      "order": 46,
+      "order": 56,
       "level": "academic",
       "title": "고급 학술 구문 (-(으)ㄹ 뿐만 아니라 / -기 마련이다 / -(으)ㄹ수록)",
       "titleJa": "上級論文構文（〜だけでなく・〜するほど・〜に反して・〜せざるを得ない）",
@@ -6730,7 +8965,7 @@
     {
       "id": "grm_ko_27",
       "language": "ko",
-      "order": 47,
+      "order": 57,
       "level": "academic",
       "title": "의존명사(형식명사) 완전 공략: 것 · 수 · 바 · 점 · 측면 · 가운데 · 채 · 탓",
       "titleJa": "【学術文体】依存名詞（形式名詞）の完全攻略（바・점・측면・채・가운데・나머지）",
@@ -6834,7 +9069,7 @@
     {
       "id": "grm_ko_28",
       "language": "ko",
-      "order": 48,
+      "order": 58,
       "level": "academic",
       "title": "추측 · 완곡 · 학술 헤징: -듯하다 / -편이다 / -셈이다 / -것으로 보인다",
       "titleJa": "【学術文体】推量・婉曲・学術ヘッジング（-듯하다 / -편이다 / -것으로 보인다）",
@@ -6928,7 +9163,7 @@
     {
       "id": "grm_ko_29",
       "language": "ko",
-      "order": 49,
+      "order": 59,
       "level": "academic",
       "title": "논문의 접속부사 지도: 즉 · 따라서 · 반면 · 한편 · 나아가 · 요컨대",
       "titleJa": "【学術文体】論文の論理展開マップ（接続副詞でパラグラフの骨格を即読する）",
@@ -7021,7 +9256,7 @@
     {
       "id": "grm_ko_30",
       "language": "ko",
-      "order": 50,
+      "order": 60,
       "level": "academic",
       "title": "한국어 장문 해체술: 다중 관형절 · 이중부정(-지 않을 수 없다) · 병렬 구조",
       "titleJa": "【学術文体】韓国語長文の解体術（重層連体節・二重否定・二項対立の攻略）",
@@ -7109,7 +9344,7 @@
     {
       "id": "grm_ko_51",
       "language": "ko",
-      "order": 51,
+      "order": 61,
       "level": "academic",
       "title": "명사화 -(으)ㅁ의 학술 풀활용: -(으)ㅁ을 알 수 있다 · -(으)ㅁ에 따라 · -(으)ㅁ으로써",
       "titleJa": "【論文構文】名詞化 -(으)ㅁ の学術フル活用（-(으)ㅁ을 / -(으)ㅁ에 따라 / -(으)ㅁ으로써）",
@@ -7308,7 +9543,7 @@
     {
       "id": "grm_ko_52",
       "language": "ko",
-      "order": 52,
+      "order": 62,
       "level": "academic",
       "title": "인용의 축약형 완전 공략: -다는 / -라는 / -자는 / -냐는 · -(이)란 · -대요",
       "titleJa": "【論文構文】引用の縮約形完全攻略（-다는 / -라는 / -자는 / -냐는・-(이)란・口語 -대요）",
@@ -7508,7 +9743,7 @@
     {
       "id": "grm_ko_53",
       "language": "ko",
-      "order": 53,
+      "order": 63,
       "level": "academic",
       "title": "선행 연구 언급·평가·비판 구문: -에 따르면 · -이 지적했듯이 · -의 관점에서 · -에는 한계가 있다",
       "titleJa": "【論文構文】先行研究への言及・評価・限界指摘の構文（引用→賛同→批判的検討の型）",
@@ -7703,7 +9938,7 @@
     {
       "id": "grm_ko_54",
       "language": "ko",
-      "order": 54,
+      "order": 64,
       "level": "academic",
       "title": "인과·기원·전제·계기의 고급 구문: -에 기인하다 · -에서 비롯되다 · -을 전제로 · -에 힘입어 · -을 계기로",
       "titleJa": "【論文構文】因果・起源・前提・契機の高度構文（起因・由来・前提・恩恵・契機）",
@@ -7903,7 +10138,7 @@
     {
       "id": "grm_ko_55",
       "language": "ko",
-      "order": 55,
+      "order": 65,
       "level": "academic",
       "title": "확장·초월·비한정·불문의 고급 구문: -에 그치지 않고 · -을 넘어 · -에 국한되지 않고 · -을 막론하고",
       "titleJa": "【論文構文】拡張・超越・非限定・不問の高度構文（〜にとどまらず / 〜を超えて / 〜を問わず）",
@@ -8098,7 +10333,7 @@
     {
       "id": "grm_ko_56",
       "language": "ko",
-      "order": 56,
+      "order": 66,
       "level": "academic",
       "title": "강렬한 대조·부정 증폭·역전의 구문: -기는커녕 · -기는 하지만 · -(으)ㄴ/는 데 반해 · 오히려",
       "titleJa": "【論文構文】強烈な対照・否定増幅・逆転の高度構文（-기는커녕・-기는 하지만・-는 데 반해・오히려）",
@@ -8292,7 +10527,7 @@
     {
       "id": "grm_ko_57",
       "language": "ko",
-      "order": 57,
+      "order": 67,
       "level": "academic",
       "title": "필연·개연·가치·경향의 고급 양태: -(으)ㄹ 수밖에 없다 · -기 마련이다 · -(으)ㄹ 법하다 · -(으)ㄹ 만하다",
       "titleJa": "【論文構文】必然・蓋然・価値・傾向の高度モダリティ（〜せざるを得ない / 〜ものだ / 〜に値する）",
@@ -8482,7 +10717,7 @@
     {
       "id": "grm_ko_58",
       "language": "ko",
-      "order": 58,
+      "order": 68,
       "level": "academic",
       "title": "일상어 → 논문어 변환 사전: 고유어 ↔ 한자어 학술 페어 총정리",
       "titleJa": "【論文構文】日常語→論文語 変換辞典（固有語↔漢字語の学術ペア：보다→고찰하다・다르다→상이하다）",
@@ -8701,7 +10936,7 @@
     {
       "id": "grm_ko_59",
       "language": "ko",
-      "order": 59,
+      "order": 69,
       "level": "academic",
       "title": "논문 섹션별 정형 프레이즈 총람: 초록 · 서론 · 본론 · 결론 · 향후 과제",
       "titleJa": "【論文構文】論文セクション別の定型フレーズ総覧（抄録・序論・先行研究・分析・結論・今後の課題）",
@@ -8901,7 +11136,7 @@
     {
       "id": "grm_ko_60",
       "language": "ko",
-      "order": 60,
+      "order": 70,
       "level": "academic",
       "title": "초장문·다중 인용·각주·문장부호 실전 독해 메서드",
       "titleJa": "【論文構文】超長文・多重引用・脚注・約物の読解実践メソッド（『』《》〈〉・括弧漢字・主語補完）",

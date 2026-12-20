@@ -63,10 +63,7 @@ async function callLLM({ settings, systemPrompt, userPrompt, pdfBase64 = null, j
     const body = {
       system_instruction: { parts: [{ text: systemPrompt }] },
       contents: [{ role: 'user', parts }],
-      generationConfig: {
-        temperature: 0.25,
-        ...(jsonMode ? { responseMimeType: 'application/json' } : {})
-      }
+      ...(jsonMode ? { generationConfig: { responseMimeType: 'application/json' } } : {})
     };
 
     const res = await fetchJsonWithOptionalProxy(
@@ -102,7 +99,6 @@ async function callLLM({ settings, systemPrompt, userPrompt, pdfBase64 = null, j
 
   const body = {
     model,
-    temperature: 0.25,
     messages: [
       { role: 'system', content: systemPrompt },
       { role: 'user', content: userPrompt }
@@ -118,10 +114,22 @@ async function callLLM({ settings, systemPrompt, userPrompt, pdfBase64 = null, j
   };
 
   let res = await fetchJsonWithOptionalProxy(endpoint, headers, body, Boolean(settings.useLocalProxy));
-  if (!res.ok && jsonMode && res.status === 400) {
+  if (!res.ok && res.status === 400) {
     const errText = await res.clone().text().catch(() => '');
-    if (errText.includes('response_format')) {
+    let retried = false;
+    if (jsonMode && errText.includes('response_format')) {
       delete body.response_format;
+      retried = true;
+    }
+    if (errText.includes('temperature') && 'temperature' in body) {
+      delete body.temperature;
+      retried = true;
+    }
+    if (errText.includes('system') && body.messages?.[0]?.role === 'system') {
+      body.messages[0].role = 'developer';
+      retried = true;
+    }
+    if (retried) {
       res = await fetchJsonWithOptionalProxy(endpoint, headers, body, Boolean(settings.useLocalProxy));
     }
   }

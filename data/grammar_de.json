@@ -3428,9 +3428,2189 @@
       ]
     },
     {
-      "id": "grm_de_03",
+      "id": "grm_de_61",
       "language": "de",
       "order": 23,
+      "level": "refresher",
+      "title": "Verschmelzungen: Präposition + Artikel (im, am, zum, zur, ins...)",
+      "titleJa": "【基礎・命救い】前置詞＋定冠詞の縮約形完全ガイド（im / am / zum / zur / vom / beim / ins / ans / aufs）",
+      "titleEn": "[Refresher] Preposition + Article Contractions Complete Guide (im, am, zum, zur, ins...)",
+      "summaryJa": "ドイツ語の論文や解説を開くと、im・am・zum・zur・vom・beim・ins・ans・aufs といった2〜4文字の小さな語が毎行のように出てきます。これらは独立した新しい前置詞ではなく、「前置詞＋定冠詞（dem / der / das）」が発音しやすいように合体しただけの縮約形です！たとえば im は in + dem、zur は zu + der、ins は in + das の短縮版です。つまり語尾の -m を見たら「男性か中性の3格（〜の中で・〜のもとで）」、-r を見たら「女性3格」、-s を見たら「中性4格（〜の中へ・〜の上へ）」と、なんと名詞の性と格まで一発で逆算できる超親切な道標なのです。なお、後ろに関係節で限定したいとき（例：in dem Jahr, in dem...）は縮約せず離して書きます。",
+      "summaryEn": "Every single page of German scholarship is dotted with tiny words like im, am, zum, zur, vom, beim, ins, ans, and aufs. Good news: these are not new prepositions to memorize! They are simply natural contractions of a preposition plus a definite article (dem, der, or das)—much like English 'don't' or French 'au' and 'du'. Even better, their final letter acts as an instant X-ray into the noun's gender and case: '-m' (im, am, zum, vom, beim) always equals '+ dem' (masculine or neuter Dative), '-r' (zur) always equals '+ der' (feminine Dative), and '-s' (ins, ans, aufs) always equals '+ das' (neuter Accusative, usually showing motion or direction). When German intentionally leaves them uncontracted—such as 'in dem Jahr, in dem...'—it signals emphasis or an upcoming relative clause pointing to that specific noun.",
+      "keyTipJa": "【縮約形・一秒解読チェック】① 語尾が -m（im / am / zum / vom / beim）なら必ず「＋dem（男性/中性3格）」！② zur だけ語尾が -r で「zu + der（女性3格）」！③ 語尾が -s（ins / ans / aufs）なら必ず「＋das（中性4格＝方向・移動）」。④ あえて in dem のように離れていたら「まさにその〜（直後に関係節が続くことが多い）」の強調サインです。",
+      "keyTipEn": "[One-Second Contraction Decoder] (1) Final '-m' (im, am, zum, vom, beim) ALWAYS unpacks to '+ dem' (masc./neut. Dative). (2) 'zur' is the sole standard '-r' contraction ('zu + der', fem. Dative). (3) Final '-s' (ins, ans, aufs) ALWAYS unpacks to '+ das' (neuter Accusative, typically motion or figurative target). (4) If you see uncontracted 'in dem' or 'an dem' in formal prose, expect a specific demonstrative ('in THAT year') often followed by a relative clause.",
+      "tables": [
+        {
+          "titleJa": "最重要！3格（Dativ）の縮約形6選（語尾 -m = dem / -r = der）",
+          "titleEn": "Essential Dative Contractions (-m = + dem, -r = + der)",
+          "headers": [
+            "縮約形",
+            "元の形 (分解)",
+            "性と格のヒント",
+            "基本の意味",
+            "音楽学・人文フレーズ例"
+          ],
+          "rows": [
+            [
+              "im",
+              "in + dem",
+              "男性 / 中性 3格",
+              "〜の中で / 〜年に（場所・時）",
+              "im ersten Satz（第1楽章で）／ im Jahr 1804（1804年に）"
+            ],
+            [
+              "am",
+              "an + dem",
+              "男性 / 中性 3格",
+              "〜のそばで / 〜の初めに / 最上級",
+              "am Anfang（冒頭で）／ am Klavier（ピアノに向かって）"
+            ],
+            [
+              "zum",
+              "zu + dem",
+              "男性 / 中性 3格",
+              "〜へ / 〜のために / 〜として",
+              "zum Beispiel（例えば）／ zum Thema（主題について）"
+            ],
+            [
+              "zur",
+              "zu + der",
+              "女性 3格",
+              "〜へ / 〜のために（女性名詞専用）",
+              "zur Musikgeschichte（音楽史について）／ zur Zeit（当時）"
+            ],
+            [
+              "vom",
+              "von + dem",
+              "男性 / 中性 3格",
+              "〜から / 〜によって / 〜の",
+              "vom Komponisten（作曲家によって）／ vom Barock bis heute"
+            ],
+            [
+              "beim",
+              "bei + dem",
+              "男性 / 中性 3格",
+              "〜のもとで / 〜の際に（動詞の名詞化）",
+              "beim Hören（聴く際に）／ beim ersten Lesen（初見の際に）"
+            ]
+          ],
+          "speakCols": [
+            0,
+            1,
+            4
+          ]
+        },
+        {
+          "titleJa": "方向・対象を表す4格（Akkusativ）の縮約形6選（語尾 -s = das）",
+          "titleEn": "Accusative Contractions (-s = + das, Neuter Singular)",
+          "headers": [
+            "縮約形",
+            "元の形 (分解)",
+            "性と格のヒント",
+            "基本の意味・ニュアンス",
+            "音楽学・人文フレーズ例"
+          ],
+          "rows": [
+            [
+              "ins",
+              "in + das",
+              "中性 4格（移動・変化）",
+              "〜の中へ / 〜（の状態）へと",
+              "ins Konzert gehen（演奏会へ行く）／ ins Zentrum rücken（中心に据える）"
+            ],
+            [
+              "ans",
+              "an + das",
+              "中性 4格（接近・到達）",
+              "〜の際へ / 〜（限界・終わり）まで",
+              "ans Licht bringen（明るみに出す）／ ans Ende gelangen（終わりに達する）"
+            ],
+            [
+              "aufs",
+              "auf + das",
+              "中性 4格（上方・強調）",
+              "〜の上へ / 〜に（最大限に）",
+              "aufs Neue（新たに）／ aufs Engste verbunden（極めて密接に結びついた）"
+            ],
+            [
+              "durchs",
+              "durch + das",
+              "中性 4格（通過）",
+              "〜を通って / 〜を通じて",
+              "durchs ganze Werk（作品全体を通して）"
+            ],
+            [
+              "fürs",
+              "für + das",
+              "中性 4格（目的・対象）",
+              "〜のために / 差し当たり",
+              "fürs Publikum（聴衆のために）／ fürs Erste（さしあたり）"
+            ],
+            [
+              "ums",
+              "um + das",
+              "中性 4格（周囲・核心）",
+              "〜の周りを / 〜をめぐって",
+              "Es geht ums Prinzip.（原則の問題だ）／ ums Jahr 1800（1800年頃に）"
+            ]
+          ],
+          "speakCols": [
+            0,
+            1,
+            4
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Im dritten Satz rückt das Violoncello plötzlich ins Zentrum des klanglichen Geschehens.",
+          "highlight": "Im (= in dem, 3格・場所) ... ins (= in das, 4格・移動)",
+          "ja": "第3楽章において、チェロが突然、音響的出来事の中心へと躍り出る。（Im は「〜の中で」の静止3格、ins は「〜の中へ」の移動4格という美しい対比！）",
+          "en": "In the third movement, the cello suddenly moves into the center of the sonic action. (Notice the textbook contrast: 'Im' = static Dative 'in the', 'ins' = directional Accusative 'into the'.)"
+        },
+        {
+          "text": "Beim wiederholten Hören der Partitur fallen feine Bezüge zur Tradition des Barocks auf.",
+          "highlight": "Beim (= bei dem, 〜の際に) ... zur (= zu der, 女性3格)",
+          "ja": "総譜を繰り返し聴く際に、バロックの伝統との繊細な結びつきが目に留まる。（beim＋大文字の動詞＝「〜するときに」、zur は女性名詞 die Tradition のサイン！）",
+          "en": "Upon repeated listening to the score, subtle connections to the Baroque tradition become noticeable. ('Beim' + capitalized infinitive means 'when listening'; 'zur' confirms feminine 'Tradition'.)"
+        },
+        {
+          "text": "Der Brief stammt vom Verleger und wurde am 14. Mai 1824 in dem Haus verfasst, das heute ein Museum ist.",
+          "highlight": "vom (= von dem) ... am (= an dem) ... in dem Haus, das... (非縮約＝関係節の強調)",
+          "ja": "その手紙は出版者からのもので、1824年5月14日に、現在博物館となっているまさにその家で書かれた。（後ろに関係節 das... が続くため im ではなく in dem と離して強調している！）",
+          "en": "The letter comes from the publisher and was written on May 14, 1824, in the very house that is now a museum. ('in dem Haus' stays uncontracted because the relative clause specifies which house.)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「zur Aufführung gelangen（上演に至る）」の zur を元の「前置詞＋定冠詞」に分解するとどれですか？",
+          "promptEn": "Unpack the contraction 'zur' in 'zur Aufführung gelangen' (to reach performance).",
+          "targetText": "Das späte Werk gelangte erst nach dem Tod des Komponisten zur Aufführung.",
+          "options": [
+            {
+              "labelJa": "zu + dem（男性または中性3格）",
+              "labelEn": "zu + dem (masculine or neuter Dative)",
+              "correct": false
+            },
+            {
+              "labelJa": "zu + der（女性3格）",
+              "labelEn": "zu + der (feminine Dative)",
+              "correct": true
+            },
+            {
+              "labelJa": "zu + das（中性4格）",
+              "labelEn": "zu + das (neuter Accusative)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！-ung で終わる名詞（die Aufführung）は100%女性名詞なので、3格支配の zu と合体すると「zu + der = zur」になります。zur を見たら後ろの名詞は女性単数と即断できます！",
+          "feedbackEn": "Correct! Nouns ending in '-ung' (die Aufführung) are always feminine, so 'zu' (which always takes Dative) fuses with 'der' into 'zur'."
+        },
+        {
+          "promptJa": "「im Archiv」と「ins Archiv」の意味の決定的な違いはどれですか？",
+          "promptEn": "What is the key difference in meaning between 'im Archiv' and 'ins Archiv'?",
+          "targetText": "Die Handschrift liegt im Archiv. / Man bringt die Handschrift ins Archiv.",
+          "options": [
+            {
+              "labelJa": "im Archiv は「アーカイブの中で（場所・3格）」、ins Archiv は「アーカイブの中へ（移動・4格）」",
+              "labelEn": "'im Archiv' = inside the archive (static location, Dat.); 'ins Archiv' = into the archive (motion, Acc.)",
+              "correct": true
+            },
+            {
+              "labelJa": "im Archiv は単数、ins Archiv は複数形を表す",
+              "labelEn": "'im Archiv' is singular, while 'ins Archiv' is plural",
+              "correct": false
+            },
+            {
+              "labelJa": "意味はまったく同じで、ins のほうが古風な文体である",
+              "labelEn": "They mean the exact same thing; 'ins' is merely archaic",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "完璧です！im = in + dem（3格＝どこに？の静止場所）、ins = in + das（4格＝どこへ？の方向・移動）。語尾の -m と -s の一文字だけで静と動を見分けられます。",
+          "feedbackEn": "Spot on! 'im' (= in + dem) marks Dative static location ('where?'), while 'ins' (= in + das) marks Accusative direction ('where to?')."
+        },
+        {
+          "promptJa": "論文に「in dem Jahr, in dem Mahler starb（マーラーが亡くなったまさにその年に）」とあり、im Jahr ではなくあえて in dem Jahr と書いてある理由は？",
+          "promptEn": "Why does an academic sentence write 'in dem Jahr, in dem Mahler starb' instead of contracting to 'im Jahr'?",
+          "targetText": "In dem Jahr, in dem Mahler starb, entstand dieses Schlüsselwerk.",
+          "options": [
+            {
+              "labelJa": "Jahr は女性名詞なので im に縮約できないから",
+              "labelEn": "Because 'Jahr' is feminine and cannot contract to 'im'",
+              "correct": false
+            },
+            {
+              "labelJa": "書き間違いであり、正しくは必ず im Jahr と書くべきだから",
+              "labelEn": "It is a typo; German always requires 'im Jahr'",
+              "correct": false
+            },
+            {
+              "labelJa": "直後の関係節で「まさにその年」と特定・強調しているため、定冠詞 dem を縮約せず独立させているから",
+              "labelEn": "Because the following relative clause singles out 'that specific year', keeping 'dem' uncontracted for emphasis",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "大正解！通常は im Jahr 1911 と縮約しますが、「〜したまさにその年」のように関係節や対比で指示的に強調したいときは、in dem のように離して書くのがドイツ語の流儀です。",
+          "feedbackEn": "Exactly right! While neutral dates contract to 'im Jahr 1911', German keeps 'in dem' uncontracted whenever 'dem' acts as a pointed demonstrative ('in THAT very year') followed by a relative clause."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_62",
+      "language": "de",
+      "order": 24,
+      "level": "refresher",
+      "title": "W-Fragen & Antworten (ja / nein / doch)",
+      "titleJa": "【基礎・命救い】疑問詞（W-Fragen：wer / was / wo / wann / wie / warum / welcher）と返答（ja / nein / doch）",
+      "titleEn": "[Refresher] Question Words (W-Fragen) & Answering with ja / nein / doch",
+      "summaryJa": "英語の 5W1H（who, what, where, when, why, how）にあたるドイツ語の疑問詞は、ほぼすべて W で始まるため「W-Fragen」と呼ばれます。発音も英語とそっくりですが、実は2つだけ要注意の落とし穴があります！ひとつは「wer（誰）＝英語の who」と「wo（どこ）＝英語の where」が英語と逆っぽく見えやすいこと（wer に r があるので where と勘違いしがち！）。もうひとつは返答の魔法の言葉「doch」です。否定疑問文（「〜ではないのですか？」）に対して「いいえ、〜ですよ！」と否定をひっくり返して肯定するとき、ドイツ語では ja ではなく必ず doch を使います。さらに学術論文では、疑問詞がそのまま「〜か（間接疑問節）」を導き、動詞を文末へ送る超重要なパーツとして毎ページ登場します。",
+      "summaryEn": "German question words are called W-Fragen because almost all of them start with W—just like English wh-words (plus 'how', which is 'wie' in German!). Two classic pitfalls catch even seasoned bilingual readers off guard. First, 'wer' means WHO and 'wo' means WHERE—many English speakers mentally swap them because 'wer' looks like 'where'! Second, German has a brilliant third answer word alongside 'ja' and 'nein': 'doch'. Whenever a question contains a negation ('nicht' or 'kein') and you want to contradict it ('Yes, actually it IS!'), German requires 'doch' rather than 'ja'. In academic prose, W-words also constantly introduce indirect questions ('Die Frage, warum / wie / inwiefern...'), sending the conjugated verb to the very end of the clause.",
+      "keyTipJa": "【W-Fragen ＆ doch 命救いメモ】① wer＝誰（who）、wo＝どこ（where）！「wohin（どこへ）・woher（どこから）」とセットで覚えれば wo＝場所が一生ブレません。② 否定疑問（「〜ないの？」）を「いや、〜だよ！」と覆すときだけ doch！③ 論文のコンマの後に「, warum ... / , wie ... / , ob ...」が来たら「なぜ〜か／どのように〜か／〜かどうか」の間接疑問節で、動詞は文末にあります。",
+      "keyTipEn": "[W-Fragen & doch Survival Checklist] (1) Never swap 'wer' (WHO) and 'wo' (WHERE)—anchor 'wo' with 'wohin' (where to) and 'woher' (where from). (2) Use 'doch' ONLY to contradict a negative question or negative statement ('Yes, on the contrary!'). (3) After a comma in scholarly prose, any W-word or 'ob' ('whether') opens an indirect question whose conjugated verb sits at the very end.",
+      "tables": [
+        {
+          "titleJa": "疑問詞（W-Fragen）完全マップ — 英語とのズレを一発解消",
+          "titleEn": "Complete W-Fragen Map — Fixing English Mix-Ups for Good",
+          "headers": [
+            "ドイツ語疑問詞",
+            "日本語",
+            "English",
+            "音楽学の疑問文・間接疑問例"
+          ],
+          "rows": [
+            [
+              "wer / wessen / wem / wen",
+              "誰が / 誰の / 誰に / 誰を",
+              "who / whose / whom",
+              "Wer dirigierte die Uraufführung?（誰が初演を指揮したか？）"
+            ],
+            [
+              "was",
+              "何が / 何を",
+              "what",
+              "Was bedeutet diese Vortragsbezeichnung?（この発想記号は何を意味するか？）"
+            ],
+            [
+              "wo / wohin / woher",
+              "どこで / どこへ / どこから",
+              "where / where to / from where",
+              "Wo liegt das Autograph heute?（自筆譜は今日どこにあるか？）"
+            ],
+            [
+              "wann",
+              "いつ",
+              "when",
+              "Wann entstand die erste Fassung?（初稿はいつ成立したか？）"
+            ],
+            [
+              "wie (wie viel / wie lange)",
+              "どのように（どれほど）",
+              "how (how much / how long)",
+              "Wie entwickelt sich das Hauptthema?（第1主題はどう展開するか？）"
+            ],
+            [
+              "warum / weshalb / wieso",
+              "なぜ（学術では weshalb も頻出）",
+              "why",
+              "Es ist unklar, weshalb der Satz gestrichen wurde.（なぜその楽章が削除されたか不明だ）"
+            ],
+            [
+              "welcher / welche / welches",
+              "どの〜（後ろの名詞に合わせて格変化）",
+              "which (declines like der/die/das)",
+              "Welche Rolle spielt der Kontrapunkt?（対位法はどの役割を果たすか？）"
+            ],
+            [
+              "worüber / womit / worin",
+              "何について / 何で / 何の中に",
+              "about what / with what / in what",
+              "Worin besteht der stilistische Bruch?（様式的断絶は何にあるか？）"
+            ]
+          ],
+          "speakCols": [
+            0,
+            3
+          ]
+        },
+        {
+          "titleJa": "ja / nein / doch の使い分けと、論文に頻出する間接疑問（ob / W-Wort）",
+          "titleEn": "Answering with ja / nein / doch & Academic Indirect Questions",
+          "headers": [
+            "質問のタイプ",
+            "ドイツ語の例",
+            "返答・構造のルール",
+            "意味・日本語訳"
+          ],
+          "rows": [
+            [
+              "肯定の質問に YES",
+              "Kennen Sie dieses Werk? — Ja, sehr gut.",
+              "ja（はい、そうです）",
+              "この作品をご存知ですか？— はい、よく知っています。"
+            ],
+            [
+              "肯定の質問に NO",
+              "Kennen Sie dieses Werk? — Nein, noch nicht.",
+              "nein（いいえ、違います）",
+              "この作品をご存知ですか？— いいえ、まだです。"
+            ],
+            [
+              "否定の質問を覆す YES",
+              "Ist das Autograph nicht erhalten? — Doch, es liegt in Wien!",
+              "doch（いいえ、実は〜ですよ！）",
+              "自筆譜は現存しないのですか？— いえ、ありますよ！ウィーンにあります！"
+            ],
+            [
+              "否定の質問に同意する NO",
+              "Gibt es keine Aufnahme? — Nein, leider nicht.",
+              "nein（はい／いいえ、ありません）",
+              "録音はないのですか？— ええ、残念ながらありません。"
+            ],
+            [
+              "論文の間接疑問節 (ob / W-)",
+              "Es bleibt offen, ob und wie Bach das Stück überarbeitete.",
+              "接続詞 ob（〜かどうか）＋動詞文末",
+              "バッハがその曲を改訂したかどうか、またどう改訂したかは未解明のままだ。"
+            ]
+          ],
+          "speakCols": [
+            1
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Die zentrale Frage lautet, warum Schubert die Sinfonie nach dem zweiten Satz abbrach.",
+          "highlight": ", warum ... abbrach (間接疑問節：動詞 abbrach が文末！)",
+          "ja": "中心的な問いは、なぜシューベルトが第2楽章のあとでその交響曲を中断したのか、ということである。（論文では直接の？より、この「コンマ＋疑問詞＋文末動詞」の間接疑問が圧倒的に頻出！）",
+          "en": "The central question is why Schubert broke off the symphony after the second movement. (In scholarly prose, indirect questions with comma + W-word + verb-final word order far outnumber direct questions.)"
+        },
+        {
+          "text": "Wem widmete Beethoven die Eroica ursprünglich, und woher stammt der spätere Titel?",
+          "highlight": "Wem (誰に＝3格) ... woher (どこから)",
+          "ja": "ベートーヴェンは『英雄』を当初誰に献呈し、のちの標題はどこから由来するのか？（wer の3格 wem が「誰に」、woher が「どこから」を一語で表現！）",
+          "en": "To whom did Beethoven originally dedicate the Eroica, and where does the later title come from? ('Wem' is the Dative of 'wer'; 'woher' packs 'from where' into one word.)"
+        },
+        {
+          "text": "Spielt die Harmonik in diesem Abschnitt keine Rolle? — Doch, sie trägt die gesamte Spannung!",
+          "highlight": "keine Rolle ...? — Doch (否定疑問を覆す「いいえ、大ありです！」)",
+          "ja": "この部分で和声はまったく役割を果たしていないのか？— いや、とんでもない、和声こそが全体の緊張を担っている！（否定語 keine をひっくり返すときは必ず doch！）",
+          "en": "Does harmony play no role in this passage? — On the contrary (doch), it carries the entire tension! ('Doch' overturns the negative assumption in 'keine Rolle'.)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "英語の who / where と混同しやすい超頻出ペア！次の文の「Wer」と「wo」の正しい組み合わせはどれですか？",
+          "promptEn": "Don't fall for the classic English mix-up! Identify 'Wer' and 'wo' in this sentence.",
+          "targetText": "Wer hat das Manuskript gefunden, und wo wird es aufbewahrt?",
+          "options": [
+            {
+              "labelJa": "Wer＝どこで、wo＝誰が",
+              "labelEn": "Wer = where, wo = who",
+              "correct": false
+            },
+            {
+              "labelJa": "Wer＝誰が、wo＝どこで",
+              "labelEn": "Wer = who, wo = where",
+              "correct": true
+            },
+            {
+              "labelJa": "Wer＝いつ、wo＝なぜ",
+              "labelEn": "Wer = when, wo = why",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！Wer＝誰が（who）、wo＝どこで（where）です。「その手稿を誰が見つけ、それはどこに保管されているのか？」という意味になります。wo-hin（どこへ）・wo-her（どこから）と一緒に覚えると二度と迷いません！",
+          "feedbackEn": "Correct! 'Wer' = who, 'wo' = where: 'Who found the manuscript, and where is it kept?' Pairing 'wo' with 'wohin' (where to) and 'woher' (where from) locks it in permanently."
+        },
+        {
+          "promptJa": "同僚に「Kennen Sie diesen Aufsatz noch nicht?（この論文はまだご存知ないのですか？）」と聞かれ、「いいえ、もう読みましたよ！」と否定を覆して答えたいとき、冒頭の一語はどれですか？",
+          "promptEn": "A colleague asks: 'Kennen Sie diesen Aufsatz noch nicht?' You HAVE already read it. Which word must open your reply?",
+          "targetText": "Kennen Sie diesen Aufsatz noch nicht? — ___, ich habe ihn schon gelesen!",
+          "options": [
+            {
+              "labelJa": "Ja",
+              "labelEn": "Ja",
+              "correct": false
+            },
+            {
+              "labelJa": "Nein",
+              "labelEn": "Nein",
+              "correct": false
+            },
+            {
+              "labelJa": "Doch",
+              "labelEn": "Doch",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "大正解！否定語（nicht / kein）を含んだ質問を「いや、そんなことはない（実は〜だ）！」とひっくり返すときは、ja ではなく必ず「Doch」を使います。日本語の「いえ、読みましたよ！」のニュアンスにぴったりです。",
+          "feedbackEn": "Spot on! Because the question contains 'nicht', contradicting it requires 'Doch!' ('Yes, actually I have!'). Using 'Ja' here would sound unnatural or confusing in German."
+        },
+        {
+          "promptJa": "学術書でよく見る「Worin liegt der Unterschied?」の「Worin」の意味はどれですか？",
+          "promptEn": "What does 'Worin' mean in the common scholarly question 'Worin liegt der Unterschied?'",
+          "targetText": "Worin liegt der entscheidende Unterschied zwischen beiden Fassungen?",
+          "options": [
+            {
+              "labelJa": "何の中に（＝どこに／どの点に）",
+              "labelEn": "in what / wherein (what does it consist in)",
+              "correct": true
+            },
+            {
+              "labelJa": "誰のために",
+              "labelEn": "for whom",
+              "correct": false
+            },
+            {
+              "labelJa": "いつまでに",
+              "labelEn": "by when",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "完璧です！wo + (r) + 前置詞（in / über / mit / auf など）は「何〜？」という事物の疑問詞を作ります。Worin liegt...?＝「違いはどの点にあるのか？（Wherein lies...?）」は論文の定番中の定番です！",
+          "feedbackEn": "Excellent! 'wo(r)-' + preposition creates 'what + preposition' for things (not people): 'worin' = 'in what / wherein', 'worüber' = 'about what', 'womit' = 'with what'."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_63",
+      "language": "de",
+      "order": 25,
+      "level": "refresher",
+      "title": "Die n-Deklination (Schwache Substantive)",
+      "titleJa": "【基礎・命救い】名詞の弱変化（n-Deklination：der Komponist → des Komponisten — 単数なのに -en が付く罠！）",
+      "titleEn": "[Refresher] Weak Nouns (n-Deklination: Why Singular 'der Komponist' Takes '-en')",
+      "summaryJa": "ドイツ語を読み始めた人が必ず一度はパニックになる罠――それが「der Komponist（その作曲家）」なのに、少し先では「des Komponisten」「dem Komponisten」「den Komponisten」と、まるで複数形みたいな -en が付いている現象です！実はこれ、複数形ではなく「弱変化名詞（n-Deklination）」と呼ばれる特定の男性名詞グループだけのルールなのです。仕組みは拍子抜けするほど単純で、「1格単数（der Komponist）以外の、2格・3格・4格の単数すべてに -n または -en を付ける」だけ！しかも対象の大半は音楽学・人文学に溢れる人物名詞（-ist, -ent, -ant, -oge, -e で終わる男性名詞：Komponist, Dirigent, Pianist, Student, Experte, Mensch など）です。単数か複数かは名詞の語尾ではなく、直前の冠詞（des / dem / den vs die / der）を見れば100%見分けられます！",
+      "summaryEn": "One of the biggest shocks for readers returning to German is seeing 'des Komponisten', 'dem Dirigenten', or 'den Pianisten' and thinking: 'Wait—isn't -en a plural ending?! Why is the article singular?!' Meet the n-Deklination (weak nouns): a distinct group of almost exclusively masculine nouns (mostly people and professions, plus a handful of abstract nouns) that add '-n' or '-en' in EVERY case except Nominative singular! That means singular Genitive, Dative, and Accusative all look identical to the plural form ('Komponisten'). Even better, you don't have to guess which nouns behave this way: nearly all masculine nouns ending in -ist, -ent, -ant, -oge, -at, or -e belong to this club. To tell singular from plural instantly, ignore the '-en' on the noun and trust the article in front of it ('des/dem/den' = singular; 'die' = plural).",
+      "keyTipJa": "【単数なのに -en を見抜く3カ条】① -ist（Komponist / Pianist）・-ent（Dirigent / Student）・-oge（Musikologe）・-e の男性人名（Experte / Kollege）は弱変化！② 単数か複数かは名詞ではなく冠詞で判定（dem Komponisten＝単数「その作曲家に」、den Komponisten＝男性単数4格「その作曲家を」か複数3格「作曲家たちに」の2択なので動詞・前置詞で確認！）。③ 例外的に2格で -ns になる少数派（der Name → des Namens、das Herz → des Herzens）も知っておけば無敵です。",
+      "keyTipEn": "[3-Point Weak-Noun Survival Guide] (1) Spot the triggers: masculine nouns ending in -ist, -ent, -ant, -oge, -at, or -e (Komponist, Dirigent, Student, Kollege, Mensch) take -(e)n everywhere outside Nominative singular. (2) Trust the article, not the noun ending: 'des/dem Komponisten' is always singular; watch out for 'den Komponisten', which can be masculine singular Accusative OR plural Dative—check the verb or preposition! (3) Note the tiny '-ns' Genitive subgroup: 'der Name -> des Namens', 'der Gedanke -> des Gedankens', and the lone neuter member 'das Herz -> des Herzens'.",
+      "tables": [
+        {
+          "titleJa": "弱変化名詞の格変化一覧（1格単数以外はぜんぶ -en / -n！）",
+          "titleEn": "Weak Noun Declension Grid (Everything Outside Nom. Singular Adds -(e)n)",
+          "headers": [
+            "格・数",
+            "der Komponist (作曲家)",
+            "der Mensch (人間)",
+            "der Name (名前：-ns型)",
+            "das Herz (心：唯一の中性)"
+          ],
+          "rows": [
+            [
+              "1格 単数 (Nom. Sg.)",
+              "der Komponist",
+              "der Mensch",
+              "der Name",
+              "das Herz"
+            ],
+            [
+              "2格 単数 (Gen. Sg.)",
+              "des Komponisten（-s なし！）",
+              "des Menschen",
+              "des Namens（-ns！）",
+              "des Herzens（-ens！）"
+            ],
+            [
+              "3格 単数 (Dat. Sg.)",
+              "dem Komponisten",
+              "dem Menschen",
+              "dem Namen",
+              "dem Herzen"
+            ],
+            [
+              "4格 単数 (Akk. Sg.)",
+              "den Komponisten",
+              "den Menschen",
+              "den Namen",
+              "das Herz（4格は無語尾！）"
+            ],
+            [
+              "複数 全格 (Plural)",
+              "die / der / den / die Komponisten",
+              "die / der / den / die Menschen",
+              "die / der / den / die Namen",
+              "die / der / den / die Herzen"
+            ]
+          ],
+          "speakCols": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "titleJa": "音楽学・人文学で毎日出会う弱変化名詞の語尾パターン7選",
+          "titleEn": "7 High-Frequency Weak-Noun Suffix Groups in Musicology & Humanities",
+          "headers": [
+            "語尾・グループ",
+            "代表語（1格単数）",
+            "2・3・4格単数の形",
+            "音楽学・人文学での頻出例"
+          ],
+          "rows": [
+            [
+              "-ist（〜家・〜奏者）",
+              "der Komponist, der Pianist, der Solist",
+              "des/dem/den Komponisten, Pianisten, Solisten",
+              "das Spätwerk des Komponisten（その作曲家の晩年作）"
+            ],
+            [
+              "-ent / -ant（〜者）",
+              "der Dirigent, der Student, der Rezensent",
+              "des/dem/den Dirigenten, Studenten, Rezensenten",
+              "die Kritik des Rezensenten（評者の批評）"
+            ],
+            [
+              "-oge（〜学者）",
+              "der Musikologe, der Philologe, der Pädagoge",
+              "des/dem/den Musikologen, Philologen, Pädagogen",
+              "ein Aufsatz des Musikologen（その音楽学者の論文）"
+            ],
+            [
+              "-at / -et（専門職・人物）",
+              "der Diplomat, der Poet, der Ästhet",
+              "des/dem/den Diplomaten, Poeten, Ästheten",
+              "aus der Sicht des Ästheten（美学的見地から）"
+            ],
+            [
+              "-graph / -soph",
+              "der Biograph, der Choreograph, der Philosoph",
+              "des/dem/den Biographen, Philosophen",
+              "die These des Philosophen（その哲学者のテーゼ）"
+            ],
+            [
+              "-e の男性人物名詞",
+              "der Experte, der Kollege, der Zeuge, der Franzose",
+              "des/dem/den Experten, Kollegen, Zeugen",
+              "nach Aussage eines Zeugen（ある目撃者の証言によれば）"
+            ],
+            [
+              "短い基本名詞＋-ns型",
+              "der Mensch, der Herr, der Held, der Gedanke",
+              "des Menschen, des Herrn (単数-n!), des Gedankens",
+              "die Entwicklung des Gedankens（着想の展開）"
+            ]
+          ],
+          "speakCols": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Die späten Briefe des Komponisten zeigen seine wachsende Distanz zum Wiener Publikum.",
+          "highlight": "des Komponisten (単数2格！複数ではない)",
+          "ja": "その作曲家の晩年の手紙は、ウィーンの聴衆に対する彼の増大する距離感を示している。（des は男性単数2格なので、Komponisten は「複数の作曲家たち」ではなく「1人の作曲家の」！）",
+          "en": "The composer's late letters show his growing distance from the Viennese audience. ('des' proves 'Komponisten' is singular Genitive—one composer, not plural!)"
+        },
+        {
+          "text": "Der Rezensent lobte den jungen Pianisten für seine klare Artikulation.",
+          "highlight": "Der Rezensent (1格・語尾なし) ... den jungen Pianisten (4格単数・-en付き)",
+          "ja": "評者は、その若きピアニストの明晰なアーティキュレーションを称賛した。（同じ弱変化名詞でも、主語1格の Rezensent は無語尾、目的語4格の Pianisten には -en が付く！）",
+          "en": "The reviewer praised the young pianist for his clear articulation. (Both nouns are weak: Nominative 'Rezensent' stays bare, while Accusative 'Pianisten' adds '-en'.)"
+        },
+        {
+          "text": "Auf der Grundlage dieses musikalischen Gedankens entfaltet sich der gesamte erste Satz.",
+          "highlight": "dieses musikalischen Gedankens (-ns型の2格単数！)",
+          "ja": "この音楽的着想を土台として、第1楽章全体が展開していく。（der Gedanke は -ns 型弱変化なので、2格単数だけ -n にさらに -s が付いて Gedankens になる！）",
+          "en": "On the basis of this musical idea, the entire first movement unfolds. ('der Gedanke' belongs to the tiny '-ns' Genitive subgroup: 'des Gedankens'.)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「die Partitur des Dirigenten」の「Dirigenten」は単数ですか、複数ですか？",
+          "promptEn": "In 'die Partitur des Dirigenten', is 'Dirigenten' singular or plural?",
+          "targetText": "Auf dem Pult liegt die kommentierte Partitur des Dirigenten.",
+          "options": [
+            {
+              "labelJa": "単数（その1人の指揮者の）— 冠詞 des が男性単数2格だから",
+              "labelEn": "Singular ('of the conductor') — because 'des' is masculine singular Genitive",
+              "correct": true
+            },
+            {
+              "labelJa": "複数（指揮者たちの）— 語尾に -en が付いているから",
+              "labelEn": "Plural ('of the conductors') — because it ends in '-en'",
+              "correct": false
+            },
+            {
+              "labelJa": "単数か複数か文脈だけでは判断できない",
+              "labelEn": "Impossible to tell from the phrase alone",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！-ent で終わる男性名詞 der Dirigent は弱変化名詞なので、単数2格でも -en が付いて「des Dirigenten」になります。もし複数2格なら「der Dirigenten」になるため、des を見た瞬間に単数と確定します！",
+          "feedbackEn": "Correct! 'der Dirigent' is a weak noun, so it takes '-en' in singular Genitive ('des Dirigenten'). Plural Genitive would use 'der' ('der Dirigenten')."
+        },
+        {
+          "promptJa": "「den Studenten」は次の2つの文でそれぞれ単数ですか、複数ですか？前置詞と動詞から見抜いてください。",
+          "promptEn": "Is 'den Studenten' singular or plural in (A) vs. (B)? Use the preposition and verb as clues.",
+          "targetText": "(A) Der Professor fragt den Studenten. / (B) Der Professor spricht mit den Studenten.",
+          "options": [
+            {
+              "labelJa": "(A) も (B) も複数",
+              "labelEn": "Both (A) and (B) are plural",
+              "correct": false
+            },
+            {
+              "labelJa": "(A) は単数（4格・その学生に尋ねる）、(B) は複数（3格・学生たちと話す）",
+              "labelEn": "(A) is singular Accusative ('asks the student'); (B) is plural Dative ('speaks with the students')",
+              "correct": true
+            },
+            {
+              "labelJa": "(A) は複数、(B) は単数",
+              "labelEn": "(A) is plural; (B) is singular",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "見事な見抜き方です！fragen は4格支配なので (A) den Studenten は男性単数4格（もし複数なら die Studenten）。一方 mit は3格支配なので、(B) mit den Studenten は複数3格（もし単数なら mit dem Studenten）と100%判別できます！",
+          "feedbackEn": "Brilliant! 'fragen' takes Accusative, so 'den Studenten' must be masculine singular (plural would be 'die Studenten'). 'mit' takes Dative, so 'mit den Studenten' must be plural (singular would be 'mit dem Studenten')."
+        },
+        {
+          "promptJa": "次のうち、2格単数で「-ns」が付く特殊な弱変化名詞（例：des ___s）に該当する語はどれですか？",
+          "promptEn": "Which of these nouns belongs to the special subgroup that adds '-ns' in Genitive singular?",
+          "targetText": "Die genaue Bedeutung dieses ___ bleibt umstritten.",
+          "options": [
+            {
+              "labelJa": "der Komponist（作曲家）",
+              "labelEn": "der Komponist (composer)",
+              "correct": false
+            },
+            {
+              "labelJa": "der Solist（ソリスト）",
+              "labelEn": "der Solist (soloist)",
+              "correct": false
+            },
+            {
+              "labelJa": "der Name（名前）→ dieses Namens",
+              "labelEn": "der Name (name) -> dieses Namens",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "大正解！der Name（des Namens）や der Gedanke（des Gedankens）は2格単数に -ns が付きます。一方 der Komponist や der Solist は通常の弱変化なので des Komponisten / des Solisten（-s は付かない）となります。",
+          "feedbackEn": "Correct! 'der Name' ('des Namens') and 'der Gedanke' ('des Gedankens') take '-ns' in Genitive singular, whereas standard weak nouns like 'Komponist' and 'Solist' take only '-en'."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_64",
+      "language": "de",
+      "order": 26,
+      "level": "refresher",
+      "title": "Komposita von rechts nach links entschlüsseln",
+      "titleJa": "【基礎・命救い】複合名詞の「右から左」解体入門（最後の一語が性・意味を決める＋つなぎ文字 -s- / -n-）",
+      "titleEn": "[Refresher] Decoding German Compound Nouns Right-to-Left (+ Linking Letters)",
+      "summaryJa": "ドイツ語論文で最も圧倒されるのが、「Aufführungspraxis」「Rezeptionsgeschichte」「Streichquartettsatz」のような30文字近い超ロング単語（複合名詞＝Komposita）です。でも安心してください！これは実は日本語の「演奏・実践」「受容・歴史」「弦楽・四重奏・楽章」をスペースなしでくっつけただけで、構造は日本語と100%同じなのです。解体の鉄則はたったひとつ――「右から左へ読む」こと！一番右の単語（基本語）が「結局それは何なのか（核心の意味）」と「冠詞の性（der/die/das）と複数形」をすべて決定し、その左側の単語はすべて「どんな〜か」を説明する修飾語になります。途中で現れる -s- や -n- や -er- は、発音を滑らかにする接着剤（つなぎ文字＝Fugenelemente）なので、辞書で引くときは削ってパーツごとに見れば一瞬で意味が解けます！",
+      "summaryEn": "Nothing intimidates readers of German scholarship more than 25-letter monsters like 'Aufführungspraxis' or 'Musikgeschichtsschreibung'. Yet German compound nouns (Komposita) are actually your best friend—they work identically to Japanese compound kanji or English 'concert hall', simply written without spaces! One golden rule unlocks every single compound: always read from RIGHT to LEFT. The rightmost noun is the boss (the Grundwort): it determines the core meaning, the grammatical gender (der/die/das), AND the plural form of the entire word. Everything to its left merely narrows down 'what kind of' thing it is. And those sneaky '-s-', '-n-', or '-er-' letters buried in the middle? They are phonetic glue (Fugenelemente) linking the pieces smoothly—strip them mentally when breaking a giant word into tiny, familiar building blocks!",
+      "keyTipJa": "【超ロング名詞・3秒解体手順】① まず一番右のパーツを切り出す（例：Aufführungs-praxis → die Praxis「実践」だから全体も女性名詞 die！）。② 残りの左パーツを右から順に「〜の」でつなぐ（上演の＋実践＝演奏実践）。③ パーツの継ぎ目にある -s-（特に -ung/-tion/-heit/-schaft の直後）や -n- は「接着剤」なので、気にせず切り離して辞書を引きましょう！",
+      "keyTipEn": "[3-Second Compound Decoder] (1) Slice off the rightmost word first: it gives you the core meaning AND the gender of the entire compound ('Aufführungs-praxis' -> 'die Praxis' = feminine!). (2) Read leftward connecting pieces with 'of' or 'for'. (3) Recognize phonetic glue ('-s-' after -ung/-tion/-heit/-schaft, '-n-' after -e, '-er-' from plurals) so you don't mistake it for part of an unfamiliar stem.",
+      "tables": [
+        {
+          "titleJa": "音楽学のロング複合名詞を「右から左」に解体してみよう",
+          "titleEn": "Dissecting Musicology Compounds Right-to-Left",
+          "headers": [
+            "複合名詞 (全体＋性)",
+            "パーツ分解（左→右）",
+            "一番右の核心語（性を決定！）",
+            "右から左への直訳 → 訳語"
+          ],
+          "rows": [
+            [
+              "das Streichquartett",
+              "streichen + das Quartett",
+              "das Quartett（中性）",
+              "擦弦の＋四重奏 → 弦楽四重奏"
+            ],
+            [
+              "die Aufführungspraxis",
+              "Aufführung + -s- + die Praxis",
+              "die Praxis（女性）",
+              "上演の＋実践 → 演奏実践・演奏習慣"
+            ],
+            [
+              "der Konzertsaal",
+              "Konzert + der Saal",
+              "der Saal（男性）",
+              "演奏会の＋ホール → コンサートホール"
+            ],
+            [
+              "die Musikwissenschaft",
+              "Musik + die Wissenschaft",
+              "die Wissenschaft（女性）",
+              "音楽の＋学問 → 音楽学"
+            ],
+            [
+              "die Rezeptionsgeschichte",
+              "Rezeption + -s- + die Geschichte",
+              "die Geschichte（女性）",
+              "受容の＋歴史 → 受容史"
+            ],
+            [
+              "das Klavierkonzert",
+              "Klavier + das Konzert",
+              "das Konzert（中性）",
+              "ピアノの＋協奏曲 → ピアノ協奏曲"
+            ]
+          ],
+          "speakCols": [
+            0,
+            2
+          ]
+        },
+        {
+          "titleJa": "継ぎ目の接着剤「つなぎ文字（Fugenelemente）」6パターン図鑑",
+          "titleEn": "The 6 Linking-Letter Patterns (Fugenelemente) Inside Compounds",
+          "headers": [
+            "つなぎ文字",
+            "よく付く前の語のパターン",
+            "音楽学・人文学の具体例",
+            "解体するとこう見える！"
+          ],
+          "rows": [
+            [
+              "-s-",
+              "-ung / -tion / -heit / -keit / -schaft / -tät の直後（女性名詞でも -s-！）",
+              "Aufführungspraxis, Kompositionstechnik, Forschungsstand",
+              "Aufführung + s + Praxis / Forschung + s + Stand"
+            ],
+            [
+              "-n- / -en-",
+              "-e で終わる名詞・弱変化名詞の直後",
+              "Sonatenform, Bühnenwerk, Notenbild, Opernhaus",
+              "Sonate + n + Form / Bühne + n + Werk / Oper + n + Haus"
+            ],
+            [
+              "-es-",
+              "短い男性・中性名詞の直後（2格由来）",
+              "Jahreszahl, Landesbibliothek, Tageszeit",
+              "Jahr + es + Zahl / Land + es + Bibliothek"
+            ],
+            [
+              "-er-",
+              "複数形が -er になる名詞の直後",
+              "Liederzyklus, Kinderszenen, Bücherregal",
+              "Lied + er + Zyklus / Kind + er + Szenen"
+            ],
+            [
+              "-e-",
+              "一部の短い名詞・動詞語幹の直後",
+              "Tagebuch, Haltebogen, Wartesaal",
+              "Tag + e + Buch / halt + e + Bogen"
+            ],
+            [
+              "なし（直接合体）",
+              "そのまま滑らかに発音できる組み合わせ",
+              "Kammermusik, Klangfarbe, Tonart, Taktart",
+              "Kammer + Musik / Klang + Farbe / Ton + Art"
+            ]
+          ],
+          "speakCols": [
+            2
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Die historische Aufführungspraxis verändert unser Verständnis der barocken Klangfarbe grundlegend.",
+          "highlight": "Aufführung-s-praxis (die Praxis) ... Klang-farbe (die Farbe)",
+          "ja": "歴史的演奏実践（古楽演奏法）は、バロックの音色に対する我々の理解を根本から変える。（どちらも一番右が die Praxis / die Farbe なので、全体が女性名詞になる！）",
+          "en": "Historically informed performance practice fundamentally transforms our understanding of Baroque tone color. (Rightmost 'die Praxis' and 'die Farbe' make both compounds feminine.)"
+        },
+        {
+          "text": "Im Mittelpunkt der Untersuchung steht die Sonatenhauptsatzform bei Joseph Haydn.",
+          "highlight": "Sonate-n-haupt-satz-form (4語連結！核心は最右の die Form)",
+          "ja": "本研究の中心にあるのは、ヨーゼフ・ハイドンにおけるソナタ主楽章形式（ソナタ形式）である。（長大に見えるが、右から「形式 ← 楽章 ← 主要な ← ソナタ」と4つに割れば一瞬！）",
+          "en": "At the center of the study stands sonata-allegro form in Joseph Haydn. (Scary at first glance, yet splitting right-to-left gives 'form <- movement <- main <- sonata' in two seconds!)"
+        },
+        {
+          "text": "Der aktuelle Forschungsstand zur Entstehungsgeschichte dieses Liederzyklus wird im ersten Kapitel zusammengefasst.",
+          "highlight": "Forschung-s-stand / Entstehung-s-geschichte / Lied-er-zyklus",
+          "ja": "この歌曲集の成立史に関する現在の研究状況は、第1章で要約されている。（つなぎ文字 -s- と -er- を見抜ければ、3つの複合名詞がすべて鮮やかに分解できる！）",
+          "en": "The current state of research on the genesis of this song cycle is summarized in the first chapter. (Recognizing '-s-' and '-er-' glue turns three intimidating compounds into crystal-clear phrases.)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "複合名詞「Musikhochschule（音楽大学）」の定冠詞（性）はどれですか？一番右の語から判断してください。（ヒント：die Musik / hoch / die Schule）",
+          "promptEn": "What is the grammatical gender (definite article) of 'Musikhochschule'? Check the rightmost element.",
+          "targetText": "Sie unterrichtet Musiktheorie an ___ Musikhochschule.",
+          "options": [
+            {
+              "labelJa": "der（男性）",
+              "labelEn": "der (masculine)",
+              "correct": false
+            },
+            {
+              "labelJa": "die（女性）— 最後の語 die Schule が女性名詞だから",
+              "labelEn": "die (feminine) — because the final word 'die Schule' is feminine",
+              "correct": true
+            },
+            {
+              "labelJa": "das（中性）— 複合名詞はすべて中性になるから",
+              "labelEn": "das (neuter) — because all compound nouns become neuter",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！複合名詞の性は100%「一番右の名詞」が決めます。die Schule が女性名詞なので、どんなに左に語がくっついても die Musikhochschule は女性名詞です（文中の an＋女性3格なら an der Musikhochschule）。",
+          "feedbackEn": "Correct! The rightmost noun dictates the gender 100% of the time: 'die Schule' is feminine, so 'die Musikhochschule' is feminine (taking 'an der' in Dative)."
+        },
+        {
+          "promptJa": "「die Kompositionslehre」と「die Lehrkomposition」は、同じ2語が逆順になっています。それぞれの正しい意味はどれですか？",
+          "promptEn": "Compare 'die Kompositionslehre' and 'die Lehrkomposition'—same two roots, reversed order!",
+          "targetText": "Kompositionslehre vs. Lehrkomposition (die Komposition = 作曲・作品 / die Lehre = 理論・教授)",
+          "options": [
+            {
+              "labelJa": "Kompositionslehre＝作曲理論（核心は Lehre）、Lehrkomposition＝教育用作品（核心は Komposition）",
+              "labelEn": "Kompositionslehre = composition theory (core: Lehre); Lehrkomposition = didactic composition (core: Komposition)",
+              "correct": true
+            },
+            {
+              "labelJa": "Kompositionslehre＝教育用作品、Lehrkomposition＝作曲理論",
+              "labelEn": "Kompositionslehre = didactic composition; Lehrkomposition = composition theory",
+              "correct": false
+            },
+            {
+              "labelJa": "どちらもまったく同じ「作曲法」を意味する",
+              "labelEn": "Both mean the exact same thing ('composition method')",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！常に「一番右の語＝本体」です。Kompositions-lehre の本体は Lehre（理論・学）、Lehr-komposition の本体は Komposition（作品）。この「右が本体」の感覚が掴めれば複合名詞は完全に味方になります！",
+          "feedbackEn": "Spot on! The rightmost element is always the head noun: 'Kompositions-lehre' is a kind of 'Lehre' (theory), whereas 'Lehr-komposition' is a kind of 'Komposition' (teaching piece)."
+        },
+        {
+          "promptJa": "「die Wirkungsgeschichte（影響史・作用史）」の真ん中にある「-s-」の正体はどれですか？",
+          "promptEn": "What is the '-s-' sitting in the middle of 'Wirkungsgeschichte'?",
+          "targetText": "Die Wirkungsgeschichte der Matthäus-Passion reicht bis in die Gegenwart.",
+          "options": [
+            {
+              "labelJa": "Wirkung が複数形であることを示す印",
+              "labelEn": "A marker showing 'Wirkung' is plural",
+              "correct": false
+            },
+            {
+              "labelJa": "Wirkung が男性名詞2格であることの証明",
+              "labelEn": "Proof that 'Wirkung' is a masculine Genitive noun",
+              "correct": false
+            },
+            {
+              "labelJa": "-ung の後ろに習慣的に入る「つなぎ文字（Fugenelement）」であり、女性名詞の後ろにも付く発音上の接着剤",
+              "labelEn": "A phonetic linking letter (Fugenelement) that routinely follows '-ung' nouns—even though '-ung' nouns are feminine",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "完璧！die Wirkung は女性名詞（通常2格に -s は付かない）ですが、複合名詞のつなぎ目では -ung / -tion / -heit / -keit / -schaft の後ろに必ず発音上の接着剤 -s- が入ります！",
+          "feedbackEn": "Exactly right! Even though 'die Wirkung' is feminine (and never takes '-s' in Genitive on its own), German routinely inserts the linking '-s-' after '-ung', '-tion', '-heit', '-keit', and '-schaft'."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_65",
+      "language": "de",
+      "order": 27,
+      "level": "refresher",
+      "title": "Besitz & Zugehörigkeit: 4 Wege zum 'von / -s'",
+      "titleJa": "【基礎・命救い】所有の表現4パターン完全整理（2格 vs von＋3格 vs 所有冠詞 vs 固有名詞の -s：Beethovens Werk）",
+      "titleEn": "[Refresher] The 4 Patterns of Possession (Genitive, von + Dative, Possessives, Proper Noun -s)",
+      "summaryJa": "日本語では「〜の」一語で済む所有や所属の表現ですが、ドイツ語の論文を読むと主に4つのパターンが巧みに使い分けられています。① 学術文の王道「後ろに2格（das Werk des Komponisten）」、② 冠詞のない固有名詞や無冠詞名詞につなぐ「von＋3格（ein Werk von Brahms）」、③ 前に出た名詞を受ける「所有冠詞（sein Werk / ihre Partitur）」、そして④ 英語のアポストロフィ＋s そっくりなのにアポストロフィを付けない「固有名詞の -s 前置（Beethovens Werk / Mozarts Briefe）」です！特に音楽学では作曲家名に -s を付ける形（Beethovens, Schuberts）と、s/z で終わる名前にアポストロフィだけ付ける形（Brahms', Berlioz'）が毎ページのように登場します。この4パターンを並べて整理しておけば、「誰の何なのか」で迷うことはもうありません！",
+      "summaryEn": "Where Japanese uses a single particle 'no' and English switches between 'of' and apostrophe-'s', German academic prose deploys four clean, predictable possession patterns: (1) postposed Genitive ('das Werk des Komponisten'), the gold standard of scholarly style; (2) 'von' + Dative ('ein Werk von Brahms' or 'die Analyse von Quellen'), indispensable whenever a noun has no article to show Genitive case; (3) possessive determiners ('sein Werk', 'ihre Struktur'), which agree in gender with the possessed noun while choosing 'sein' vs. 'ihr' from the owner's gender; and (4) preposed proper-noun '-s' ('Beethovens Neunte', 'Mozarts Briefe')—notice NO apostrophe, unlike English! The lone exception: names already ending in -s, -ß, -z, or -x take a bare apostrophe instead of another s ('Brahms' Sinfonien', 'Berlioz' Instrumentation').",
+      "keyTipJa": "【所有4パターン・落とし穴回避チェック】① Beethovens Werk にアポストロフィは不要！アポストロフィが付くのは Brahms' / Strauss' / Berlioz' のように語末が s・ß・z・x の固有名詞だけ。② 所有冠詞の「sein＝彼・それ（男性・中性）の」「ihr＝彼女・それら（女性・複数）の」は、英語の his/its vs her/their と違ってドイツ語名詞の文法性で決まります（das Orchester → sein Klang、die Oper → ihre Wirkung）！③ 冠詞のない複数名詞の所有は2格が見えないため「von＋3格」を使います。",
+      "keyTipEn": "[Possession Pitfall Checklist] (1) Never expect an apostrophe in 'Beethovens' or 'Bachs'; German uses a bare apostrophe ONLY after names ending in -s, -ß, -z, or -x ('Brahms' Kammermusik'). (2) Match 'sein' (masc./neut. owner) vs. 'ihr' (fem./plural owner) to grammatical gender, NOT biological sex: 'das Werk -> seine Struktur', 'die Sonate -> ihr Thema'. (3) Use 'von' + Dative when there is no article to mark Genitive ('die Sammlung von Briefen').",
+      "tables": [
+        {
+          "titleJa": "ドイツ語の所有・所属表現 4大パターン（＋複合名詞ショートカット）",
+          "titleEn": "The 4 Core Patterns of Possession (+ Compound Shortcut)",
+          "headers": [
+            "パターン",
+            "構造・ドイツ語例",
+            "いつ使うか？",
+            "日本語訳 / English"
+          ],
+          "rows": [
+            [
+              "① 後ろに2格 (Genitiv)",
+              "die Struktur des ersten Satzes",
+              "書き言葉・論文の標準（冠詞付き名詞）",
+              "第1楽章の構造 / the structure of the first movement"
+            ],
+            [
+              "② von＋3格 (Dativ)",
+              "ein frühes Werk von Johannes Brahms",
+              "無冠詞の固有名詞・無冠詞複数・口語",
+              "ヨハネス・ブラームスの初期作品 / an early work by Brahms"
+            ],
+            [
+              "③ 所有冠詞 (sein/ihr...)",
+              "seine späte Sinfonie / ihre Uraufführung",
+              "前に出た人・物・作品を受け直すとき",
+              "彼の後期交響曲 / その（女性名詞の）初演"
+            ],
+            [
+              "④ 固有名詞の -s 前置",
+              "Beethovens Briefe / Brahms' Sinfonien",
+              "人名・地名の所有を名詞の前に置くとき（無冠詞化！）",
+              "ベートーヴェンの手紙 / ブラームスの交響曲"
+            ],
+            [
+              "⑤ 複合名詞ハイフン型",
+              "die Beethoven-Sinfonie / die Bach-Forschung",
+              "特定作曲家のジャンル・研究領域を指す学術定番",
+              "ベートーヴェンの交響曲 / バッハ研究"
+            ]
+          ],
+          "speakCols": [
+            1
+          ]
+        },
+        {
+          "titleJa": "論文でよく引っかかる所有表現の重要ポイント6選",
+          "titleEn": "6 Crucial Possession Details & Pitfalls in Scholarly Reading",
+          "headers": [
+            "要注意ポイント",
+            "ルール・見分け方",
+            "音楽学の実例",
+            "ありがちな誤読への注意"
+          ],
+          "rows": [
+            [
+              "sein（男性・中性）",
+              "持ち主が der または das の名詞",
+              "das Orchester und sein Klang（オーケストラとその響き）",
+              "「彼の」だけでなく中性名詞「その〜の」にもなる！"
+            ],
+            [
+              "ihr（女性・複数）",
+              "持ち主が die（女性単数または複数）",
+              "die Oper und ihre Wirkung（オペラとその効果）",
+              "「彼女の」だけでなく女性名詞・複数名詞「その／それらの」！"
+            ],
+            [
+              "Ihr（大文字）",
+              "丁寧な二人称「あなたの／貴〜の」",
+              "Vielen Dank für Ihren Aufsatz!（ご論文ありがとう）",
+              "文頭以外で大文字の Ihr は必ず丁寧な「あなたの」"
+            ],
+            [
+              "アポストロフィの有無",
+              "通常は -s のみ／s,ß,z,x 末は ' のみ",
+              "Schuberts Lieder / Strauss' Opern / Berlioz' Werke",
+              "Beethovens は複数ではなく所有の -s！"
+            ],
+            [
+              "2格の連鎖（Genitivkette）",
+              "左から順に「AのBのC」とつなぐ",
+              "die Analyse der Form des zweiten Satzes",
+              "後ろから訳す：第2楽章の・形式の・分析"
+            ],
+            [
+              "無冠詞複数の von",
+              "2格の形が見えない複数名詞は von＋3格",
+              "der Vergleich von Handschriften（手稿同士の比較）",
+              "von Handschriften ＝「手稿（複数）の」"
+            ]
+          ],
+          "speakCols": [
+            2
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Beethovens späte Streichquartette gelten als Höhepunkt seines kompositorischen Schaffens.",
+          "highlight": "Beethovens (固有名詞-s前置) ... seines kompositorischen Schaffens (所有冠詞＋2格)",
+          "ja": "ベートーヴェンの後期弦楽四重奏曲は、彼の作曲活動（創作）の頂点とみなされている。（固有名詞-sが前に来ると定冠詞 die は消える！後ろは男性・中性2格の seines ... Schaffens。）",
+          "en": "Beethoven's late string quartets are regarded as the pinnacle of his compositional oeuvre. (Notice that preposed 'Beethovens' replaces the definite article 'die'—no apostrophe!)"
+        },
+        {
+          "text": "In Brahms' Briefwechsel mit Clara Schumann spiegelt sich die Entstehung vieler Werke wider.",
+          "highlight": "Brahms' (s末のアポストロフィ所有) ... vieler Werke (複数2格)",
+          "ja": "ブラームスのクララ・シューマンとの往復書簡には、多くの作品の成立過程が反映されている。（Brahms は s で終わるので、-s を重ねずアポストロフィだけ付けて所有を表す！）",
+          "en": "Brahms's correspondence with Clara Schumann reflects the genesis of many works. (Because 'Brahms' already ends in '-s', German marks possession with a bare apostrophe: 'Brahms''.)"
+        },
+        {
+          "text": "Die Symphonie bewahrt ihre klassische Grundform, obwohl sie von neuen Ideen durchdrungen ist.",
+          "highlight": "Die Symphonie (女性名詞) → ihre (その〜の)",
+          "ja": "その交響曲は新しい着想に貫かれているにもかかわらず、その古典的な基本形式を保っている。（持ち主が女性名詞 die Symphonie なので、所有冠詞は sein ではなく ihre を使う！）",
+          "en": "The symphony preserves its classical basic form, even though it is permeated by new ideas. (Because 'die Symphonie' is feminine, German uses 'ihre'—literally 'her'—for 'its'!)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「die Struktur der Sonate und ihre melodische Entwicklung」の下線部「ihre」は何を指していますか？",
+          "promptEn": "What does 'ihre' refer back to in 'die Struktur der Sonate und ihre melodische Entwicklung'?",
+          "targetText": "Der Aufsatz untersucht die Struktur der Sonate und ihre melodische Entwicklung.",
+          "options": [
+            {
+              "labelJa": "女性の作曲家（彼女の）",
+              "labelEn": "A female composer ('her')",
+              "correct": false
+            },
+            {
+              "labelJa": "die Sonate（そのソナタの — 女性名詞だから ihr を使用）",
+              "labelEn": "'die Sonate' ('its' — using 'ihre' because 'Sonate' is grammatically feminine)",
+              "correct": true
+            },
+            {
+              "labelJa": "Der Aufsatz（その論文の）",
+              "labelEn": "'Der Aufsatz' (the essay's)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！ドイツ語では人間でなくても「女性名詞の〜」は ihr、「男性・中性名詞の〜」は sein で受けます。die Sonate が女性名詞なので ihre（そのソナタの）、もし der Aufsatz を指すなら seine になります！",
+          "feedbackEn": "Spot on! German picks 'sein' vs. 'ihr' by grammatical gender: feminine 'die Sonate' takes 'ihre', whereas masculine 'der Aufsatz' would take 'seine'."
+        },
+        {
+          "promptJa": "「ブラームスの交響曲」を固有名詞の前置所有で正しく書いたドイツ語表記はどれですか？",
+          "promptEn": "Which is the standard German spelling for 'Brahms's symphonies' using a preposed proper noun?",
+          "targetText": "___ Sinfonien stehen in der Nachfolge Beethovens.",
+          "options": [
+            {
+              "labelJa": "Brahms' Sinfonien（s で終わるのでアポストロフィだけ付ける）",
+              "labelEn": "Brahms' Sinfonien (bare apostrophe because the name ends in -s)",
+              "correct": true
+            },
+            {
+              "labelJa": "Brahmss Sinfonien",
+              "labelEn": "Brahmss Sinfonien",
+              "correct": false
+            },
+            {
+              "labelJa": "Brahms's Sinfonien（英語と同じ 's）",
+              "labelEn": "Brahms's Sinfonien (English-style 's)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！通常の名前は Beethovens のようにアポストロフィなしで -s を付けますが、すでに s / ß / z / x で終わる名前（Brahms, Strauss, Berlioz, Marx）だけは末尾にアポストロフィを1つ置く「Brahms' Sinfonien」がドイツ語正書法のルールです！",
+          "feedbackEn": "Correct! Standard German puts no apostrophe on 'Beethovens', and uses a bare apostrophe (no extra 's') on names ending in -s, -ß, -z, or -x: 'Brahms' Sinfonien'."
+        },
+        {
+          "promptJa": "「無冠詞の複数名詞」を使って「手稿（Handschriften）の比較」と言いたいとき、自然なドイツ語はどれですか？",
+          "promptEn": "How does German naturally express 'the comparison of manuscripts' with an article-free plural noun?",
+          "targetText": "Der Vergleich ___ ermöglicht eine präzise Datierung.",
+          "options": [
+            {
+              "labelJa": "des Handschriften",
+              "labelEn": "des Handschriften",
+              "correct": false
+            },
+            {
+              "labelJa": "Handschriftens",
+              "labelEn": "Handschriftens",
+              "correct": false
+            },
+            {
+              "labelJa": "von Handschriften（冠詞がない複数名詞は von＋3格を使う）",
+              "labelEn": "von Handschriften (using 'von' + Dative when no article can mark Genitive)",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "完璧です！冠詞がないと複数2格（Handschriften）と他格の見分けがつかなくなるため、ドイツ語では無冠詞の複数名詞の所有には「von＋3格（von Handschriften）」を使うのが文法上のルールです（冠詞や形容詞があれば der Vergleich alter Handschriften と2格にできます）。",
+          "feedbackEn": "Exactly right! Because a bare plural noun has no article to signal Genitive, German uses 'von' + Dative ('von Handschriften'). Adding an adjective restores the Genitive ('alter Handschriften')."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_66",
+      "language": "de",
+      "order": 28,
+      "level": "refresher",
+      "title": "Intransitive vs. Transitive Verbpaare (liegen/legen, stehen/stellen...)",
+      "titleJa": "【基礎・命救い】自動詞 vs 他動詞の超入門ペア（liegen/legen・stehen/stellen・sitzen/setzen・hängen・sinken/senken）",
+      "titleEn": "[Refresher] Essential Intransitive vs. Transitive Verb Pairs (liegen/legen, stehen/stellen...)",
+      "summaryJa": "英語でも lie / lay や rise / raise がややこしいように、ドイツ語にも「状態（〜がある・〜している）」を表す自動詞と、「動作（〜を置く・〜を下げる）」を表す他動詞が瓜二つのペアで存在します！それが liegen/legen（横たわる／置く）、stehen/stellen（立つ／立てる）、sitzen/setzen（座る／座らせる）、hängen/hängen（掛かっている／掛ける）、sinken/senken（沈む／下げる）です。でもドイツ語には最高に覚えやすい魔法の法則があります――「自動詞（状態・静止）はすべて不規則な強変化（母音が変わる：lag, stand, saß, hing, sank）で場所の3格（wo?）と仲良し、他動詞（動作・移動）はすべて規則的な弱変化（-te / ge-...-t：legte, stellte, setzte, hängte, senkte）で目的語4格＋方向の4格（wohin?）を取る」！しかもこれらは学術論文の超重要熟語（in Frage stellen「疑問視する」、im Mittelpunkt stehen「中心にある」、zugrunde liegen「根底にある」）の土台でもあります。",
+      "summaryEn": "Just like English 'lie vs. lay' or 'rise vs. raise', German pairs closely related verbs for a STATIC STATE (intransitive: 'something lies/stands/sits') versus a CAUSATIVE ACTION (transitive: 'someone lays/places/sets something'). Here is the wonderfully consistent rule that turns confusion into clarity: EVERY state verb (liegen, stehen, sitzen, hängen, sinken) is a STRONG (irregular) verb whose stem vowel shifts in the past (lag, stand, saß, hing, sank) and pairs with static Dative ('wo?'). EVERY action verb (legen, stellen, setzen, hängen, senken) is a WEAK (regular) verb taking '-te / ge-...-t' (legte, stellte, setzte, hängte, senkte), a direct Accusative object, and directional Accusative ('wohin?'). Mastering these pairs also unlocks dozens of indispensable academic idioms like 'im Mittelpunkt stehen', 'in Frage stellen', and 'zugrunde liegen'.",
+      "keyTipJa": "【自動詞 vs 他動詞・見抜き鉄則】① 過去形に -te が付いていたら（legte / stellte / setzte / hängte / senkte）100%「〜を〜する（他動詞）」！母音が変わっていたら（lag / stand / saß / hing / sank）100%「〜がある・〜する（自動詞）」！② 自動詞の stehen / liegen / sitzen に 4格目的語は付きません。③ 論文では文字通りの「置く・立つ」以上に、in Frage stellen（疑問視する）・Wert legen auf（重視する）・zugrunde liegen（根底にある）などの比喩熟語が超頻出です！",
+      "keyTipEn": "[Instant State vs. Action Decoder] (1) See '-te' in the past ('legte, stellte, setzte, hängte, senkte')? It is 100% TRANSITIVE ('someone moves/causes X'). See a vowel shift ('lag, stand, saß, hing, sank')? It is 100% INTRANSITIVE (a static state or self-motion). (2) State verbs pair with Dative ('auf dem Pult liegen'), action verbs with Accusative ('auf das Pult legen'). (3) Watch for academic idioms: 'zugrunde liegen' (underlie) vs. 'zugrunde legen' (take as a basis)!",
+      "tables": [
+        {
+          "titleJa": "超入門！状態（自動詞・強変化）vs 動作（他動詞・弱変化）6大ペア",
+          "titleEn": "6 Core Pairs: Intransitive State (Strong) vs. Transitive Action (Weak)",
+          "headers": [
+            "自動詞（状態・強変化＋3格）",
+            "他動詞（動作・弱変化＋4格）",
+            "イメージの違い",
+            "対比フレーズ例"
+          ],
+          "rows": [
+            [
+              "liegen (lag, gelegen)",
+              "legen (legte, gelegt)",
+              "横たわっている vs 横に置く",
+              "Die Partitur liegt auf dem Tisch. / Er legt sie auf den Tisch."
+            ],
+            [
+              "stehen (stand, gestanden)",
+              "stellen (stellte, gestellt)",
+              "立っている vs 立てて置く",
+              "Das Buch steht im Regal. / Sie stellt es ins Regal."
+            ],
+            [
+              "sitzen (saß, gesessen)",
+              "setzen (setzte, gesetzt)",
+              "座っている vs 座らせる・据える",
+              "Das Publikum sitzt im Saal. / Er setzt Akzente."
+            ],
+            [
+              "hängen (hing, gehangen)",
+              "hängen (hängte, gehängt)",
+              "掛かっている vs 掛ける（同形！）",
+              "Das Porträt hing an der Wand. / Man hängte es an die Wand."
+            ],
+            [
+              "sinken (sank, gesunken)",
+              "senken (senkte, gesenkt)",
+              "下がる・沈む vs 下げる・落とす",
+              "Die Lautstärke sinkt. / Der Chor senkt die Stimme."
+            ],
+            [
+              "steigen (stieg, gestiegen)",
+              "steigern (steigerte, gesteigert)",
+              "上がる・高まる vs 高める・増強する",
+              "Die Spannung steigt. / Das Crescendo steigert die Spannung."
+            ]
+          ],
+          "speakCols": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "titleJa": "音楽学・人文論文で毎日出る！このペアから生まれた必須熟語6選",
+          "titleEn": "6 Essential Academic Idioms Built on These Verb Pairs",
+          "headers": [
+            "ドイツ語熟語",
+            "自動詞 / 他動詞の感覚",
+            "日本語訳 / English",
+            "論文での実例"
+          ],
+          "rows": [
+            [
+              "zugrunde liegen (Dat.) vs. zugrunde legen (Akk.)",
+              "自動詞（根底にある）vs 他動詞（土台に据える）",
+              "〜の根底にある vs 〜を土台とする",
+              "Dem Satz liegt ein Choral zugrunde.（その楽章の根底にコラールがある）"
+            ],
+            [
+              "Wert legen auf + Akk.",
+              "他動詞（価値を置く）",
+              "〜を重視する / attach importance to",
+              "Bach legte großen Wert auf den Kontrapunkt."
+            ],
+            [
+              "im Mittelpunkt stehen / zur Verfügung stehen",
+              "自動詞（中心に立つ／利用可能である）",
+              "中心にある / 利用できる",
+              "Neue Quellen stehen der Forschung zur Verfügung."
+            ],
+            [
+              "in Frage stellen / zur Diskussion stellen",
+              "他動詞（疑問の中に立てる）",
+              "〜を疑問視する / 〜を議論に付す",
+              "Diese Quelle stellt die bisherige Datierung in Frage."
+            ],
+            [
+              "sich auseinandersetzen mit + Dat.",
+              "再帰他動詞（自分を向き合わせて座らせる）",
+              "〜と真剣に取り組む・対峙する / engage with",
+              "Mahler setzte sich intensiv mit Bach auseinander."
+            ],
+            [
+              "zusammenhängen mit / abhängen von",
+              "自動詞（強変化 hing / gehangen！）",
+              "〜と関連している / 〜に依存する",
+              "Die Klangwirkung hängt stark vom Raum ab."
+            ]
+          ],
+          "speakCols": [
+            0,
+            3
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Die historische Handschrift lag jahrzehntelang unentdeckt im Archiv, bevor ein Forscher sie auf den Tisch der Fachwelt legte.",
+          "highlight": "lag (liegen過去・自動詞＋im 3格) ... legte (legen過去・他動詞＋auf den 4格)",
+          "ja": "その歴史的手稿は何十年も未発見のままアーカイブに眠っていたが、ある研究者がそれを学会の議論の場（机の上）へと提示した。（lag＝眠っていた、legte＝置いた！）",
+          "en": "The historical manuscript lay undiscovered in the archive for decades before a scholar laid it on the table of the academic community. ('lag' = intransitive past; 'legte' = transitive past.)"
+        },
+        {
+          "text": "Während die Spannung im Verlauf der Durchführung stetig steigt, steigert der Komponist zugleich die harmonische Dichte.",
+          "highlight": "steigt (自動詞：緊張が高まる) ... steigert (他動詞：作曲家が密度を高める)",
+          "ja": "展開部の進行とともに緊張が着実に高まる一方で、作曲家は同時に和声的密度をも高めていく。（主語が「緊張」なら自動詞 steigen、「作曲家が〜を」なら他動詞 steigern！）",
+          "en": "While the tension steadily rises over the course of the development, the composer simultaneously intensifies the harmonic density. ('steigt' = rises on its own; 'steigert' = actively intensifies.)"
+        },
+        {
+          "text": "Ein neuer Briefwechsel stellt die bisherige Chronologie der frühen Klaviersonaten grundlegend in Frage.",
+          "highlight": "stellt ... in Frage (他動詞 stellen：〜を疑問視する)",
+          "ja": "新たな往復書簡は、初期ピアノ・ソナタの従来の年代記を根本から疑問視させている。（stehen ではなく他動詞 stellen＋4格目的語なので「〜を問い直す」になる！）",
+          "en": "A newly discovered correspondence fundamentally calls into question the established chronology of the early piano sonatas. ('in Frage stellen' = transitive 'call into question'.)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「この分析の根底には新しい史料がある（自動詞）」と言いたいとき、空欄に入る正しい動詞はどれですか？",
+          "promptEn": "Which verb completes 'A new source underlies this analysis' (intransitive state)?",
+          "targetText": "Dieser Analyse ___ eine neue Quelle zugrunde.",
+          "options": [
+            {
+              "labelJa": "liegt（liegen：〜の根底にある・自動詞）",
+              "labelEn": "liegt (intransitive: 'lies at the basis of')",
+              "correct": true
+            },
+            {
+              "labelJa": "legt（legen：〜を土台に据える・他動詞）",
+              "labelEn": "legt (transitive: 'lays as a basis')",
+              "correct": false
+            },
+            {
+              "labelJa": "stellt（stellen：〜を立てる・他動詞）",
+              "labelEn": "stellt (transitive: 'places upright')",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！主語が eine neue Quelle（新しい史料が）、Dieser Analyse が3格（この分析の根底に）なので、自動詞の「zugrunde liegen（〜の根底にある）」を使います。主語が「著者（Der Autor）」なら「Der Autor legt dieser Analyse eine neue Quelle zugrunde.」と他動詞 legen になります！",
+          "feedbackEn": "Correct! Since 'eine neue Quelle' is the Nominative subject and 'Dieser Analyse' is Dative, you need intransitive 'zugrunde liegen' ('underlies'). If the author were the subject, you would use transitive 'zugrunde legen'."
+        },
+        {
+          "promptJa": "過去形が「hing」と「hängte」の2つある動詞 hängen。次の文「Das Ölgemälde Beethovens ___ im Musikzimmer.」はどちらですか？",
+          "promptEn": "The verb 'hängen' has two past tenses: 'hing' (strong) and 'hängte' (weak). Which fits 'Beethoven's oil painting hung in the music room'?",
+          "targetText": "Das Ölgemälde Beethovens ___ über Jahrzehnte im Musikzimmer.",
+          "options": [
+            {
+              "labelJa": "hängte（誰かが何かを掛けた・他動詞）",
+              "labelEn": "hängte (transitive: someone hung something)",
+              "correct": false
+            },
+            {
+              "labelJa": "hing（絵がそこに掛かっていた・自動詞の強変化）",
+              "labelEn": "hing (intransitive strong past: the painting was hanging there)",
+              "correct": true
+            },
+            {
+              "labelJa": "どちらもまったく同じ意味で使える",
+              "labelEn": "Both mean the exact same thing",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！後ろに4格目的語がなく「im Musikzimmer（3格＝どこに）」という静止状態なので、自動詞・強変化の「hing（掛かっていた）」が正解です！誰かが壁に掛けたのなら「Er hängte das Gemälde an die Wand.」と弱変化 hängte を使います。",
+          "feedbackEn": "Spot on! With no Accusative object and static Dative 'im Musikzimmer', you need the strong intransitive past 'hing'. Transitive 'hängte' requires someone actively hanging an object ('an die Wand')."
+        },
+        {
+          "promptJa": "「Im Schlussteil senkte der Dirigent das Tempo deutlich.」の正しい意味はどれですか？",
+          "promptEn": "Choose the accurate translation of 'Im Schlussteil senkte der Dirigent das Tempo deutlich.'",
+          "targetText": "Im Schlussteil senkte der Dirigent das Tempo deutlich.",
+          "options": [
+            {
+              "labelJa": "終結部で、指揮者はテンポをはっきりと上げた（速めた）。",
+              "labelEn": "In the closing section, the conductor noticeably raised (accelerated) the tempo.",
+              "correct": false
+            },
+            {
+              "labelJa": "終結部で、テンポがひとりでに下がった（自動詞）。",
+              "labelEn": "In the closing section, the tempo dropped on its own (intransitive).",
+              "correct": false
+            },
+            {
+              "labelJa": "終結部で、指揮者はテンポをはっきりと落とした（他動詞 senken の過去形 senkte）。",
+              "labelEn": "In the closing section, the conductor noticeably lowered the tempo (transitive 'senken' -> 'senkte').",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "完璧です！senken（過去 senkte）は他動詞「〜を下げる・落とす」で、ここでは4格目的語 das Tempo を取っています。もし「テンポが（ひとりでに）下がった」なら自動詞 sinken を使って「Das Tempo sank.」となります！",
+          "feedbackEn": "Exactly right! 'senken' (past 'senkte') is transitive ('to lower something'), taking direct object 'das Tempo'. If the tempo dropped on its own, German would use intransitive 'sinken' ('Das Tempo sank')."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_67",
+      "language": "de",
+      "order": 29,
+      "level": "refresher",
+      "title": "wissen vs. kennen vs. können — Drei Arten des Wissens",
+      "titleJa": "【基礎・命救い】wissen vs kennen vs können — 「知る・分かる・できる」の3大基本動詞の決定的な違い",
+      "titleEn": "[Refresher] wissen vs. kennen vs. können — The 3 Fundamental 'Know / Can' Verbs",
+      "summaryJa": "英語では「I know that...（事実を知っている）」「I know Beethoven's 9th（作品を知っている）」「I know German（ドイツ語ができる）」をぜんぶ know 一語で言えてしまいますし、日本語でも「知っている・分かる」で広くカバーできます。ところがドイツ語ではこの3つを厳格に3つの動詞に分けます！①「wissen」は頭の中の「事実・情報（〜ということを知っている）」専用で、後ろに dass節・疑問詞節・代名詞（es / das / viel / nichts）を取ります。②「kennen」は「人・作品・場所・概念（名詞）との面識・馴染み」専用で、必ず4格の名詞（diese Sonate / den Autor）を取ります。③「können」は「スキル・言語・能力（〜ができる）」専用で、動詞の原形や言語・楽器名を取ります。しかも wissen は活用が少し変則（ich weiß, er weiß）なので、この3つを並べて整理しておけば会話でも学術読解でも二度と混同しません！",
+      "summaryEn": "English stretches one verb—'know'—across facts ('know that'), familiarity ('know a symphony'), and skills ('know German'). German splits those three domains cleanly across three distinct verbs! (1) 'wissen' (ich weiß, er weiß, wusste, gewusst) is strictly for FACTS and INFORMATION: it pairs with clauses ('dass...', 'ob...', 'warum...') or pronouns ('es, das, viel, nichts')—almost never with a bare person or book! (2) 'kennen' (ich kenne, kannte, gekannt) is strictly for FAMILIARITY with a NOUN (a person, composer, score, city, or phenomenon) in the Accusative case—never followed by a 'dass' clause! (3) 'können' (ich kann, er kann, konnte, gekonnt) expresses ABILITY or LEARNED SKILL: either with an infinitive verb ('Partitur lesen können') or directly with a language or skill ('gut Deutsch können').",
+      "keyTipJa": "【3大動詞・一秒ジャッジ法】① 後ろに「, dass ... / , ob ... / , warum ...」の節が来たら100% wissen（× kennen, dass は絶対に誤り）！② 後ろに「人・曲名・本・場所の名詞」が来たら100% kennen（× Ich weiß Beethoven は誤り）！③ 語学・演奏・能力（「ドイツ語ができる」「ピアノが弾ける」）は können！④ 学術論文で「Das 18. Jahrhundert kennt diesen Begriff noch nicht.」と出たら「18世紀はこの概念をまだ持たない（知られていない）」という超定番表現です！",
+      "keyTipEn": "[One-Second Selector] (1) Followed by a clause ('dass / ob / wie / warum') or 'es / nichts / viel'? Always 'wissen' (NEVER 'kennen, dass'!). (2) Followed by a concrete noun (composer, piece, edition, city)? Always 'kennen' (NEVER 'wissen Beethoven'!). (3) Talking about a skill, language, or 'can do'? Always 'können'. (4) In scholarship, 'Das Barockzeitalter kennt diese Form noch nicht' idiomatically means 'The Baroque era does not yet have/recognize this form.'",
+      "tables": [
+        {
+          "titleJa": "wissen / kennen / können 活用と文型（後ろに何が来るか）完全比較",
+          "titleEn": "Conjugation & Grammatical Patterns of wissen, kennen, and können",
+          "headers": [
+            "動詞",
+            "現在形 (ich / du / er / wir)",
+            "過去・完了 (Prät. / Perf.)",
+            "後ろに来る要素（決定的な違い！）"
+          ],
+          "rows": [
+            [
+              "wissen（事実を知る）",
+              "weiß / weißt / weiß / wissen",
+              "wusste / hat gewusst",
+              "節（dass, ob, wer, wie...）または代名詞（es, das, viel, nichts）"
+            ],
+            [
+              "wissen von / über",
+              "ich weiß von / über + Dat./Akk.",
+              "er wusste wenig darüber",
+              "前置詞付きで「〜について知っている」（これなら名詞もOK！）"
+            ],
+            [
+              "kennen（人・物を知る）",
+              "kenne / kennst / kennt / kennen",
+              "kannte / hat gekannt",
+              "必ず4格の名詞（人・作品・著者・場所・現象）"
+            ],
+            [
+              "kennenlernen（知り合う）",
+              "lerne ... kennen / lernt ... kennen",
+              "lernte ... kennen / kennengelernt",
+              "分離動詞：「初めて知る・出会う・知り合う」（get to know）"
+            ],
+            [
+              "können（できる）",
+              "kann / kannst / kann / können",
+              "konnte / hat gekonnt",
+              "文末に動詞の原形（spielen können / lesen können）"
+            ],
+            [
+              "können＋言語・技能",
+              "sie kann Deutsch / sie kann das Stück",
+              "er konnte Latein / die Partie",
+              "動詞を省略して「（語学・曲・役）ができる／マスターしている」"
+            ]
+          ],
+          "speakCols": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "titleJa": "英語では同じ「know」でもドイツ語では全く別！最小対比6選",
+          "titleEn": "6 Minimal Pairs: Same English 'Know', Different German Verb",
+          "headers": [
+            "言いたいこと",
+            "正しいドイツ語",
+            "なぜその動詞？",
+            "よくあるNG例（×）"
+          ],
+          "rows": [
+            [
+              "初演の日付を知っている（事実）",
+              "Ich weiß das genaue Datum / Ich weiß, wann es war.",
+              "情報・事実・日付 → wissen",
+              "× Ich kenne, wann es war."
+            ],
+            [
+              "この交響曲を知っている（作品）",
+              "Ich kenne diese Sinfonie sehr gut.",
+              "作品（名詞）に馴染みがある → kennen",
+              "× Ich weiß diese Sinfonie."
+            ],
+            [
+              "ドイツ語が分かる・できる（技能）",
+              "Sie kann sehr gut Deutsch.",
+              "習得した言語スキル → können",
+              "× Sie weiß sehr gut Deutsch."
+            ],
+            [
+              "フーガの書き方を知っている（方法の知識）",
+              "Er weiß, wie man eine Fuge schreibt.",
+              "wie節（やり方という情報）→ wissen",
+              "× Er kennt, wie man eine Fuge schreibt."
+            ],
+            [
+              "フーガを書くことができる（実践能力）",
+              "Er kann eine vierstimmige Fuge schreiben.",
+              "＋動詞原形（能力）→ können",
+              "× Er weiß eine Fuge schreiben."
+            ],
+            [
+              "時代・文化がある概念を知っている（学術）",
+              "Das 17. Jahrhundert kennt diesen Begriff noch nicht.",
+              "名詞 Begriff（概念）の存在 → kennen",
+              "× Das 17. Jahrhundert weiß diesen Begriff nicht."
+            ]
+          ],
+          "speakCols": [
+            1
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Man weiß bis heute nicht genau, ob Mozart dieses Fragment selbst vollenden wollte.",
+          "highlight": "Man weiß ..., ob ... (事実を知る wissen ＋ 間接疑問節 ob)",
+          "ja": "モーツァルトがこの断片を自ら完成させるつもりだったのかどうか、今日に至るまで正確には分かっていない。（「〜かどうか」という事実の知識なので wissen を使う！）",
+          "en": "To this day, it is not known for certain whether Mozart intended to complete this fragment himself. ('wissen' pairs naturally with 'ob'—whether—for factual knowledge.)"
+        },
+        {
+          "text": "Brahms kannte die Werke Johann Sebastian Bachs in- und auswendig und studierte sie sein Leben lang.",
+          "highlight": "kannte die Werke (kennen過去＋4格名詞：作品に精通していた)",
+          "ja": "ブラームスはヨハン・ゼバスティアン・バッハの作品を隅々まで熟知しており、生涯をかけてそれらを研究した。（作品という具体的な名詞が目的語なので kennen の過去形 kannte！）",
+          "en": "Brahms knew the works of Johann Sebastian Bach inside and out and studied them throughout his life. (Familiarity with specific works requires 'kennen', past tense 'kannte'.)"
+        },
+        {
+          "text": "Wer die historische Musiktheorie wirklich verstehen will, muss alte Schlüssel lesen können.",
+          "highlight": "lesen können (技能・能力：読むことができる)",
+          "ja": "歴史的音楽理論を真に理解しようとする者は、古い音部記号を読むことができなければならない。（「読む能力」は動詞原形＋können で表現する！）",
+          "en": "Anyone who truly wishes to understand historical music theory must be able to read old clefs. (Practical skill with an infinitive verb requires 'können'.)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「私はこの作曲家の初期作品をすべて知っている」とドイツ語で言うとき、空欄に入る正しい動詞はどれですか？",
+          "promptEn": "Choose the correct verb for 'I know all the early works of this composer.'",
+          "targetText": "Ich ___ alle frühen Werke dieses Komponisten.",
+          "options": [
+            {
+              "labelJa": "weiß（wissen）",
+              "labelEn": "weiß (wissen)",
+              "correct": false
+            },
+            {
+              "labelJa": "kenne（kennen — 具体的な作品・名詞を知っている）",
+              "labelEn": "kenne (kennen — familiarity with concrete works/nouns)",
+              "correct": true
+            },
+            {
+              "labelJa": "kann（können）",
+              "labelEn": "kann (können)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！後ろに「alle frühen Werke（すべての初期作品）」という具体的な名詞（4格）が来ているので、必ず kennen を使います。wissen は具体的な人・本・曲の名詞を直接目的語に取れません！",
+          "feedbackEn": "Correct! Knowing concrete works, people, or places as a direct Accusative noun ALWAYS takes 'kennen'—never 'wissen'."
+        },
+        {
+          "promptJa": "「当時その手紙が存在したことを、彼は知らなかった」の空欄に入る正しい過去形はどれですか？",
+          "promptEn": "Choose the correct past tense for 'He did not know that the letter existed at that time.'",
+          "targetText": "Er ___ damals nicht, dass dieser Brief existierte.",
+          "options": [
+            {
+              "labelJa": "wusste（wissen の過去形 — 後ろに dass 節＝事実がある）",
+              "labelEn": "wusste (past of wissen — followed by a 'dass' fact clause)",
+              "correct": true
+            },
+            {
+              "labelJa": "kannte（kennen の過去形）",
+              "labelEn": "kannte (past of kennen)",
+              "correct": false
+            },
+            {
+              "labelJa": "konnte（können の過去形）",
+              "labelEn": "konnte (past of können)",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！コンマの後ろに「dass ...（〜ということ）」という事実の節が来ているので100% wissen！wissen の過去形は wusste（現在形は er weiß）と少し変則なので、この機会にしっかり目に焼き付けましょう。",
+          "feedbackEn": "Spot on! A 'dass' clause always demands 'wissen', whose past tense is 'wusste' ('er weiß' in the present). 'kennen' can never introduce a 'dass' clause."
+        },
+        {
+          "promptJa": "学術書の一文「Die mittelalterliche Musiktheorie kennt den Begriff der Dur-Moll-Tonalität noch nicht.」の最も自然な解釈はどれですか？",
+          "promptEn": "What is the most natural reading of 'Die mittelalterliche Musiktheorie kennt den Begriff der Dur-Moll-Tonalität noch nicht.'?",
+          "targetText": "Die mittelalterliche Musiktheorie kennt den Begriff der Dur-Moll-Tonalität noch nicht.",
+          "options": [
+            {
+              "labelJa": "中世音楽理論には長短調性という概念はまだ存在しない（まだ知られていない）。",
+              "labelEn": "Medieval music theory does not yet know / possess the concept of major-minor tonality.",
+              "correct": true
+            },
+            {
+              "labelJa": "中世音楽理論は長短調性を演奏することができない。",
+              "labelEn": "Medieval music theory is unable to perform major-minor tonality.",
+              "correct": false
+            },
+            {
+              "labelJa": "中世音楽理論は長短調性と個人的に知り合ったことがない。",
+              "labelEn": "Medieval music theory has never personally met major-minor tonality.",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "完璧！ドイツ語の学術文では、時代・言語・理論・様式を主語にして「X kennt Y (nicht)（XにはYという概念・形式がある／ない）」と書くのが極めて洗練された定番表現です！",
+          "feedbackEn": "Excellent! German academic writing loves using an era, theory, or style as the subject of 'kennen': 'X kennt Y noch nicht' idiomatically means 'X does not yet have/recognize Y.'"
+        }
+      ]
+    },
+    {
+      "id": "grm_de_68",
+      "language": "de",
+      "order": 30,
+      "level": "refresher",
+      "title": "Häufigkeits-, Grad- und Zeitadverbien (erst, schon, kaum, noch nicht...)",
+      "titleJa": "【基礎・命救い】基本の度合い・頻度・時間副詞（immer / kaum / erst / schon / noch nicht / nicht mehr / bereits）",
+      "titleEn": "[Refresher] Essential Degree, Frequency & Time Adverbs (erst, schon, kaum, noch nicht...)",
+      "summaryJa": "論文の主張のニュアンスや年代の前後関係を一発でひっくり返すのが、たった1〜2語の「時間・頻度・度合いの副詞」です！なかでも英語や初級ドイツ語からの復帰者が絶対にハマる最強の罠が「erst」です。der erste（第1の）に似ているため「最初に」と誤訳しがちですが、年号や数字の前につく「erst 1824」は「1824年になってようやく（not until 1824）」、「erst drei Takte」は「たった3小節しか（only three bars）」という意味になります！対照的に「schon 1781 / bereits 1781」は「早くも1781年に（already in 1781）」です。また否定のペアも超重要で、「schon（もう）」の否定は「noch nicht（まだ〜ない）」、「noch（まだ）」の否定は「nicht mehr（もはや〜ない）」。さらに「kaum（ほとんど〜ない）」は nicht が無くても文全体を否定寄りに傾ける要注意語です！",
+      "summaryEn": "Tiny adverbs of time, frequency, and degree silently steer the entire argument of a German scholarly paragraph—and misreading just one can flip a historical claim upside down! The #1 trap is 'erst': because it resembles 'erste' (first), readers constantly translate it as 'first'. Yet before a date or quantity, 'erst' means NOT UNTIL or ONLY ('erst 1824' = not until 1824; 'erst drei Takte' = only three measures)—the exact opposite of 'schon' / formal 'bereits' ('already in 1781'!). Equally vital is the mirrored negation pair: the opposite of 'schon' (already) is 'noch nicht' (not yet), while the opposite of 'noch' (still) is 'nicht mehr' (no longer). Finally, watch out for 'kaum' (hardly/scarcely) and 'stets' (always, the academic twin of 'immer'), which appear on virtually every page of German musicology.",
+      "keyTipJa": "【時間・頻度副詞の命救い4鉄則】① 年号・数字の前の「erst」は「〜になってようやく／たった〜しか」（「最初に」は zuerst / zunächst！）。② 「schon / bereits（すでに・早くも）」⇔「noch nicht（まだ〜ない）」、「noch（まだ）」⇔「nicht mehr（もはや〜ない）」のたすき掛け否定をセットで暗記！③ 「kaum」は nicht が無くても「ほとんど〜ない（事実上の否定）」。④ 論文では schon の代わりに bereits、immer の代わりに stets がよく使われます！",
+      "keyTipEn": "[Time & Degree Survival Rules] (1) Before a year or number, 'erst' = 'not until / only' (use 'zuerst / zunächst' for 'at first'!). (2) Lock in the criss-cross negation pairs: 'schon / bereits' (already) <-> 'noch nicht' (not yet); 'noch' (still) <-> 'nicht mehr' (no longer). (3) Treat 'kaum' (hardly/barely) as an implicit negative even without 'nicht'. (4) Expect the formal academic twins: 'bereits' (= schon) and 'stets' (= immer).",
+      "tables": [
+        {
+          "titleJa": "年代・時間軸の罠を一掃！schon / bereits / noch / erst 完全対照表",
+          "titleEn": "Mastering Time-Scale Adverbs: schon, bereits, noch, erst & Their Negations",
+          "headers": [
+            "副詞",
+            "日本語の意味",
+            "English",
+            "音楽学・年代記述での実例"
+          ],
+          "rows": [
+            [
+              "schon",
+              "すでに・早くも（予想より早い！）",
+              "already",
+              "Schon 1781 zog Mozart nach Wien.（早くも1781年に）"
+            ],
+            [
+              "bereits",
+              "すでに（schon の論文・硬めバージョン）",
+              "already (formal)",
+              "Das Motiv erscheint bereits im ersten Takt.（すでに第1小節に現れる）"
+            ],
+            [
+              "noch",
+              "まだ（継続中）",
+              "still",
+              "Die Handschrift befindet sich noch in Privatbesitz.（まだ個人蔵だ）"
+            ],
+            [
+              "noch nicht",
+              "まだ〜ない（schon の反対！）",
+              "not yet",
+              "Die Gesamtausgabe ist noch nicht abgeschlossen.（まだ完結していない）"
+            ],
+            [
+              "nicht mehr / kein ... mehr",
+              "もはや〜ない（noch の反対！）",
+              "no longer / not anymore",
+              "Diese Praxis wird heute kaum noch / nicht mehr gepflegt."
+            ],
+            [
+              "erst (+ 年・数)",
+              "〜になってようやく / たった〜しか（超要注意！）",
+              "not until / only",
+              "Die Sinfonie wurde erst 1865 uraufgeführt.（1865年になってようやく初演）"
+            ],
+            [
+              "zuerst / zunächst",
+              "最初に・さしあたり（←「最初は」はコレ！）",
+              "first / initially",
+              "Zunächst soll die Quellenlage geklärt werden.（まず史料状況を整理する）"
+            ]
+          ],
+          "speakCols": [
+            0,
+            3
+          ]
+        },
+        {
+          "titleJa": "頻度・度合いの必須副詞7段階（100% immer/stets → 0% nie）",
+          "titleEn": "7 Essential Frequency & Degree Adverbs in Academic Prose",
+          "headers": [
+            "副詞（日常 / 学術）",
+            "強さ・頻度目安",
+            "日本語 / English",
+            "音楽学・人文学の用例"
+          ],
+          "rows": [
+            [
+              "immer / stets",
+              "100%（常に）",
+              "いつも・常に / always",
+              "Haydn bleibt stets voller Überraschungen.（常に驚きに満ちている）"
+            ],
+            [
+              "meist / meistens / häufig",
+              "70–85%（たいてい・頻繁に）",
+              "たいてい・しばしば / mostly, frequently",
+              "Diese Wendung tritt häufig im Finale auf."
+            ],
+            [
+              "oft / manchmal / bisweilen",
+              "30–60%（よく・時々）",
+              "しばしば・時に / often, sometimes, occasionally",
+              "Bisweilen weicht der Komponist vom Schema ab."
+            ],
+            [
+              "selten",
+              "10–20%（まれに）",
+              "まれに・めったに〜ない / rarely",
+              "Solche Modulationen sind im Frühwerk selten."
+            ],
+            [
+              "kaum",
+              "1–5%（ほぼゼロ！準否定）",
+              "ほとんど〜ない / hardly, scarcely",
+              "Der Einfluss lässt sich kaum überschätzen.（影響は過大評価しようがない＝極めて大きい）"
+            ],
+            [
+              "nie / niemals",
+              "0%（決して〜ない）",
+              "決して〜ない / never",
+              "Schubert hörte dieses Werk niemals im Konzert."
+            ],
+            [
+              "sehr / besonders / äußerst / völlig",
+              "度合い強調",
+              "非常に・特に・極めて・完全に / very, especially, extremely, completely",
+              "eine äußerst komplexe Struktur（極めて複雑な構造）"
+            ]
+          ],
+          "speakCols": [
+            0,
+            3
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Schuberts Große C-Dur-Sinfonie entstand bereits 1825, wurde jedoch erst 1839 unter Mendelssohn uraufgeführt.",
+          "highlight": "bereits 1825 (早くも1825年に) ... erst 1839 (1839年になってようやく)",
+          "ja": "シューベルトのハ長調大交響曲は早くも1825年に成立したが、メンデルスゾーンの指揮で初演されたのは1839年になってようやくであった。（bereits と erst の鮮烈な対比！）",
+          "en": "Schubert's Great C-Major Symphony was already composed in 1825, yet it was not premiered until 1839 under Mendelssohn. (A textbook contrast between 'bereits' = already and 'erst' = not until!)"
+        },
+        {
+          "text": "Viele Skizzen sind bis heute noch nicht vollständig entziffert, während andere Quellen nicht mehr erhalten sind.",
+          "highlight": "noch nicht (まだ〜ない) ... nicht mehr (もはや〜ない)",
+          "ja": "多くのスケッチは今日に至るまでまだ完全には解読されていない一方、他の史料はもはや現存していない。（「未完＝noch nicht」と「喪失＝nicht mehr」をくっきり区別！）",
+          "en": "Many sketches have not yet been completely deciphered to this day, while other sources are no longer extant. ('noch nicht' = not yet vs. 'nicht mehr' = no longer.)"
+        },
+        {
+          "text": "Die Bedeutung dieses Traktats für die Musikästhetik des 19. Jahrhunderts lässt sich kaum überschätzen.",
+          "highlight": "kaum überschätzen (ほとんど過大評価できない＝どれほど高く評価しても足りない！)",
+          "ja": "19世紀の音楽美学に対するこの論考の重要性は、いくら高く評価してもしすぎることはない。（kaum＝ほとんど〜ない＋überschätzen＝過大評価する → 論文最頻出の最大級称賛フレーズ！）",
+          "en": "The significance of this treatise for nineteenth-century musical aesthetics can hardly be overestimated. ('kaum' acts as an implicit negative—a classic German scholarly idiom for 'immensely important'!)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「Die Partitur erschien erst nach dem Tod des Komponisten.」の「erst」の正しい意味はどれですか？",
+          "promptEn": "What does 'erst' mean in 'Die Partitur erschien erst nach dem Tod des Komponisten.'?",
+          "targetText": "Die Partitur erschien erst nach dem Tod des Komponisten im Druck.",
+          "options": [
+            {
+              "labelJa": "最初に（まず最初に作曲家の死後に出版された）",
+              "labelEn": "at first / first of all",
+              "correct": false
+            },
+            {
+              "labelJa": "〜になってようやく（作曲家の死後になって初めて出版された）",
+              "labelEn": "not until / only after (it was not published until after the composer's death)",
+              "correct": true
+            },
+            {
+              "labelJa": "すでに（作曲家の死前にすでに出版された）",
+              "labelEn": "already",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！時間・時期の前の「erst」は「〜になってようやく（not until）」です！もし「最初に」なら zuerst / zunächst、「すでに」なら schon / bereits を使います。年代を読むときに最も大事な1語です。",
+          "feedbackEn": "Spot on! Before a point in time, 'erst' means 'not until' ('only after the composer's death'). Never confuse it with 'zuerst' ('first')!"
+        },
+        {
+          "promptJa": "「その手稿はもはや図書館にはない（昔はあったが今はもうない）」を正しく表す否定はどれですか？",
+          "promptEn": "Which negation accurately translates 'The manuscript is NO LONGER in the library'?",
+          "targetText": "Die Handschrift befindet sich ___ in der Bibliothek.",
+          "options": [
+            {
+              "labelJa": "noch nicht（まだ〜ない）",
+              "labelEn": "noch nicht (not yet)",
+              "correct": false
+            },
+            {
+              "labelJa": "nicht mehr（もはや〜ない）",
+              "labelEn": "nicht mehr (no longer)",
+              "correct": true
+            },
+            {
+              "labelJa": "bereits nicht",
+              "labelEn": "bereits nicht",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！昔あった状態が終わった「もはや〜ない」は「nicht mehr」（noch の反対）。一方「noch nicht」は「まだ届いていない・まだ〜ない」（schon の反対）で意味が真逆になります！",
+          "feedbackEn": "Correct! 'nicht mehr' means 'no longer' (the negation of 'noch'), whereas 'noch nicht' means 'not yet' (the negation of 'schon')."
+        },
+        {
+          "promptJa": "「Der Unterschied ist beim ersten Hören kaum wahrnehmbar.」の意味として正しいのはどれですか？",
+          "promptEn": "Choose the accurate meaning of 'Der Unterschied ist beim ersten Hören kaum wahrnehmbar.'",
+          "targetText": "Der Unterschied ist beim ersten Hören kaum wahrnehmbar.",
+          "options": [
+            {
+              "labelJa": "その違いは初めて聴いたときにはっきりと知覚できる。",
+              "labelEn": "The difference is clearly perceptible on a first hearing.",
+              "correct": false
+            },
+            {
+              "labelJa": "その違いは初めて聴いたときに常に知覚できる。",
+              "labelEn": "The difference is always perceptible on a first hearing.",
+              "correct": false
+            },
+            {
+              "labelJa": "その違いは初めて聴いたときにはほとんど知覚できない（kaum＝ほとんど〜ない）。",
+              "labelEn": "The difference is barely / hardly perceptible on a first hearing ('kaum' = hardly).",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "完璧です！文中に nicht が一切ないのでうっかり肯定文に見えますが、「kaum（ほとんど〜ない）」が入った瞬間に意味はほぼ否定（知覚できないほど微細）になります！",
+          "feedbackEn": "Exactly right! Even with no 'nicht' in sight, 'kaum' ('hardly/scarcely') flips the statement into a near-negative: the difference is barely noticeable."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_69",
+      "language": "de",
+      "order": 31,
+      "level": "refresher",
+      "title": "Falsche Freunde & Englische Kognaten (Sound-Shift-Trick)",
+      "titleJa": "【基礎・命救い】英語と似ているのに意味が違う「危険なそっくり語（False Friends）」＆英語力で即読できる同根語",
+      "titleEn": "[Refresher] Dangerous False Friends vs. Instant English Cognates",
+      "summaryJa": "英語ができる学習者にとって、ドイツ語は実は最高のボーナスゲームです――なぜなら英語とドイツ語は同じ西ゲルマン語派の兄弟で、基礎語彙の多くが「子音が少しズレただけの親戚（同根語）」だからです！たとえばドイツ語の「pf / f ＝ 英語の p（tief＝deep, helfen＝help）」「z / ß ＝ 英語の t（Zeit＝tide, Herz＝heart, Wasser＝water）」「ch ＝ 英語の k（Buch＝book, machen＝make）」という音の対応（高地ドイツ語子音推移）を知っていれば、辞書を引かずに何百語も一瞬で読めます。しかしその一方で、英語と綴りがそっくりなのに意味がまったく違う「危険なそっくり語（Falsche Freunde＝False Friends）」も潜んでいます！たとえば bekommen は「〜になる（become）」ではなく「受け取る」、aktuell は「実際の」ではなく「現在の」、fast は「速い」ではなく「ほとんど」、also は「〜も」ではなく「したがって」、そして音楽学で超頻出の prägnant は「簡潔で際立った（くっきりした）」という意味です！",
+      "summaryEn": "If you already know English, you already secretly recognize hundreds of German words! English and German are sister languages separated mainly by a predictable set of consonant shifts (the High German Consonant Shift): German pf/f matches English p ('tief/deep', 'helfen/help'), German z/ss/ß matches English t ('Herz/heart', 'Wasser/water', 'weiß/white'), German ch matches English k ('Buch/book', 'machen/make'), and German t/d match English d/th ('Tag/day', 'denken/think'). Yet this close kinship also creates treacherous traps called False Friends (Falsche Freunde): words that look identical to English but mean something completely different! 'bekommen' means RECEIVE (not become), 'aktuell' means CURRENT (not actual), 'eventuell' means POSSIBLY (not eventually), 'fast' means ALMOST (not fast), 'also' means THEREFORE (not also), and the musicology favorite 'prägnant' means CONCISE/STRIKING—certainly not pregnant!",
+      "keyTipJa": "【英語力ブースト＆地雷回避チェック】① 学術論文で絶対間違えやすいトップ5：bekommen（受け取る！なるは werden）、aktuell（現在の）、eventuell（もしかすると）、fast（ほとんど）、also（したがって・つまり）！② 音楽学の超定番「ein prägnantes Motiv」は「輪郭のくっきりした・印象的な動機」！③ 未知の短いドイツ語に出会ったら、z→t・ch→k・f→p・t→d に脳内変換すると英語の単語が浮かび上がります！",
+      "keyTipEn": "[Cognate Boost & False-Friend Minefield] (1) Memorize the Academic Top 5 False Friends: 'bekommen' = receive ('werden' = become), 'aktuell' = current, 'eventuell' = possibly, 'fast' = almost, 'also' = therefore. (2) Musicology gem: 'prägnant' = concise, vivid, sharply profiled ('ein prägnantes Motiv'). (3) When stuck on a short German word, mentally shift z/ß->t, ch->k, f/pf->p, t->d, d->th to reveal its English twin!",
+      "tables": [
+        {
+          "titleJa": "絶対に騙されるな！英語との「危険なそっくり語（False Friends）」8選",
+          "titleEn": "8 Dangerous German–English False Friends (Falsche Freunde)",
+          "headers": [
+            "ドイツ語",
+            "本当のドイツ語の意味",
+            "誤解しやすい英語（×）",
+            "本当にその英語を意味するドイツ語"
+          ],
+          "rows": [
+            [
+              "bekommen",
+              "受け取る・得る（to receive / get）",
+              "× become（〜になる）",
+              "werden（〜になる）"
+            ],
+            [
+              "aktuell",
+              "現在の・最新の（current / up-to-date）",
+              "× actual（実際の）",
+              "tatsächlich / eigentlich（実際の）"
+            ],
+            [
+              "eventuell",
+              "もしかすると・場合によっては（possibly）",
+              "× eventually（ついに）",
+              "schließlich / letztlich（最終的に）"
+            ],
+            [
+              "fast",
+              "ほとんど・ほぼ（almost / nearly）",
+              "× fast（速い）",
+              "schnell（速い）"
+            ],
+            [
+              "also",
+              "したがって・つまり（therefore / so）",
+              "× also（〜もまた）",
+              "auch（〜もまた）"
+            ],
+            [
+              "bald",
+              "まもなく・すぐに（soon）",
+              "× bald（禿げた）",
+              "kahl（禿げた）"
+            ],
+            [
+              "das Gymnasium",
+              "ギムナジウム・進学校（academic high school）",
+              "× gym（体育館）",
+              "die Turnhalle / das Fitnessstudio"
+            ],
+            [
+              "prägnant",
+              "簡潔で際立った・輪郭明瞭な（concise / incisive）",
+              "× pregnant（妊娠した）",
+              "schwanger（妊娠した）"
+            ]
+          ],
+          "speakCols": [
+            0,
+            3
+          ]
+        },
+        {
+          "titleJa": "英語力で一発解読！高地ドイツ語子音推移の「親戚ワード」変換ルール7選",
+          "titleEn": "7 Sound-Shift Rules That Unlock Hundreds of German Cognates Instantly",
+          "headers": [
+            "ドイツ語 ↔ 英語",
+            "即読できる同根語ペア（独 ↔ 英）",
+            "音楽学・人文学での応用例",
+            "脳内変換のコツ"
+          ],
+          "rows": [
+            [
+              "pf / f ↔ p",
+              "tief ↔ deep / helfen ↔ help / Schiff ↔ ship",
+              "tiefe Lage（低音域）／ Pfeifenorgel（パイプオルガン）",
+              "pf/f を p に戻すと英語になる！"
+            ],
+            [
+              "z / ss / ß ↔ t",
+              "Herz ↔ heart / Wasser ↔ water / weiß ↔ white",
+              "Zeitalter（時代 ← tide）／ Satz（楽章・文 ← set）",
+              "z・ss・ß を t に戻す！"
+            ],
+            [
+              "ch ↔ k",
+              "Buch ↔ book / machen ↔ make / brechen ↔ break",
+              "Sprache（言語 ← speak）／ Zeichen（記号 ← token）",
+              "ch を k に戻す！"
+            ],
+            [
+              "t ↔ d",
+              "Tag ↔ day / gut ↔ good / Wort ↔ word / Traum ↔ dream",
+              "Ton（音）／ Teil（部分 ← deal）／ Tiefe（深さ）",
+              "t を d に戻す！"
+            ],
+            [
+              "d ↔ th",
+              "denken ↔ think / drei ↔ three / Bruder ↔ brother",
+              "Dreiklang（三和音）／ durch（〜を通って ← through）",
+              "d を th に戻す！"
+            ],
+            [
+              "b ↔ v / f",
+              "geben ↔ give / leben ↔ live / über ↔ over / halb ↔ half",
+              "Halbton（半音）／ Lebenswerk（生涯の業績）",
+              "母音の間の b を v/f に戻す！"
+            ],
+            [
+              "-ieren ↔ -ate/-ize/-y",
+              "analysieren / komponieren / variieren / formulieren",
+              "interpretieren, zitieren, modulieren, datieren",
+              "-ieren を取ればほぼそのまま英語の学術動詞！"
+            ]
+          ],
+          "speakCols": [
+            1,
+            2
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Die aktuelle Forschung kommt also zu dem Ergebnis, dass das Werk fast vollständig von fremder Hand vollendet wurde.",
+          "highlight": "aktuelle (現在の) ... also (したがって) ... fast (ほとんど)",
+          "ja": "したがって現在の研究は、その作品がほとんど完全に他人の手によって完成されたという結論に達している。（1文に3つの False Friends！actual・also・fast と読んだら意味が全滅！）",
+          "en": "Current research therefore arrives at the conclusion that the work was completed almost entirely by another hand. (Three classic False Friends in one sentence: 'aktuell' = current, 'also' = therefore, 'fast' = almost!)"
+        },
+        {
+          "text": "Beethoven bekam für das Streichquartett einen lukrativen Auftrag und gestaltete ein äußerst prägnantes Hauptthema.",
+          "highlight": "bekam (受け取った！becomeではない) ... prägnantes (輪郭のくっきりした・印象的な)",
+          "ja": "ベートーヴェンはその弦楽四重奏曲のために実入りの良い委嘱を受け、極めて輪郭明瞭で印象的な第1主題を作り上げた。（bekam＝受け取った、prägnant＝簡潔で際立った！）",
+          "en": "Beethoven received a lucrative commission for the string quartet and crafted an extraordinarily incisive main theme. ('bekam' = received; 'prägnant' = sharply profiled/concise.)"
+        },
+        {
+          "text": "Der Halbtonschritt in der tiefen Lage verleiht dem Dreiklang bald eine überraschende Spannung.",
+          "highlight": "Halb(half) / tief(deep) / Drei(three) / bald(まもなく！)",
+          "ja": "低音域での半音進行は、まもなくその三和音に驚くべき緊張感を与える。（b→f, f→p, d→th の同根語パワーで一瞬で読め、さらに bald＝「まもなく」も抜かりなくキャッチ！）",
+          "en": "The half-step in the low register soon lends the triad a surprising tension. (Cognate decoding unlocks 'Halb/half', 'tief/deep', and 'Drei/three', while 'bald' means 'soon'!)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "「Der junge Komponist bekam ein Stipendium für das Konservatorium.」の正しい日本語訳はどれですか？",
+          "promptEn": "Choose the accurate translation of 'Der junge Komponist bekam ein Stipendium für das Konservatorium.'",
+          "targetText": "Der junge Komponist bekam ein Stipendium für das Konservatorium.",
+          "options": [
+            {
+              "labelJa": "その若い作曲家は音楽院の奨学金になった。",
+              "labelEn": "The young composer became a scholarship for the conservatory.",
+              "correct": false
+            },
+            {
+              "labelJa": "その若い作曲家は音楽院の奨学金を受け取った（得た）。",
+              "labelEn": "The young composer received a scholarship for the conservatory.",
+              "correct": true
+            },
+            {
+              "labelJa": "その若い作曲家は音楽院の奨学金を辞退した。",
+              "labelEn": "The young composer declined a scholarship for the conservatory.",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！bekommen（過去 bekam）は「受け取る・手に入れる（receive / get）」です。英語の become（〜になる）にあたるドイツ語は「werden」なので、このペアは最優先で頭の中で切り離しておきましょう！",
+          "feedbackEn": "Spot on! 'bekommen' (past 'bekam') ALWAYS means 'to receive / get'—never 'to become' (which is 'werden')."
+        },
+        {
+          "promptJa": "論文の文「Die Handschrift stammt eventuell aus dem Jahr 1792.」における「eventuell」の正しい意味は？",
+          "promptEn": "What does 'eventuell' mean in 'Die Handschrift stammt eventuell aus dem Jahr 1792.'?",
+          "targetText": "Die Handschrift stammt eventuell aus dem Jahr 1792.",
+          "options": [
+            {
+              "labelJa": "最終的に（eventually）",
+              "labelEn": "eventually / finally",
+              "correct": false
+            },
+            {
+              "labelJa": "確実に（definitely）",
+              "labelEn": "definitely",
+              "correct": false
+            },
+            {
+              "labelJa": "もしかすると・おそらく（possibly / perhaps）",
+              "labelEn": "possibly / perhaps",
+              "correct": true
+            }
+          ],
+          "feedbackJa": "正解！eventuell は「場合によっては・もしかすると（possibly）」という意味の慎重な推測マーカーです！英語の eventually（ついに・最終的に）はドイツ語では schließlich や letztlich と言います。",
+          "feedbackEn": "Correct! 'eventuell' is a hedging word meaning 'possibly / perhaps'—NOT 'eventually' (which is 'schließlich' or 'letztlich')."
+        },
+        {
+          "promptJa": "音楽分析の定番フレーズ「ein rhythmisch sehr prägnantes Motiv」における「prägnant」の意味はどれですか？",
+          "promptEn": "What does 'prägnant' mean in the musicological phrase 'ein rhythmisch sehr prägnantes Motiv'?",
+          "targetText": "Der Satz beginnt mit einem rhythmisch sehr prägnanten Motiv.",
+          "options": [
+            {
+              "labelJa": "輪郭がくっきり際立った・簡潔で印象的な（concise, sharply profiled, striking）",
+              "labelEn": "concise, sharply profiled, striking",
+              "correct": true
+            },
+            {
+              "labelJa": "冗長で曖昧な（vague and rambling）",
+              "labelEn": "vague and rambling",
+              "correct": false
+            },
+            {
+              "labelJa": "妊娠した（pregnant）",
+              "labelEn": "pregnant",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "完璧です！prägnant（名詞 Prägnanz）はドイツ語音楽学・美学の超お気に入り形容詞で、「無駄がなく輪郭がくっきり際立った・印象深い」という最上級の褒め言葉です！",
+          "feedbackEn": "Exactly right! 'prägnant' (noun: 'die Prägnanz') is a beloved term in German music analysis and aesthetics meaning 'concise, sharply contoured, memorable'."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_70",
+      "language": "de",
+      "order": 32,
+      "level": "refresher",
+      "title": "Großschreibung, Kommas & Anführungszeichen als Lesehilfe",
+      "titleJa": "【基礎・命救い】大文字ルール・句読点・引用符（»...« / „...“ / コンマ＝節の境界）で長文の骨格を一瞬で見抜く",
+      "titleEn": "[Refresher] Capitalization, Commas & Quotation Marks as Structural X-Ray Markers",
+      "summaryJa": "最後に、ドイツ語の長文を一瞬で「X線透視」するための最強の視覚テクニックを伝授します！英語ではコンマを息継ぎやリズムで打つこともありますが、ドイツ語のコンマは100%厳密な「文法の境界線（節の区切り）」です。つまり、コンマを見たら「あ、ここから新しい節（従属節・関係節・zu不定詞句）が始まった／終わった！」と機械的にカッコでくくれるのです！さらにドイツ語最大の贈り物である「すべての名詞を大文字にするルール」を使えば、長い文でも「大文字＝名詞の塊、小文字＝動詞・形容詞・接続詞」と視線を走らせるだけで主語と動詞が浮かび上がります。動詞や形容詞が名詞に化けたとき（beim Hören「聴く際に」、das Neue「新しいもの」）も必ず大文字になるので一目瞭然！さらにドイツ語特有の引用符「„...“」や書籍で定番のギュメ「»...«」、そして挿入句を囲むダッシュ「– ... –」を知っておけば、どんな学術書も怖くありません。",
+      "summaryEn": "Before you even translate a single word of a long German academic sentence, visual punctuation and capitalization give you an instant structural X-ray! Unlike English, where commas often follow speech rhythm, German commas are strictly grammatical clause boundaries: every subordinate clause (', dass...', ', weil...'), every relative clause (', der/die/das...'), and most extended 'zu'-infinitive phrases are fenced off by commas. Simply bracket whatever sits between a pair of commas and the main clause skeleton jumps right off the page! Meanwhile, German's famous rule of capitalizing ALL nouns—including nominalized verbs ('das Hören', 'beim Lesen') and nominalized adjectives ('das Neue', 'im Folgenden')—lets your eyes separate nouns from verbs in milliseconds. Add German quotation marks ('„...“' and book guillemets '»...«') plus parenthetical en-dashes ('– ... –'), and you can parse dense humanities prose with effortless confidence.",
+      "keyTipJa": "【長文X線透視の4ステップ】① コンマとコンマの間（, der ... , / , weil ... ,）やダッシュ「– ... –」はまず鉛筆でカッコに入れて飛ばし、主節の「主語＋動詞」を先に掴む！② 文中なのに大文字の語は100%名詞（または丁寧の Sie/Ihr、あるいは -er 型の都市形容詞 Wiener / Berliner）！③ 「„...“（下から開いて上で閉じる）」と「»...«（内向きシェブロン）」はどちらもドイツ語標準の引用符です！④ コロン（:）の後ろに完全な文が続くときは必ず大文字で始まります。",
+      "keyTipEn": "[4-Step Visual X-Ray Method] (1) Mentally bracket anything enclosed in paired commas (', der...,', ', obwohl...,') or en-dashes ('– ... –') first so the main clause Subject + Verb leaps out. (2) Any mid-sentence capitalized word is a noun (including verb/adjective nominalizations like 'das Hören' or 'im Folgenden')—with just two exceptions: formal 'Sie/Ihr' and '-er' city adjectives ('Wiener Klassik'). (3) Both '„...“' and inward-pointing '»...«' are standard German quotation marks. (4) A full sentence after a colon ':' begins with a capital letter.",
+      "tables": [
+        {
+          "titleJa": "大文字・小文字ルール6選 — 視線を走らせるだけで品詞が透けて見える！",
+          "titleEn": "6 Capitalization Rules That Instantly Reveal Parts of Speech",
+          "headers": [
+            "大文字 / 小文字のルール",
+            "具体例（ドイツ語）",
+            "ここがポイント！",
+            "日本語訳 / English"
+          ],
+          "rows": [
+            [
+              "すべての名詞は大文字",
+              "das Werk, die Harmonie, der Klang, die Musik",
+              "文中どこにあっても大文字＝名詞の確定サイン",
+              "作品・和声・響き・音楽"
+            ],
+            [
+              "動詞の名詞化は大文字（すべて中性！）",
+              "das Hören, beim Lesen, zum Verständnis, das Singen",
+              "das / beim / zum の後ろの不定詞が大文字化",
+              "聴くこと / 読む際に / 理解のために"
+            ],
+            [
+              "形容詞の名詞化は大文字",
+              "das Neue, im Folgenden, nichts Besonderes, alles Wichtige",
+              "「新しいもの・以下の箇所で・特別なこと」",
+              "新奇なもの / 以下において / 特別なことは何も〜ない"
+            ],
+            [
+              "丁寧の Sie / Ihnen / Ihr は大文字",
+              "Wie sehen Sie das? vs. Wie sehen sie das?",
+              "大文字＝「あなた（方）」、小文字＝「彼女／彼ら」",
+              "あなたはどう見ますか？ vs 彼女／彼らはどう見ますか？"
+            ],
+            [
+              "国・言語・時代の形容詞は小文字！",
+              "die deutsche Musik, barocke Formen, auf Französisch",
+              "英語（German, Baroque）と違い形容詞は小文字！（名詞の言語名 Deutsch は大文字）",
+              "ドイツ音楽 / バロックの形式 / フランス語で"
+            ],
+            [
+              "例外：-er 型の都市形容詞は大文字",
+              "die Wiener Klassik, die Berliner Philharmoniker, das Leipziger Gewandhaus",
+              "都市名＋-er は無変化で常に大文字！",
+              "ウィーン古典派 / ベルリン・フィル / ライプツィヒ・ゲヴァントハウス"
+            ]
+          ],
+          "speakCols": [
+            1
+          ]
+        },
+        {
+          "titleJa": "句読点・引用符の完全ガイド（コンマ＝節の境界／»...«・„...“・– ... –）",
+          "titleEn": "Punctuation & Quotation Marks as Structural Signposts",
+          "headers": [
+            "記号",
+            "ドイツ語での正確な役割",
+            "音楽学・学術書での実例",
+            "読解のコツ"
+          ],
+          "rows": [
+            [
+              ", dass / , weil / , obwohl ...",
+              "従属接続詞の前には必ずコンマ（動詞は文末！）",
+              "Er zeigt, dass die Skizze früher entstand.",
+              "コンマ＝従属節の入口！動詞を節末へ探す"
+            ],
+            [
+              ", der / die / das ... ,",
+              "関係節は必ず前後のコンマで囲む",
+              "Das Werk, das 1824 uraufgeführt wurde, begeistert bis heute.",
+              "コンマ間をカッコで飛ばせば「Das Werk begeistert...」が即見え！"
+            ],
+            [
+              ", um ... zu / , ohne ... zu",
+              "zu不定詞句の境界もコンマで区切る",
+              "Er reiste nach Wien, um bei Haydn zu studieren.",
+              "コンマ＋um...zu＝「〜するために」のひと塊"
+            ],
+            [
+              "„...“ / »...«",
+              "ドイツ語標準引用符（下99・上66）＆書籍用ギュメ（内向き！）",
+              "Adorno spricht von »musikalischem Material« / „Autonomie“.",
+              "フランス語と逆で、ドイツ語の »...« は先端が内側を向く！"
+            ],
+            [
+              ": (コロン)＋大文字",
+              "コロンの後に完全な文が続くときは大文字で開始",
+              "Die These lautet: Musik ist eine Sprache ohne Begriffe.",
+              "コロンの後は結論・要約・引用の本体！"
+            ],
+            [
+              "– ... – (挿入ダッシュ)",
+              "補足や注釈の挿入（Einschub）を囲む",
+              "Schubert – darin sind sich alle einig – war ein Meister des Liedes.",
+              "まずダッシュの間を飛ばして骨格を読んでから戻す！"
+            ]
+          ],
+          "speakCols": [
+            2
+          ]
+        }
+      ],
+      "examples": [
+        {
+          "text": "Die späte Klaviersonate, die Beethoven in seinen letzten Lebensjahren vollendete, verbindet das Neue mit barocker Kontrapunktik.",
+          "highlight": ", die ... vollendete, (関係節コンマ) ... das Neue (名詞化大文字) ... barocker (時代形容詞は小文字！)",
+          "ja": "ベートーヴェンが晩年に完成させた後期ピアノ・ソナタは、新しいものとバロック的対位法とを結びつけている。（コンマ間を飛ばせば主節 Die späte Klaviersonate verbindet das Neue... が一瞬で見える！）",
+          "en": "The late piano sonata, which Beethoven completed in his final years, unites the new with Baroque counterpoint. (Bracketing ', die ... vollendete,' reveals the core clause immediately; notice capitalized 'das Neue' vs. lowercase 'barocker'.)"
+        },
+        {
+          "text": "Im Folgenden soll beim genaueren Lesen der Partitur gezeigt werden, wie der Komponist das »Liedhafte« instrumentiert.",
+          "highlight": "Im Folgenden / beim ... Lesen (名詞化大文字) ... »Liedhafte« (ドイツ語引用符＋名詞化)",
+          "ja": "以下において、総譜をより綿密に読み解くことを通じて、作曲家が「歌曲的なもの」をどのように管弦楽法で扱っているかを示すことにする。（大文字と引用符が構造を全部教えてくれる！）",
+          "en": "In what follows, a closer reading of the score will show how the composer orchestrates the 'song-like' element. (Notice 'Im Folgenden', 'beim Lesen', and '»Liedhafte«' all capitalized as nouns, with inward German guillemets!)"
+        },
+        {
+          "text": "Die Wiener Klassik – so betonen viele neuere Studien – war weitaus vielfältiger, als frühere Handbücher behaupteten.",
+          "highlight": "Wiener (都市-er形容詞は大文字) ... – so ... Studien – (挿入ダッシュ) ... , als ... (比較節コンマ)",
+          "ja": "ウィーン古典派は――多くの近年の研究が強調するように――従来の概説書が主張していたよりもはるかに多様であった。（ダッシュ間を一旦飛ばせば「Die Wiener Klassik war weitaus vielfältiger」と骨格が丸見え！）",
+          "en": "Viennese Classicism—as many recent studies emphasize—was far more diverse than earlier handbooks claimed. (Skip the en-dash parenthetical first to grasp the skeleton; notice capitalized 'Wiener' as an '-er' city adjective!)"
+        }
+      ],
+      "drills": [
+        {
+          "promptJa": "長い文の骨格を一瞬で見抜く練習！次の文の「主節の主語＋動詞」だけを抜き出すとどれですか？",
+          "promptEn": "X-ray this long sentence by bracketing the comma-enclosed clause! What is the main clause Subject + Verb?",
+          "targetText": "Der Brief, den Brahms im Sommer 1876 an seinen Verleger schickte, enthält wichtige Hinweise zur Partitur.",
+          "options": [
+            {
+              "labelJa": "Brahms ... schickte（ブラームスが送った）",
+              "labelEn": "Brahms ... schickte",
+              "correct": false
+            },
+            {
+              "labelJa": "Der Brief ... enthält（その手紙は〜を含んでいる）",
+              "labelEn": "Der Brief ... enthält (The letter contains...)",
+              "correct": true
+            },
+            {
+              "labelJa": "seinen Verleger ... enthält",
+              "labelEn": "seinen Verleger ... enthält",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "完璧です！コンマで挟まれた「, den Brahms im Sommer 1876 an seinen Verleger schickte,」は丸ごと関係節の修飾なので、カッコで飛ばした瞬間に主節の骨格「Der Brief enthält wichtige Hinweise zur Partitur.（その手紙は総譜に関する重要な手がかりを含んでいる）」が浮かび上がります！",
+          "feedbackEn": "Spot on! The pair of commas fences off the relative clause ', den Brahms ... schickte,'. Skip it and the main skeleton jumps right out: 'Der Brief enthält wichtige Hinweise zur Partitur.'"
+        },
+        {
+          "promptJa": "「Beim wiederholten Hören entdeckt man immer etwas Neues.」で、動詞のはずの Hören や形容詞のはずの Neues が大文字になっている理由は？",
+          "promptEn": "Why are 'Hören' and 'Neues' capitalized in 'Beim wiederholten Hören entdeckt man immer etwas Neues.'?",
+          "targetText": "Beim wiederholten Hören entdeckt man immer etwas Neues.",
+          "options": [
+            {
+              "labelJa": "印刷上の強調（英語のイタリック体のようなもの）だから",
+              "labelEn": "Pure typographical emphasis, like English italics",
+              "correct": false
+            },
+            {
+              "labelJa": "どちらも名詞化されているから（beim＋動詞の名詞化＝「聴く際に」、etwas＋形容詞の名詞化＝「何か新しいもの」）",
+              "labelEn": "Both are nominalized into nouns ('upon listening' and 'something new')",
+              "correct": true
+            },
+            {
+              "labelJa": "ドイツ語ではすべての動詞と形容詞を大文字にするから",
+              "labelEn": "Because German capitalizes all verbs and adjectives",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "大正解！ドイツ語では名詞だけでなく、動詞や形容詞を名詞として使うとき（das / beim / zum＋不定詞、etwas / nichts / alles＋形容詞）も必ず大文字にします。「大文字＝名詞の役割をしている！」と覚えておくと構造が一発で見えます。",
+          "feedbackEn": "Correct! German capitalizes nominalized infinitives ('beim Hören') and adjectives after 'etwas / nichts / alles / das' ('etwas Neues'). Every mid-sentence capital is a reliable noun beacon!"
+        },
+        {
+          "promptJa": "ドイツの学術書でよく見かける「»musikalische Logik«」や「„absolut“」といった記号は何を表していますか？",
+          "promptEn": "What do the symbols »...« and „...“ represent in German scholarly books and journals?",
+          "targetText": "In der Debatte um die »absolute Musik« spielt der Begriff „Autonomie“ eine Schlüsselrolle.",
+          "options": [
+            {
+              "labelJa": "どちらもドイツ語の標準的な引用符（英語の \"...\" や日本の「...」と同じ）",
+              "labelEn": "Both are standard German quotation marks (equivalent to English \"...\")",
+              "correct": true
+            },
+            {
+              "labelJa": "»...« は削除すべき箇所、„...“ は脚注番号を表す",
+              "labelEn": "»...« marks text to delete, while „...“ marks footnotes",
+              "correct": false
+            },
+            {
+              "labelJa": "»...« は数式、„...“ は発音記号を表す",
+              "labelEn": "»...« marks math formulas, while „...“ marks pronunciation",
+              "correct": false
+            }
+          ],
+          "feedbackJa": "正解！ドイツ語では手書きや一般的な文章で「„...“（下から開いて上で閉じる）」、出版物や学術書では内向きのシェブロン「»...«（Guillemets）」が標準の引用符として使われます。英語と形が違うので最初だけ驚きますが、ただの「…」です！",
+          "feedbackEn": "Exactly right! German uses low-high quotation marks („...“) in everyday typography and inward-pointing guillemets (»...«) in most printed books and academic journals."
+        }
+      ]
+    },
+    {
+      "id": "grm_de_03",
+      "language": "de",
+      "order": 33,
       "level": "essential",
       "title": "Satzklammer, Trennbare Verben & Nebensätze",
       "titleJa": "枠構造（Satzklammer）・分離動詞・従属節（動詞が最後に来る仕組み）",
@@ -3573,7 +5753,7 @@
     {
       "id": "grm_de_11",
       "language": "de",
-      "order": 24,
+      "order": 34,
       "level": "essential",
       "title": "Wortbildung & Ableitungssuffixe (-ung, -keit, -bar, ver-, ent-)",
       "titleJa": "学術語彙の語形成（接尾辞と前綴りで初見の単語を推測する）",
@@ -3673,7 +5853,7 @@
     {
       "id": "grm_de_22",
       "language": "de",
-      "order": 25,
+      "order": 35,
       "level": "essential",
       "title": "Koordinierende vs. Subordinierende Konjunktionen",
       "titleJa": "【読解基盤】並列接続詞 vs 従属接続詞（動詞が文末へ飛ぶスイッチ一覧）",
@@ -3755,7 +5935,7 @@
     {
       "id": "grm_de_23",
       "language": "de",
-      "order": 26,
+      "order": 36,
       "level": "essential",
       "title": "Pronominaladverbien (da- / wo- Verbindungen)",
       "titleJa": "【読解基盤】代名詞的副詞（dabei・dadurch・darauf・wobei・wodurch）完全攻略",
@@ -3856,7 +6036,7 @@
     {
       "id": "grm_de_24",
       "language": "de",
-      "order": 27,
+      "order": 37,
       "level": "essential",
       "title": "Die vier Funktionen von »es«",
       "titleJa": "【読解基盤】es の4大用法（非人称・仮主語・形式主語・先行詞 es）",
@@ -3939,7 +6119,7 @@
     {
       "id": "grm_de_25",
       "language": "de",
-      "order": 28,
+      "order": 38,
       "level": "essential",
       "title": "Verweiswörter: dieser, jener, derselbe, letzterer",
       "titleJa": "【読解基盤】論文の照応・指示語（dieser / jener / letzterer / derselbe）",
@@ -4033,7 +6213,7 @@
     {
       "id": "grm_de_26",
       "language": "de",
-      "order": 29,
+      "order": 39,
       "level": "essential",
       "title": "Plusquamperfekt, Futur & Vermutung (werden)",
       "titleJa": "【読解基盤】過去完了・未来・推量の werden（時系列の段差を正確に読む）",
@@ -4121,7 +6301,7 @@
     {
       "id": "grm_de_27",
       "language": "de",
-      "order": 30,
+      "order": 40,
       "level": "essential",
       "title": "Verben mit festen Präpositionen",
       "titleJa": "【読解基盤】前置詞とセットで覚える学術動詞トップ12",
@@ -4245,7 +6425,7 @@
     {
       "id": "grm_de_28",
       "language": "de",
-      "order": 31,
+      "order": 41,
       "level": "essential",
       "title": "Zahlen, Jahrhunderte, Taktzahlen & Abkürzungen",
       "titleJa": "【読解基盤】年代・世紀・楽章・小節番号・学術略語（Jh. / T. / vgl. / ebd.）の読み方",
@@ -4348,7 +6528,7 @@
     {
       "id": "grm_de_41",
       "language": "de",
-      "order": 32,
+      "order": 42,
       "level": "essential",
       "title": "Der Genitiv im Detail: Die 5 Hauptfunktionen",
       "titleJa": "【読解基盤】2格（属格 Genitiv）の5大用法完全攻略（所有・主語的2格・目的語的2格・2格連鎖・前置詞）",
@@ -4559,7 +6739,7 @@
     {
       "id": "grm_de_42",
       "language": "de",
-      "order": 33,
+      "order": 43,
       "level": "essential",
       "title": "Der Dativ im Kern: Dativverben, Adjektive & Freier Dativ",
       "titleJa": "【読解基盤】3格（与格 Dativ）の核心（利益・不利益・自由3格・3格支配動詞 folgen / dienen / entsprechen / ähneln）",
@@ -4771,7 +6951,7 @@
     {
       "id": "grm_de_43",
       "language": "de",
-      "order": 34,
+      "order": 44,
       "level": "essential",
       "title": "Infinitiv mit & ohne »zu« (hören, sehen, lassen, bleiben)",
       "titleJa": "【読解基盤】不定詞と zu なし不定詞（sehen / hören / lassen / bleiben / gehen + 不定詞：演奏・知覚表現！）",
@@ -4970,7 +7150,7 @@
     {
       "id": "grm_de_44",
       "language": "de",
-      "order": 35,
+      "order": 45,
       "level": "essential",
       "title": "Partizip I (-end) & Partizip II als Adjektiv und Adverb",
       "titleJa": "【読解基盤】現在分詞（-end）と過去分詞（ge-...-t/-en）の基本形・形容詞用法・副詞用法（能動 vs 受動の即判別）",
@@ -5182,7 +7362,7 @@
     {
       "id": "grm_de_45",
       "language": "de",
-      "order": 36,
+      "order": 46,
       "level": "essential",
       "title": "Relativsätze Schritt für Schritt (Genus, Numerus & Kasus)",
       "titleJa": "【読解基盤】関係代名詞の完全基礎ステップ（先行詞の見つけ方・性数一致と格の決定法：der / die / das / denen）",
@@ -5383,7 +7563,7 @@
     {
       "id": "grm_de_46",
       "language": "de",
-      "order": 37,
+      "order": 47,
       "level": "essential",
       "title": "Indirekte Fragesätze (ob, wie, warum, inwiefern)",
       "titleJa": "【読解基盤】間接疑問節（ob / wer / was / wie / warum / inwiefern）の語順と論文の問題提起文",
@@ -5581,7 +7761,7 @@
     {
       "id": "grm_de_47",
       "language": "de",
-      "order": 38,
+      "order": 48,
       "level": "essential",
       "title": "Die 5 Passiversatzformen (sich lassen, sein + zu, -bar)",
       "titleJa": "【読解基盤】受動態の5大代替表現完全ガイド（man / sich lassen / sein+zu+不定詞 / -bar・-lich形容詞 / bekommen受動）",
@@ -5779,7 +7959,7 @@
     {
       "id": "grm_de_48",
       "language": "de",
-      "order": 39,
+      "order": 49,
       "level": "essential",
       "title": "Wortstellung im Mittelfeld (TeKaMoLo) & Vorfeld-Fokus",
       "titleJa": "【読解基盤】副詞の語順ルール（TeKaMoLo：時・原因・様態・場所）と強調語順（Vorfeldの使い方）",
@@ -5971,7 +8151,7 @@
     {
       "id": "grm_de_49",
       "language": "de",
-      "order": 40,
+      "order": 50,
       "level": "essential",
       "title": "Negationsskop: Teilnegation, Gesamtnegation & Litotes",
       "titleJa": "【読解基盤】否定のスコープ（部分否定 nicht alle / nicht nur vs 全体否定・二重否定 nicht unwichtig）",
@@ -6168,7 +8348,7 @@
     {
       "id": "grm_de_50",
       "language": "de",
-      "order": 41,
+      "order": 51,
       "level": "essential",
       "title": "Adverbialer Genitiv/Akkusativ & Substantivierte Adjektive",
       "titleJa": "【読解基盤】副詞的2格・4格（eines Tages / jahrelang）と形容詞の名詞化（das Schöne / im Folgenden / Neues）",
@@ -6381,7 +8561,7 @@
     {
       "id": "grm_de_04",
       "language": "de",
-      "order": 42,
+      "order": 52,
       "level": "academic",
       "title": "Passiv & Akademische Unpersönlichkeit",
       "titleJa": "受動態と学術的無主語表現（werden受動・状態受動・sich lassen）",
@@ -6475,7 +8655,7 @@
     {
       "id": "grm_de_05",
       "language": "de",
-      "order": 43,
+      "order": 53,
       "level": "academic",
       "title": "Erweiterte Partizipialattribute (Die akademische Klammer)",
       "titleJa": "【最重要】拡張分詞修飾句（ドイツ語論文のラスボス攻略）",
@@ -6563,7 +8743,7 @@
     {
       "id": "grm_de_06",
       "language": "de",
-      "order": 44,
+      "order": 54,
       "level": "academic",
       "title": "Konjunktiv I & II — Indirekte Rede & Wissenschaftliche Distanz",
       "titleJa": "接続法I式・II式（先行研究の引用・間接話法と仮定）",
@@ -6671,7 +8851,7 @@
     {
       "id": "grm_de_07",
       "language": "de",
-      "order": 45,
+      "order": 55,
       "level": "academic",
       "title": "Nominalstil & Komposita (Zusammengesetzte Fachbegriffe)",
       "titleJa": "名詞化文体（Nominalstil）と複合名詞の分解術",
@@ -6765,7 +8945,7 @@
     {
       "id": "grm_de_08",
       "language": "de",
-      "order": 46,
+      "order": 56,
       "level": "academic",
       "title": "Relativsätze (der/die/das, dessen/deren, wobei/wodurch)",
       "titleJa": "関係代名詞・関係副詞（dessen / deren / wobei / wodurch）",
@@ -6865,7 +9045,7 @@
     {
       "id": "grm_de_09",
       "language": "de",
-      "order": 47,
+      "order": 57,
       "level": "academic",
       "title": "Infinitivsätze mit zu (um ... zu, ohne ... zu, anstatt ... zu)",
       "titleJa": "zu不定詞句と目的・否定・代替構文（um ... zu / ohne ... zu）",
@@ -6953,7 +9133,7 @@
     {
       "id": "grm_de_10",
       "language": "de",
-      "order": 48,
+      "order": 58,
       "level": "academic",
       "title": "Zweiteilige Konnektoren & Diskursmarker (sowohl...als auch / weder...noch)",
       "titleJa": "学術論証の相関接続詞（sowohl...als auch / je...desto / weder...noch）",
@@ -7065,7 +9245,7 @@
     {
       "id": "grm_de_29",
       "language": "de",
-      "order": 49,
+      "order": 59,
       "level": "academic",
       "title": "Funktionsverbgefüge (FVG) in der Musikwissenschaft",
       "titleJa": "【学術文体】機能動詞結合（in Frage stellen / zum Ausdruck bringen / zur Geltung kommen）",
@@ -7178,7 +9358,7 @@
     {
       "id": "grm_de_30",
       "language": "de",
-      "order": 50,
+      "order": 60,
       "level": "academic",
       "title": "Schachtelsätze knacken: Einschübe, Konzessiv- & Konditionalsätze",
       "titleJa": "【学術文体】長文（入れ子文）解体術・挿入句・動詞先頭の条件節",
@@ -7266,7 +9446,7 @@
     {
       "id": "grm_de_51",
       "language": "de",
-      "order": 51,
+      "order": 61,
       "level": "academic",
       "title": "Konjunktiv I in der Praxis: Forschungsberichte entschlüsseln",
       "titleJa": "【論文構文】接続法I式（間接話法）の実戦攻略：先行研究の要約で sei / habe / werde / könne を見抜く",
@@ -7479,7 +9659,7 @@
     {
       "id": "grm_de_52",
       "language": "de",
-      "order": 52,
+      "order": 62,
       "level": "academic",
       "title": "Konjunktiv II: Wissenschaftliches Hedging & Irrealis",
       "titleJa": "【論文構文】接続法II式（würde / wäre / hätte / könnte / dürfte）の学術的慎重さ（ヘッジング）と反事実仮定",
@@ -7686,7 +9866,7 @@
     {
       "id": "grm_de_53",
       "language": "de",
-      "order": 53,
+      "order": 63,
       "level": "academic",
       "title": "Subjektive Modalverben: Vermutung & Hörensagen (muss / soll / will)",
       "titleJa": "【論文構文】話法助動詞の推量・伝聞用法（muss...sein＝に違いない / soll...haben＝らしい / will...haben＝と主張している）",
@@ -7891,7 +10071,7 @@
     {
       "id": "grm_de_54",
       "language": "de",
-      "order": 54,
+      "order": 64,
       "level": "academic",
       "title": "Partizipialkonstruktionen (Abgetrennte Partizipialsätze)",
       "titleJa": "【論文構文】分詞構文（Partizipialkonstruktion：コンマで独立した分詞節）の展開と翻訳法",
@@ -8103,7 +10283,7 @@
     {
       "id": "grm_de_55",
       "language": "de",
-      "order": 55,
+      "order": 65,
       "level": "academic",
       "title": "Komplexe Erweiterte Partizipialattribute knacken (2- & 3-fach)",
       "titleJa": "【論文構文】複雑な拡張分詞修飾句の実戦トレーニング（2重・3重ネストの左括弧・右括弧解体法）",
@@ -8291,7 +10471,7 @@
     {
       "id": "grm_de_56",
       "language": "de",
-      "order": 56,
+      "order": 66,
       "level": "academic",
       "title": "Nominalisierung & Verbalisierung: Dichte Prosa verflüssigen",
       "titleJa": "【論文構文】名詞化（Nominalisierung）と動詞化（Verbalisierung）の相互変換：硬いドイツ語を自然な日本語・英語へ",
@@ -8504,7 +10684,7 @@
     {
       "id": "grm_de_57",
       "language": "de",
-      "order": 57,
+      "order": 67,
       "level": "academic",
       "title": "Präzise logische Konnektoren (indem, ohne dass, zumal, sofern)",
       "titleJa": "【論文構文】高度な論理接続（indem / dadurch, dass / ohne dass / statt dass / zumal / sofern / es sei denn）",
@@ -8709,7 +10889,7 @@
     {
       "id": "grm_de_58",
       "language": "de",
-      "order": 58,
+      "order": 68,
       "level": "academic",
       "title": "Akademische Rhetorik: Konzession, Kontrast & Korrektur",
       "titleJa": "【論文構文】対比・譲歩・修正の学術レトリック（zwar...aber / nicht etwa...sondern / geschweige denn / allenfalls / vielmehr）",
@@ -8920,7 +11100,7 @@
     {
       "id": "grm_de_59",
       "language": "de",
-      "order": 59,
+      "order": 69,
       "level": "academic",
       "title": "Zitieren, Verweisen & Positionieren in der Musikwissenschaft",
       "titleJa": "【論文構文】音楽学・人文学の引用・注釈・典拠表現（im Anschluss an / in Anlehnung an / im Gegensatz zu / im Sinne von / laut / zufolge）",
@@ -9131,7 +11311,7 @@
     {
       "id": "grm_de_60",
       "language": "de",
-      "order": 60,
+      "order": 70,
       "level": "academic",
       "title": "Metasprache & Strukturmarker in wissenschaftlichen Texten",
       "titleJa": "【論文構文】論説のメタ言語と構造標識（im Folgenden / zusammenfassend / abschließend / wie eingangs erwähnt / es bleibt festzuhalten）",
