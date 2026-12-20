@@ -1,12 +1,12 @@
 /**
- * SCHOLIUM Audio / TTS Engine v5.2
+ * SCHOLIUM Audio / TTS Engine v5.3
  * - Cost-optimal OpenAI Neural TTS (`gpt-4o-mini-tts` default with native DE/KO academic instructions)
- * - Persistent on-device IndexedDB MP3 cache (`scholium_audio_cache_v1`):
- *   Repeat listens are $0, instant (0ms), and work offline even across app updates!
- * - Local pitch-preserving playbackRate control so changing speed never triggers new API charges
- * - Pre-unlocked shared <audio> element for reliable iOS/iPadOS Safari & macOS WKWebView playback
- * - Look-ahead prefetch during multi-sentence passage playback (`speakSentenceSequence`)
- * - Graceful fallback to Web Speech API with explicit error callback when OpenAI TTS fails
+ * - Persistent on-device IndexedDB ArrayBuffer cache (`scholium_audio_cache_v2`):
+ *   Stores raw ArrayBuffer bytes (immune to WebKit/WKWebView IndexedDB Blob handle bugs!).
+ *   Repeat listens are $0, instant, and work offline even across app updates.
+ * - Safe playbackRate handling (defaultPlaybackRate + post-loadedmetadata/playing apply,
+ *   automatic self-healing retry & cache eviction if any clip fails to decode/play).
+ * - Race-free audio gesture unlock for iOS/iPadOS Safari & macOS WKWebView.
  */
 
 const PREFERRED_VOICES = {
@@ -52,22 +52,25 @@ const LANG_INSTRUCTIONS = {
   ko: 'Speak in clear, natural standard Seoul Korean (표준어) like a university professor reading an academic humanities paper aloud. Natural liaison (연음) and authentic Korean prosody, calm scholarly pacing, no English accent.'
 };
 
-const AUDIO_CACHE_DB = 'scholium_audio_cache_v1';
+// v2 stores pure ArrayBuffer bytes (NOT Blob) to prevent macOS WKWebView & Safari IDB Blob errors
+const AUDIO_CACHE_DB = 'scholium_audio_cache_v2';
 const AUDIO_CACHE_STORE = 'clips';
 const MAX_CACHE_CLIPS = 2500;
+const SILENT_WAV_URI = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
 
 let cachedVoices = [];
 let activeUtterance = null;
 let sharedAudioEl = null;
+let audioUnlocked = false;
 let activeBlobUrl = null;
 let sequenceAborted = false;
 const inflightFetches = new Map();
 let audioDbPromise = null;
 
-/* ================= Persistent IndexedDB Audio Cache ================= */
+/* ================= Persistent IndexedDB ArrayBuffer Cache ================= */
 function openAudioCacheDB() {
   if (audioDbPromise) return audioDbPromise;
-  audioDbPromise = new Promise((resolve, reject) => {
+  audioDbPromise = new Promise((resolve) => {
     if (typeof indexedDB === 'undefined') {
       resolve(null);
       return;
@@ -86,7 +89,7 @@ function openAudioCacheDB() {
   return audioDbPromise;
 }
 
-async function getCachedClip(key) {
+async function getCachedBuffer(key) {
   const db = await openAudioCacheDB();
   if (!db) return null;
   return new Promise((resolve) => {
@@ -96,15 +99,22 @@ async function getCachedClip(key) {
       const req = store.get(key);
       req.onsuccess = () => {
         const rec = req.result;
-        if (rec && rec.blob) {
+        if (rec && rec.buffer && rec.buffer.byteLength > 256) {
           rec.lastUsedAt = Date.now();
           try {
             store.put(rec);
           } catch {
             // ignore touch error
           }
-          resolve(rec.blob);
+          resolve(rec.buffer);
         } else {
+          if (rec) {
+            try {
+              store.delete(key);
+            } catch {
+              // ignore
+            }
+          }
           resolve(null);
         }
       };
@@ -115,21 +125,20 @@ async function getCachedClip(key) {
   });
 }
 
-async function putCachedClip(key, blob) {
+async function putCachedBuffer(key, buffer) {
   const db = await openAudioCacheDB();
-  if (!db || !blob) return;
+  if (!db || !buffer || buffer.byteLength <= 256) return;
   return new Promise((resolve) => {
     try {
       const tx = db.transaction(AUDIO_CACHE_STORE, 'readwrite');
       const store = tx.objectStore(AUDIO_CACHE_STORE);
       store.put({
         key,
-        blob,
-        size: blob.size || 0,
+        buffer,
+        size: buffer.byteLength,
         createdAt: Date.now(),
         lastUsedAt: Date.now()
       });
-      // Soft LRU pruning if cache ever exceeds MAX_CACHE_CLIPS
       const countReq = store.count();
       countReq.onsuccess = () => {
         if (countReq.result > MAX_CACHE_CLIPS) {
@@ -154,6 +163,21 @@ async function putCachedClip(key, blob) {
   });
 }
 
+async function deleteCachedBuffer(key) {
+  const db = await openAudioCacheDB();
+  if (!db) return;
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(AUDIO_CACHE_STORE, 'readwrite');
+      tx.objectStore(AUDIO_CACHE_STORE).delete(key);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    } catch {
+      resolve();
+    }
+  });
+}
+
 export async function getAudioCacheStats() {
   const db = await openAudioCacheDB();
   if (!db) return { count: 0, bytes: 0 };
@@ -167,7 +191,7 @@ export async function getAudioCacheStats() {
         const cursor = ev.target.result;
         if (cursor) {
           count += 1;
-          bytes += cursor.value?.size || cursor.value?.blob?.size || 0;
+          bytes += cursor.value?.size || cursor.value?.buffer?.byteLength || 0;
           cursor.continue();
         } else {
           resolve({ count, bytes });
@@ -241,23 +265,44 @@ function getSharedAudioEl() {
   return sharedAudioEl;
 }
 
-// Call synchronously inside click handler before any await so iOS Safari unlocks playback
+function resetSharedAudioEl() {
+  if (sharedAudioEl) {
+    try {
+      sharedAudioEl.onended = null;
+      sharedAudioEl.onerror = null;
+      sharedAudioEl.onloadedmetadata = null;
+      sharedAudioEl.onplaying = null;
+      sharedAudioEl.pause();
+      sharedAudioEl.removeAttribute('src');
+      sharedAudioEl.load();
+    } catch {
+      // ignore
+    }
+  }
+  sharedAudioEl = null;
+  audioUnlocked = false;
+}
+
+// Race-free gesture unlock: only runs once and NEVER pauses a real clip
 export function unlockAudioGesture() {
+  if (audioUnlocked) return;
   try {
     const el = getSharedAudioEl();
-    if (!el.src) {
-      // Minimal valid silent WAV data URI (44 bytes)
-      el.src = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
-      const p = el.play();
-      if (p && typeof p.then === 'function') {
-        p.then(() => {
+    audioUnlocked = true;
+    el.src = SILENT_WAV_URI;
+    const p = el.play();
+    if (p && typeof p.then === 'function') {
+      p.then(() => {
+        if (el.src === SILENT_WAV_URI) {
           el.pause();
           el.currentTime = 0;
-        }).catch(() => {});
-      }
+        }
+      }).catch(() => {
+        audioUnlocked = false;
+      });
     }
   } catch {
-    // ignore
+    audioUnlocked = false;
   }
 }
 
@@ -285,6 +330,8 @@ export function stopSpeaking() {
     try {
       sharedAudioEl.onended = null;
       sharedAudioEl.onerror = null;
+      sharedAudioEl.onloadedmetadata = null;
+      sharedAudioEl.onplaying = null;
       sharedAudioEl.pause();
       sharedAudioEl.currentTime = 0;
     } catch {
@@ -300,7 +347,6 @@ export function isOpenAITtsReady(settings = {}) {
   if (!settings.useOpenAITts) return false;
   const key = (settings.apiKey || '').trim();
   if (!key) return false;
-  // Allow when provider is OpenAI, or whenever the user supplied an OpenAI sk- key
   return settings.provider === 'openai' || key.startsWith('sk-');
 }
 
@@ -312,7 +358,6 @@ function resolveOpenAITtsParams(lang, settings = {}) {
       ? settings.openAITtsVoiceKo || settings.openAITtsVoice || 'coral'
       : settings.openAITtsVoiceDe || settings.openAITtsVoice || 'sage';
 
-  // Legacy tts-1 / tts-1-hd only accept the 9 classic voices
   if (!isGptTts && !LEGACY_VOICE_SET.has(voice)) {
     voice = lang === 'ko' ? 'coral' : 'sage';
   }
@@ -323,20 +368,20 @@ function buildCacheKey(model, voice, lang, text) {
   return `${model}::${voice}::${lang}::${text}`;
 }
 
-async function fetchOrLoadOpenAIBlob(text, lang, settings) {
+async function fetchOrLoadOpenAIBuffer(text, lang, settings, { bypassCache = false } = {}) {
   const { model, voice, isGptTts } = resolveOpenAITtsParams(lang, settings);
   const cacheKey = buildCacheKey(model, voice, lang, text);
 
-  // 1. Check persistent IndexedDB cache first ($0 & instant!)
-  const cached = await getCachedClip(cacheKey);
-  if (cached) {
-    return { blob: cached, fromCache: true, model, voice };
+  if (!bypassCache) {
+    const cached = await getCachedBuffer(cacheKey);
+    if (cached) {
+      return { buffer: cached, fromCache: true, model, voice, cacheKey };
+    }
   }
 
-  // 2. Deduplicate simultaneous in-flight requests for the same text
   if (inflightFetches.has(cacheKey)) {
-    const blob = await inflightFetches.get(cacheKey);
-    return { blob, fromCache: false, model, voice };
+    const buffer = await inflightFetches.get(cacheKey);
+    return { buffer, fromCache: false, model, voice, cacheKey };
   }
 
   const reqPromise = (async () => {
@@ -345,7 +390,6 @@ async function fetchOrLoadOpenAIBlob(text, lang, settings) {
       voice,
       input: text,
       response_format: 'mp3',
-      // Always synthesize at natural 1.0x and adjust playbackRate locally (saves API cost!)
       speed: 1.0
     };
     if (isGptTts && LANG_INSTRUCTIONS[lang]) {
@@ -372,63 +416,139 @@ async function fetchOrLoadOpenAIBlob(text, lang, settings) {
       throw new Error(detail);
     }
 
-    const rawBlob = await res.blob();
-    const mp3Blob = rawBlob.type ? rawBlob : new Blob([rawBlob], { type: 'audio/mpeg' });
-    await putCachedClip(cacheKey, mp3Blob);
-    return mp3Blob;
+    const buffer = await res.arrayBuffer();
+    if (!buffer || buffer.byteLength <= 256) {
+      throw new Error('OpenAI から空の音声データが返されました');
+    }
+    await putCachedBuffer(cacheKey, buffer);
+    return buffer;
   })();
 
   inflightFetches.set(cacheKey, reqPromise);
   try {
-    const blob = await reqPromise;
-    return { blob, fromCache: false, model, voice };
+    const buffer = await reqPromise;
+    return { buffer, fromCache: false, model, voice, cacheKey };
   } finally {
     inflightFetches.delete(cacheKey);
   }
 }
 
-async function playAudioBlob(blob, rate = 0.9) {
-  const audio = getSharedAudioEl();
-  cleanupBlobUrl();
-  const blobUrl = URL.createObjectURL(blob);
-  activeBlobUrl = blobUrl;
+function arrayBufferToMp3DataUri(buffer) {
+  const bytes = new Uint8Array(buffer);
+  let binary = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < bytes.length; i += chunk) {
+    binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+  }
+  return 'data:audio/mpeg;base64,' + btoa(binary);
+}
 
-  return new Promise((resolve, reject) => {
-    audio.onended = () => {
-      audio.onended = null;
-      audio.onerror = null;
-      cleanupBlobUrl();
-      resolve();
-    };
-    audio.onerror = (e) => {
-      audio.onended = null;
-      audio.onerror = null;
-      cleanupBlobUrl();
-      reject(new Error('音声の再生に失敗しました'));
-    };
-    audio.src = blobUrl;
-    const clampedRate = Math.min(1.5, Math.max(0.55, Number(rate) || 0.9));
-    audio.playbackRate = clampedRate;
+function applySafePlaybackRate(audio, rate) {
+  const clamped = Math.min(1.5, Math.max(0.55, Number(rate) || 0.9));
+  try {
     if ('preservesPitch' in audio) audio.preservesPitch = true;
     if ('webkitPreservesPitch' in audio) audio.webkitPreservesPitch = true;
+    audio.defaultPlaybackRate = clamped;
+    audio.playbackRate = clamped;
+  } catch {
+    // ignore unsupported rate error
+  }
+}
 
+function playSourceOnAudio(srcUrl, rate, { isBlob = false } = {}) {
+  const audio = getSharedAudioEl();
+  const clampedRate = Math.min(1.5, Math.max(0.55, Number(rate) || 0.9));
+
+  return new Promise((resolve, reject) => {
+    let settled = false;
+    const finish = (err = null) => {
+      if (settled) return;
+      settled = true;
+      audio.onended = null;
+      audio.onerror = null;
+      audio.onloadedmetadata = null;
+      audio.onplaying = null;
+      if (isBlob) cleanupBlobUrl();
+      if (err) {
+        resetSharedAudioEl();
+        reject(err);
+      } else {
+        resolve();
+      }
+    };
+
+    audio.onended = () => finish(null);
+    audio.onerror = () => {
+      const code = audio.error?.code;
+      finish(new Error(`音声デコード/再生エラー (code ${code || '?'})`));
+    };
+    // Apply playbackRate ONLY once metadata is loaded & playback starts (prevents WebKit >=1.0x bug!)
+    audio.onloadedmetadata = () => applySafePlaybackRate(audio, clampedRate);
+    audio.onplaying = () => applySafePlaybackRate(audio, clampedRate);
+
+    // Reset rate to 1.0 before switching src so WebKit initializes the audio pipeline cleanly
+    try {
+      audio.defaultPlaybackRate = 1.0;
+      audio.playbackRate = 1.0;
+    } catch {
+      // ignore
+    }
+
+    audio.src = srcUrl;
     const playPromise = audio.play();
     if (playPromise && typeof playPromise.then === 'function') {
       playPromise.catch((err) => {
-        audio.onended = null;
-        audio.onerror = null;
-        cleanupBlobUrl();
-        reject(err);
+        if (sequenceAborted) {
+          finish(null);
+        } else {
+          finish(err);
+        }
       });
     }
   });
 }
 
+async function playAudioBuffer(buffer, rate = 0.9) {
+  // Primary path: fresh memory-backed Blob from ArrayBuffer (fast & zero copy overhead)
+  cleanupBlobUrl();
+  const freshBlob = new Blob([buffer], { type: 'audio/mpeg' });
+  const blobUrl = URL.createObjectURL(freshBlob);
+  activeBlobUrl = blobUrl;
+
+  try {
+    await playSourceOnAudio(blobUrl, rate, { isBlob: true });
+    return;
+  } catch (blobErr) {
+    if (sequenceAborted) return;
+    console.warn('Blob playback failed, retrying via data URI:', blobErr);
+  }
+
+  // Fallback path 1: data:audio/mpeg;base64 URI (100% bypasses WKWebView blob: URL glitches!)
+  const dataUri = arrayBufferToMp3DataUri(buffer);
+  await playSourceOnAudio(dataUri, rate, { isBlob: false });
+}
+
 async function speakWithOpenAI(text, lang, settings, { onSource } = {}) {
-  const { blob, fromCache, model, voice } = await fetchOrLoadOpenAIBlob(text, lang, settings);
+  let clip = await fetchOrLoadOpenAIBuffer(text, lang, settings);
   if (sequenceAborted) return;
-  if (onSource) onSource({ engine: 'openai', fromCache, model, voice });
-  await playAudioBlob(blob, settings.ttsRate);
+
+  try {
+    if (onSource) onSource({ engine: 'openai', fromCache: clip.fromCache, model: clip.model, voice: clip.voice });
+    await playAudioBuffer(clip.buffer, settings.ttsRate);
+  } catch (playErr) {
+    if (sequenceAborted) return;
+    // Self-healing: if a cached clip ever fails to play, evict it and re-fetch once cleanly!
+    if (clip.fromCache) {
+      console.warn('Cached clip failed to play; evicting & re-fetching once:', playErr);
+      await deleteCachedBuffer(clip.cacheKey);
+      clip = await fetchOrLoadOpenAIBuffer(text, lang, settings, { bypassCache: true });
+      if (sequenceAborted) return;
+      if (onSource) onSource({ engine: 'openai', fromCache: false, model: clip.model, voice: clip.voice });
+      await playAudioBuffer(clip.buffer, settings.ttsRate);
+      return;
+    }
+    throw playErr;
+  }
 }
 
 export function speakText(text, lang = 'de', settings = {}, { onStart, onEnd, onError, onSource, onFallback } = {}) {
@@ -524,12 +644,11 @@ export async function speakSentenceSequence(
     if (onSentenceStart) onSentenceStart(i);
 
     if (useOpenAI) {
-      // Look-ahead prefetch next sentence into IndexedDB cache while current sentence plays!
       if (i + 1 < sentences.length) {
         const nextItem = sentences[i + 1];
         const nextText = (typeof nextItem === 'string' ? nextItem : nextItem.text || '').replace(/\s+/g, ' ').trim();
         if (nextText) {
-          fetchOrLoadOpenAIBlob(nextText, lang, settings).catch(() => {});
+          fetchOrLoadOpenAIBuffer(nextText, lang, settings).catch(() => {});
         }
       }
 

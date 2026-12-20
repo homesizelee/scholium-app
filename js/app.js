@@ -2861,9 +2861,9 @@ function setupGlobalListeners() {
 
   // Quick audio speed cycle button
   document.getElementById('speedQuickBtn')?.addEventListener('click', () => {
-    const speeds = [0.65, 0.85, 1.0];
-    const curr = Number(state.settings.ttsRate || 0.85);
-    const nextIdx = (speeds.findIndex((x) => Math.abs(x - curr) < 0.08) + 1) % speeds.length;
+    const speeds = [0.75, 0.9, 1.0, 1.15];
+    const curr = Number(state.settings.ttsRate || 0.9);
+    const nextIdx = (speeds.findIndex((x) => Math.abs(x - curr) < 0.06) + 1) % speeds.length;
     state.settings = saveSettings({ ...state.settings, ttsRate: speeds[nextIdx] });
     applyThemeAndPrefs();
     showToast(`音声読み上げ速度: ${speeds[nextIdx]}×`);
