@@ -167,7 +167,7 @@ final class EmbeddedStaticServer {
         HTTP/1.1 \(status)\r
         Content-Type: \(contentType)\r
         Content-Length: \(body.count)\r
-        Cache-Control: no-cache\r
+        Cache-Control: no-store, no-cache, must-revalidate\r
         Access-Control-Allow-Origin: *\r
         Connection: close\r
         \r\n
@@ -239,7 +239,8 @@ final class ScholiumAppDelegate: NSObject, NSApplicationDelegate, WKUIDelegate, 
         window.contentView?.addSubview(webView)
 
         if let url = URL(string: "http://127.0.0.1:\(server.port)/index.html") {
-            webView.load(URLRequest(url: url))
+            let req = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 15)
+            webView.load(req)
         }
 
         window.makeKeyAndOrderFront(nil)

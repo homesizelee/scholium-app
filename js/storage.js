@@ -7,7 +7,7 @@ const DB_VERSION = 1;
 const SETTINGS_KEY = 'scholium_settings_v1';
 const STATS_KEY = 'scholium_stats_v1';
 const SEED_VERSION_KEY = 'scholium_seed_version';
-const CURRENT_SEED_VERSION = '2026-12-20-v5.4-multiex';
+const CURRENT_SEED_VERSION = '2026-12-20-v5.5-sync-fix';
 const SHUFFLE_KEY = 'scholium_shuffle_orders_v1';
 
 export const DEFAULT_SETTINGS = {

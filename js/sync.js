@@ -381,6 +381,18 @@ async function callGoogleDriveBridge(url, bodyObj) {
   return data;
 }
 
+function countSnapshotExtraExamples(snap) {
+  if (!snap) return 0;
+  let total = 0;
+  for (const vp of Object.values(snap.vocabProgress || {})) {
+    if (Array.isArray(vp?.extraExamples)) total += vp.extraExamples.length;
+  }
+  for (const uv of snap.userVocab || []) {
+    if (Array.isArray(uv?.extraExamples)) total += uv.extraExamples.length;
+  }
+  return total;
+}
+
 async function syncViaGoogleDrive(localState, settings) {
   const url = settings.gasSyncUrl;
   const secret = (settings.gasSyncSecret || '').trim();
@@ -389,6 +401,7 @@ async function syncViaGoogleDrive(localState, settings) {
   // 1. Pull remote snapshot
   const pulled = await callGoogleDriveBridge(url, { action: 'pull', secret });
   const remoteSnap = pulled.data || null;
+  const remoteExtraExamplesCount = countSnapshotExtraExamples(remoteSnap);
 
   // 2. Conflict-free merge
   const { nextState, summary } = mergeSyncIntoLocalState(localState, remoteSnap);
@@ -397,7 +410,13 @@ async function syncViaGoogleDrive(localState, settings) {
   const mergedSnap = buildLocalSyncSnapshot(nextState);
   await callGoogleDriveBridge(url, { action: 'push', secret, data: mergedSnap });
 
-  const info = { provider: 'google_drive', at: Date.now(), ...summary };
+  const info = {
+    provider: 'google_drive',
+    at: Date.now(),
+    ...summary,
+    remoteExtraExamplesCount,
+    extraExamplesCount: countSnapshotExtraExamples(mergedSnap)
+  };
   setLastSyncInfo(info);
   return { nextState, info };
 }
@@ -476,7 +495,13 @@ async function syncViaGitHub(localState, settings, attempt = 1) {
     throw new Error(`GitHub保存エラー: ${msg}`);
   }
 
-  const info = { provider: 'github', at: Date.now(), ...summary };
+  const info = {
+    provider: 'github',
+    at: Date.now(),
+    ...summary,
+    remoteExtraExamplesCount: countSnapshotExtraExamples(remoteSnap),
+    extraExamplesCount: countSnapshotExtraExamples(mergedSnap)
+  };
   setLastSyncInfo(info);
   return { nextState, info };
 }

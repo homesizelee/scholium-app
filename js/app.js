@@ -51,6 +51,8 @@ import {
   generateExtraExample
 } from './ai.js';
 
+const APP_VERSION = 'v5.5.0';
+
 /* ================= State ================= */
 const state = {
   lang: 'de', // 'de' | 'ko'
@@ -110,7 +112,11 @@ const state = {
 
   // Sync state
   syncStatus: 'idle', // 'idle' | 'syncing' | 'ok' | 'error'
-  lastSyncAt: getLastSyncInfo()?.at || 0
+  hasUnsyncedChanges: false,
+  syncPending: false,
+  lastSyncAt: getLastSyncInfo()?.at || 0,
+  lastSyncExtraCount: getLastSyncInfo()?.extraExamplesCount ?? null,
+  lastSyncError: ''
 };
 
 /* ================= Helpers ================= */
@@ -199,6 +205,8 @@ function updateSyncButton() {
     btn.textContent = '↻ 同期中…';
   } else if (state.syncStatus === 'error') {
     btn.textContent = '⚠ 同期再試行';
+  } else if (state.hasUnsyncedChanges) {
+    btn.textContent = '↻ 未同期';
   } else if (state.lastSyncAt) {
     btn.textContent = '✓ 同期済';
   } else {
@@ -207,12 +215,18 @@ function updateSyncButton() {
 }
 
 let autoSyncTimer = null;
-function scheduleAutoSync() {
+function scheduleAutoSync(immediate = false, { showError = false } = {}) {
+  state.hasUnsyncedChanges = true;
+  updateSyncButton();
   if (!state.settings.autoSync || !isSyncConfigured(state.settings)) return;
   clearTimeout(autoSyncTimer);
+  if (immediate) {
+    triggerCloudSync(false, { showError });
+    return;
+  }
   autoSyncTimer = setTimeout(() => {
-    triggerCloudSync(false);
-  }, 3000);
+    triggerCloudSync(false, { showError });
+  }, 800);
 }
 
 function getShuffleKey(section, lang = state.lang) {
@@ -256,7 +270,7 @@ function renderShuffleButtons(section) {
   `;
 }
 
-async function triggerCloudSync(manual = false) {
+async function triggerCloudSync(manual = false, { showError = false } = {}) {
   if (!isSyncConfigured(state.settings)) {
     if (manual) {
       showToast('「設定・同期」タブで Google Drive または GitHub 同期を設定してください', 3800);
@@ -264,8 +278,13 @@ async function triggerCloudSync(manual = false) {
     }
     return;
   }
-  if (state.syncStatus === 'syncing') return;
+  if (state.syncStatus === 'syncing') {
+    state.syncPending = true;
+    return;
+  }
   state.syncStatus = 'syncing';
+  state.syncPending = false;
+  state.lastSyncError = '';
   updateSyncButton();
   try {
     const { nextState, info } = await runCloudSync(
@@ -285,23 +304,40 @@ async function triggerCloudSync(manual = false) {
     state.grammar = nextState.grammar;
     state.papers = nextState.papers;
     state.stats = nextState.stats;
+    // Refresh in-flight SRS flashcard queue objects so synced extraExamples/favorites show immediately
+    if (state.srsQueue.length) {
+      const byId = new Map(state.vocab.map((v) => [v.id, v]));
+      state.srsQueue = state.srsQueue.map((c) => byId.get(c.id) || c);
+    }
     if (nextState.shuffleOrders) {
       state.shuffleOrders = saveShuffleOrders(nextState.shuffleOrders);
     }
     await persistSyncedState(nextState);
     state.syncStatus = 'ok';
+    state.hasUnsyncedChanges = false;
     state.lastSyncAt = info.at;
+    state.lastSyncExtraCount = info.extraExamplesCount ?? null;
     updateSyncButton();
     updateNavChrome();
     if (manual || info.addedItems > 0 || info.updatedItems > 0) {
       const label = info.provider === 'google_drive' ? 'Google Drive' : 'GitHub';
-      showToast(`✓ ${label} 同期完了（新規 ${info.addedItems}件 / 更新 ${info.updatedItems}件）`);
+      const exTxt = typeof info.extraExamplesCount === 'number' ? ` · 追加例文 ${info.extraExamplesCount}件` : '';
+      showToast(`✓ ${label} 同期完了（新規 ${info.addedItems} / 更新 ${info.updatedItems}${exTxt}）`);
+      render();
+    } else if (state.view === 'settings') {
       render();
     }
   } catch (err) {
     state.syncStatus = 'error';
+    state.lastSyncError = err.message || String(err);
     updateSyncButton();
-    if (manual) showToast(err.message, 4800);
+    if (manual || showError) showToast(err.message, 4800);
+    if (state.view === 'settings') render();
+  } finally {
+    if (state.syncPending) {
+      state.syncPending = false;
+      setTimeout(() => triggerCloudSync(false, { showError }), 250);
+    }
   }
 }
 
@@ -1867,8 +1903,12 @@ function renderSettings() {
         <div>
           <div class="chip-row" style="margin-bottom:6px;">
             <span class="badge badge-sage">Macアプリ ↔ スマホ 双方向同期</span>
+            <span class="badge">${APP_VERSION}</span>
+            <span class="badge">ローカル追加例文: ${state.vocab.reduce((acc, v) => acc + (v.extraExamples?.length || 0), 0)}件</span>
+            ${state.lastSyncExtraCount !== null ? `<span class="badge">クラウド追加例文: ${state.lastSyncExtraCount}件</span>` : ''}
             ${state.lastSyncAt ? `<span class="badge">最終同期: ${esc(new Date(state.lastSyncAt).toLocaleString('ja-JP'))}</span>` : ''}
           </div>
+          ${state.lastSyncError ? `<div style="font-size:12px;color:var(--coral);margin-bottom:6px;">⚠ 前回同期エラー: ${esc(state.lastSyncError)}</div>` : ''}
           <h2 class="section-title">4. クラウド同期設定（Google Drive 非公開同期 / GitHub Private対応）</h2>
           <p class="section-sub">SRS学習履歴・PDF抽出モジュール・お気に入り・削除状態をフィールド単位でマージし、PCアプリ（SCHOLIUM.app）とスマホ間で競合なく同期します。</p>
         </div>
@@ -1947,6 +1987,7 @@ function renderSettings() {
         <div class="chip-row">
           <button class="btn btn-primary" id="saveSyncSettingsBtn">同期設定を保存</button>
           <button class="btn" id="runSyncNowBtn">↻ 今すぐ双方向同期を実行</button>
+          <button class="btn" id="forceAppUpdateBtn" title="古いPWAキャッシュを破棄して最新バージョンを読み込む">🔄 アプリを最新版へ強制更新</button>
         </div>
       </section>
     </div>
@@ -2156,8 +2197,8 @@ function bindViewEvents() {
         state.vocab[idx] = saved;
         const qIdx = state.srsQueue.findIndex((v) => v.id === saved.id);
         if (qIdx >= 0) state.srsQueue[qIdx] = saved;
-        showToast(`新しい学術例文を追加しました（計${(saved.example ? 1 : 0) + saved.extraExamples.length}件・自動同期）`);
-        scheduleAutoSync();
+        showToast(`新しい学術例文を追加しました（計${(saved.example ? 1 : 0) + saved.extraExamples.length}件・即同期）`);
+        scheduleAutoSync(true, { showError: true });
         render();
       } catch (err) {
         showToast(err.message, 4000);
@@ -2181,7 +2222,7 @@ function bindViewEvents() {
       if (qIdx >= 0) state.srsQueue[qIdx] = saved;
       recordTombstone(exId);
       showToast('追加例文を削除しました');
-      scheduleAutoSync();
+      scheduleAutoSync(true, { showError: true });
       render();
     });
   });
@@ -2676,6 +2717,22 @@ function bindViewEvents() {
     persistSyncInputs();
     triggerCloudSync(true);
   });
+  document.getElementById('forceAppUpdateBtn')?.addEventListener('click', async () => {
+    showToast('キャッシュを更新して最新バージョンを読み込みます…');
+    try {
+      if ('caches' in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map((k) => caches.delete(k)));
+      }
+      if ('serviceWorker' in navigator) {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(regs.map((r) => r.unregister()));
+      }
+    } catch {
+      // ignore
+    }
+    location.reload();
+  });
 }
 
 /* ================= Action Handlers ================= */
@@ -3005,9 +3062,17 @@ async function init() {
     if (state.view === 'settings') render();
   });
 
-  // Register Service Worker for PWA offline capability
+  // Service Worker: only register on HTTPS PWA (never on localhost/SCHOLIUM.app where disk files are already local!)
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    const isLocalDesktop = location.hostname === '127.0.0.1' || location.hostname === 'localhost';
+    if (isLocalDesktop) {
+      navigator.serviceWorker
+        .getRegistrations()
+        .then((regs) => regs.forEach((r) => r.unregister()))
+        .catch(() => {});
+    } else {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
   }
 
   try {
