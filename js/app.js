@@ -32,7 +32,12 @@ import {
   getVoicesForLang,
   speakText,
   speakSentenceSequence,
-  stopSpeaking
+  stopSpeaking,
+  OPENAI_TTS_MODELS,
+  OPENAI_TTS_VOICES,
+  isOpenAITtsReady,
+  getAudioCacheStats,
+  clearAudioCache
 } from './audio.js';
 import {
   extractPdfPages,
@@ -1709,40 +1714,99 @@ function renderSettings() {
 
       <section class="card" style="display:flex;flex-direction:column;gap:14px;">
         <div>
+          <div class="chip-row" style="margin-bottom:6px;">
+            ${
+              isOpenAITtsReady(s)
+                ? `<span class="badge badge-sage">✓ OpenAI Neural 音声 有効 (${esc(s.openAITtsModel || 'gpt-4o-mini-tts')})</span>`
+                : s.useOpenAITts
+                  ? `<span class="badge badge-amber">⚠ OpenAI API キーを上の欄で設定すると有効になります</span>`
+                  : `<span class="badge">現在は端末内蔵音声を使用中</span>`
+            }
+          </div>
           <h2 class="section-title">2. 音声読み上げ（TTS）設定 / Audio Pronunciation</h2>
-          <p class="section-sub">追加料金なしでブラウザ・Mac・iPhone内蔵の高品質音声がすぐ使えます。速度を遅めにすると論文リスニングに最適です。</p>
+          <p class="section-sub"><strong>OpenAI <code>gpt-4o-mini-tts</code>（推奨）</strong>を使うと、ドイツ語（標準 Hochdeutsch）・韓国語（ソウル標準語）を人間同等の自然な抑揚で音読します。一度再生した音声は端末に永久キャッシュされるため<strong>2回目以降はAPI課金ゼロ＆オフライン再生</strong>が可能です。</p>
         </div>
 
-        <div class="field">
-          <label>読み上げ速度 / Speech Rate: <strong id="rateValLabel">${Number(s.ttsRate || 0.85).toFixed(2)}×</strong></label>
-          <input type="range" id="setTtsRate" min="0.55" max="1.15" step="0.05" value="${s.ttsRate || 0.85}" />
-        </div>
-
-        <div class="form-grid">
-          <div class="field">
-            <label>ドイツ語音声 (Deutsch Voice)</label>
-            <select class="select" id="setVoiceDe">
-              <option value="">自動選択（推奨: Anna / Helena 等）</option>
-              ${deVoices.map((v) => `<option value="${esc(v.name)}" ${s.ttsVoiceDe === v.name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}
-            </select>
-          </div>
-          <div class="field">
-            <label>韓国語音声 (한국어 Voice)</label>
-            <select class="select" id="setVoiceKo">
-              <option value="">自動選択（推奨: Yuna / Sora 等）</option>
-              ${koVoices.map((v) => `<option value="${esc(v.name)}" ${s.ttsVoiceKo === v.name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}
-            </select>
-          </div>
-        </div>
-
-        <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;">
-          <input type="checkbox" id="setOpenAITts" ${s.useOpenAITts ? 'checked' : ''} />
-          <span>OpenAI Neural TTS (tts-1) を優先利用する（OpenAIキー設定時のみ・さらに自然な発音）</span>
+        <label style="display:flex;align-items:flex-start;gap:9px;font-size:13.5px;font-weight:600;cursor:pointer;padding:10px 12px;border-radius:var(--radius-sm);background:var(--bg-surface);border:1px solid var(--border-strong);">
+          <input type="checkbox" id="setOpenAITts" ${s.useOpenAITts ? 'checked' : ''} style="margin-top:3px;" />
+          <span>OpenAI Neural 音声を優先利用する（即時保存・単語/文法/論文全文再生すべてに対応）</span>
         </label>
 
+        ${
+          s.useOpenAITts
+            ? `
+              <div class="form-grid">
+                <div class="field">
+                  <label>OpenAI 音声モデル / TTS Model</label>
+                  <select class="select" id="setOpenAITtsModel">
+                    ${OPENAI_TTS_MODELS.map(
+                      (m) =>
+                        `<option value="${esc(m.id)}" ${(s.openAITtsModel || 'gpt-4o-mini-tts') === m.id ? 'selected' : ''}>${esc(m.label)}</option>`
+                    ).join('')}
+                  </select>
+                  <span class="field-hint">コスパ最良は <code>gpt-4o-mini-tts</code>（約$0.015/分＋速度変更しても再課金なし）</span>
+                </div>
+                <div class="field">
+                  <label>端末音声キャッシュ（2回目以降 $0）</label>
+                  <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:4px;">
+                    <span id="audioCacheStatsLabel" style="font-size:12.5px;color:var(--text-secondary);">読み込み中…</span>
+                    <button class="btn btn-sm" id="clearAudioCacheBtn">キャッシュを削除</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label>OpenAI ドイツ語ボイス (DE Voice)</label>
+                  <select class="select" id="setOpenAIVoiceDe">
+                    ${OPENAI_TTS_VOICES.map(
+                      (v) =>
+                        `<option value="${esc(v.id)}" ${(s.openAITtsVoiceDe || s.openAITtsVoice || 'sage') === v.id ? 'selected' : ''}>${esc(v.label)}</option>`
+                    ).join('')}
+                  </select>
+                </div>
+                <div class="field">
+                  <label>OpenAI 韓国語ボイス (KO Voice)</label>
+                  <select class="select" id="setOpenAIVoiceKo">
+                    ${OPENAI_TTS_VOICES.map(
+                      (v) =>
+                        `<option value="${esc(v.id)}" ${(s.openAITtsVoiceKo || s.openAITtsVoice || 'coral') === v.id ? 'selected' : ''}>${esc(v.label)}</option>`
+                    ).join('')}
+                  </select>
+                </div>
+              </div>
+            `
+            : ''
+        }
+
+        <div class="field">
+          <label>読み上げ速度 / Speech Rate: <strong id="rateValLabel">${Number(s.ttsRate || 0.9).toFixed(2)}×</strong>（速度変更は端末側で処理するため追加課金ゼロ）</label>
+          <input type="range" id="setTtsRate" min="0.55" max="1.25" step="0.05" value="${s.ttsRate || 0.9}" />
+        </div>
+
+        <details style="font-size:12.5px;color:var(--text-secondary);">
+          <summary style="cursor:pointer;font-weight:600;">オフライン／フォールバック用の端末内蔵音声設定</summary>
+          <div class="form-grid" style="margin-top:10px;">
+            <div class="field">
+              <label>内蔵ドイツ語音声 (Fallback DE)</label>
+              <select class="select" id="setVoiceDe">
+                <option value="">自動選択（推奨: Anna / Helena 等）</option>
+                ${deVoices.map((v) => `<option value="${esc(v.name)}" ${s.ttsVoiceDe === v.name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}
+              </select>
+            </div>
+            <div class="field">
+              <label>内蔵韓国語音声 (Fallback KO)</label>
+              <select class="select" id="setVoiceKo">
+                <option value="">自動選択（推奨: Yuna / Sora 等）</option>
+                ${koVoices.map((v) => `<option value="${esc(v.name)}" ${s.ttsVoiceKo === v.name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}
+              </select>
+            </div>
+          </div>
+        </details>
+
         <div class="chip-row">
-          <button class="speak-btn" data-speak="Klangfarbe und musikalischer Zusammenhang." data-speak-lang="de">🔊 Deutsch テスト再生</button>
-          <button class="speak-btn" data-speak="본고는 서양음악의 수용 과정을 고찰한다." data-speak-lang="ko">🔊 한국어 テスト再生</button>
+          <button class="speak-btn" data-speak="Die Klangfarbe bildet einen zentralen Gegenstand der neueren Musikwissenschaft." data-speak-lang="de" data-speak-test="1">🔊 Deutsch テスト再生</button>
+          <button class="speak-btn" data-speak="본고는 20세기 한국에서의 서양음악 수용과 창작국악의 전개 과정을 고찰한다." data-speak-lang="ko" data-speak-test="1">🔊 한국어 テスト再生</button>
         </div>
       </section>
 
@@ -2246,6 +2310,9 @@ function bindViewEvents() {
         state.selectedSentenceIdx = idx;
         render();
       },
+      onFallback: (err) => {
+        showToast(`⚠ OpenAI音声エラー: ${err.message}（内蔵音声へ切替）`, 4500);
+      },
       onFinish: () => {
         state.isPlayingPassage = false;
         state.playingSentenceIdx = -1;
@@ -2380,6 +2447,53 @@ function bindViewEvents() {
     state.settings = saveSettings({ ...state.settings, ttsRate: val });
     applyThemeAndPrefs();
   });
+  document.getElementById('setOpenAITts')?.addEventListener('change', (e) => {
+    const checked = Boolean(e.target.checked);
+    const keyInput = document.getElementById('setApiKey')?.value.trim();
+    const next = {
+      ...state.settings,
+      useOpenAITts: checked,
+      ...(keyInput ? { apiKey: keyInput } : {})
+    };
+    state.settings = saveSettings(next);
+    if (checked && !isOpenAITtsReady(state.settings)) {
+      showToast('OpenAI 音声を ON に保存しました（上の欄に OpenAI API キーを入力してください）', 4000);
+    } else {
+      showToast(checked ? `✓ OpenAI Neural 音声 (${state.settings.openAITtsModel || 'gpt-4o-mini-tts'}) を有効化しました` : '端末内蔵音声へ切り替えました');
+    }
+    render();
+  });
+  document.getElementById('setOpenAITtsModel')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, openAITtsModel: e.target.value });
+    showToast(`音声モデルを ${e.target.value} に保存しました`);
+    render();
+  });
+  document.getElementById('setOpenAIVoiceDe')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, openAITtsVoiceDe: e.target.value });
+    showToast(`ドイツ語ボイスを ${e.target.value} に保存しました`);
+  });
+  document.getElementById('setOpenAIVoiceKo')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, openAITtsVoiceKo: e.target.value });
+    showToast(`韓国語ボイスを ${e.target.value} に保存しました`);
+  });
+  document.getElementById('setVoiceDe')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, ttsVoiceDe: e.target.value });
+  });
+  document.getElementById('setVoiceKo')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, ttsVoiceKo: e.target.value });
+  });
+  const cacheLbl = document.getElementById('audioCacheStatsLabel');
+  if (cacheLbl) {
+    getAudioCacheStats().then(({ count, bytes }) => {
+      const mb = (bytes / (1024 * 1024)).toFixed(2);
+      cacheLbl.textContent = `${count} 件キャッシュ済み（約 ${mb} MB）`;
+    });
+  }
+  document.getElementById('clearAudioCacheBtn')?.addEventListener('click', async () => {
+    await clearAudioCache();
+    showToast('音声キャッシュを削除しました');
+    render();
+  });
   document.getElementById('setTheme')?.addEventListener('change', (e) => {
     state.settings = saveSettings({ ...state.settings, theme: e.target.value });
     applyThemeAndPrefs();
@@ -2396,13 +2510,17 @@ function bindViewEvents() {
       apiKey: document.getElementById('setApiKey')?.value.trim() || '',
       customEndpoint: document.getElementById('setCustomEndpoint')?.value.trim() || state.settings.customEndpoint,
       useLocalProxy: Boolean(document.getElementById('setUseProxy')?.checked),
-      ttsVoiceDe: document.getElementById('setVoiceDe')?.value || '',
-      ttsVoiceKo: document.getElementById('setVoiceKo')?.value || '',
-      useOpenAITts: Boolean(document.getElementById('setOpenAITts')?.checked)
+      ttsVoiceDe: document.getElementById('setVoiceDe')?.value ?? state.settings.ttsVoiceDe,
+      ttsVoiceKo: document.getElementById('setVoiceKo')?.value ?? state.settings.ttsVoiceKo,
+      useOpenAITts: Boolean(document.getElementById('setOpenAITts')?.checked),
+      openAITtsModel: document.getElementById('setOpenAITtsModel')?.value || state.settings.openAITtsModel || 'gpt-4o-mini-tts',
+      openAITtsVoiceDe: document.getElementById('setOpenAIVoiceDe')?.value || state.settings.openAITtsVoiceDe || 'sage',
+      openAITtsVoiceKo: document.getElementById('setOpenAIVoiceKo')?.value || state.settings.openAITtsVoiceKo || 'coral'
     };
     state.settings = saveSettings(next);
     applyThemeAndPrefs();
     showToast('設定を保存しました');
+    render();
   });
   document.getElementById('testApiBtn')?.addEventListener('click', async () => {
     // Save current inputs first
@@ -2778,8 +2896,27 @@ function setupGlobalListeners() {
     e.stopPropagation();
     const text = btn.dataset.speak;
     const lang = btn.dataset.speakLang || state.lang;
+    const isTest = Boolean(btn.dataset.speakTest);
     btn.classList.add('speaking');
     speakText(text, lang, state.settings, {
+      onSource: ({ fromCache, model, voice }) => {
+        if (isTest) {
+          showToast(
+            fromCache
+              ? `♪ キャッシュ済み OpenAI 音声 (${model} / ${voice}・課金ゼロ)`
+              : `♪ OpenAI Neural 音声 (${model} / ${voice}) で生成・キャッシュ保存`
+          );
+          const lbl = document.getElementById('audioCacheStatsLabel');
+          if (lbl) {
+            getAudioCacheStats().then(({ count, bytes }) => {
+              lbl.textContent = `${count} 件キャッシュ済み（約 ${(bytes / (1024 * 1024)).toFixed(2)} MB）`;
+            });
+          }
+        }
+      },
+      onFallback: (err) => {
+        showToast(`⚠ OpenAI音声エラー: ${err.message}（内蔵音声で再生）`, 4500);
+      },
       onEnd: () => btn.classList.remove('speaking'),
       onError: () => btn.classList.remove('speaking')
     });

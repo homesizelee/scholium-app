@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scholium-v5.1-70grm';
+const CACHE_NAME = 'scholium-v5.2-tts';
 const ASSETS = [
   './',
   './index.html',
