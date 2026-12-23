@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scholium-v5.5-sync-fix';
+const CACHE_NAME = 'scholium-v5.6-readability-vol';
 const ASSETS = [
   './',
   './index.html',

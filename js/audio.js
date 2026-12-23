@@ -67,6 +67,64 @@ let sequenceAborted = false;
 const inflightFetches = new Map();
 let audioDbPromise = null;
 
+// Web Audio API boost chain (GainNode + DynamicsCompressorNode) to fix low OpenAI TTS loudness
+let audioCtx = null;
+let gainNode = null;
+let compressorNode = null;
+let mediaSourceNode = null;
+let wiredAudioEl = null;
+
+function ensureAudioBoostContext() {
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  if (!Ctx) return null;
+  if (!audioCtx) {
+    try {
+      audioCtx = new Ctx();
+      gainNode = audioCtx.createGain();
+      gainNode.gain.value = 2.2;
+      compressorNode = audioCtx.createDynamicsCompressor();
+      compressorNode.threshold.value = -3;
+      compressorNode.knee.value = 12;
+      compressorNode.ratio.value = 6;
+      compressorNode.attack.value = 0.005;
+      compressorNode.release.value = 0.12;
+      gainNode.connect(compressorNode);
+      compressorNode.connect(audioCtx.destination);
+    } catch {
+      audioCtx = null;
+      return null;
+    }
+  }
+  return audioCtx;
+}
+
+async function attachAudioBoost(audio, volumeBoost = 2.2) {
+  const boost = Math.min(3.5, Math.max(0.5, Number(volumeBoost) || 2.2));
+  const ctx = ensureAudioBoostContext();
+  if (!ctx || !gainNode) return;
+  try {
+    if (ctx.state === 'suspended') {
+      await ctx.resume();
+    }
+    if (ctx.state !== 'running') return;
+    gainNode.gain.setValueAtTime(boost, ctx.currentTime);
+    if (wiredAudioEl !== audio) {
+      if (mediaSourceNode) {
+        try {
+          mediaSourceNode.disconnect();
+        } catch {
+          // ignore
+        }
+      }
+      mediaSourceNode = ctx.createMediaElementSource(audio);
+      mediaSourceNode.connect(gainNode);
+      wiredAudioEl = audio;
+    }
+  } catch (err) {
+    console.warn('Web Audio boost skipped, using standard audio output:', err);
+  }
+}
+
 /* ================= Persistent IndexedDB ArrayBuffer Cache ================= */
 function openAudioCacheDB() {
   if (audioDbPromise) return audioDbPromise;
@@ -279,12 +337,25 @@ function resetSharedAudioEl() {
       // ignore
     }
   }
+  if (mediaSourceNode) {
+    try {
+      mediaSourceNode.disconnect();
+    } catch {
+      // ignore
+    }
+    mediaSourceNode = null;
+  }
+  wiredAudioEl = null;
   sharedAudioEl = null;
   audioUnlocked = false;
 }
 
-// Race-free gesture unlock: only runs once and NEVER pauses a real clip
+// Race-free gesture unlock: unlocks BOTH <audio> and Web Audio AudioContext synchronously on tap
 export function unlockAudioGesture() {
+  const ctx = ensureAudioBoostContext();
+  if (ctx && ctx.state === 'suspended') {
+    ctx.resume().catch(() => {});
+  }
   if (audioUnlocked) return;
   try {
     const el = getSharedAudioEl();
@@ -455,9 +526,11 @@ function applySafePlaybackRate(audio, rate) {
   }
 }
 
-function playSourceOnAudio(srcUrl, rate, { isBlob = false } = {}) {
+async function playSourceOnAudio(srcUrl, rate, { isBlob = false, volumeBoost = 2.2 } = {}) {
   const audio = getSharedAudioEl();
   const clampedRate = Math.min(1.5, Math.max(0.55, Number(rate) || 0.9));
+  audio.volume = 1.0;
+  await attachAudioBoost(audio, volumeBoost);
 
   return new Promise((resolve, reject) => {
     let settled = false;
@@ -508,7 +581,7 @@ function playSourceOnAudio(srcUrl, rate, { isBlob = false } = {}) {
   });
 }
 
-async function playAudioBuffer(buffer, rate = 0.9) {
+async function playAudioBuffer(buffer, rate = 0.9, volumeBoost = 2.2) {
   // Primary path: fresh memory-backed Blob from ArrayBuffer (fast & zero copy overhead)
   cleanupBlobUrl();
   const freshBlob = new Blob([buffer], { type: 'audio/mpeg' });
@@ -516,7 +589,7 @@ async function playAudioBuffer(buffer, rate = 0.9) {
   activeBlobUrl = blobUrl;
 
   try {
-    await playSourceOnAudio(blobUrl, rate, { isBlob: true });
+    await playSourceOnAudio(blobUrl, rate, { isBlob: true, volumeBoost });
     return;
   } catch (blobErr) {
     if (sequenceAborted) return;
@@ -525,16 +598,17 @@ async function playAudioBuffer(buffer, rate = 0.9) {
 
   // Fallback path 1: data:audio/mpeg;base64 URI (100% bypasses WKWebView blob: URL glitches!)
   const dataUri = arrayBufferToMp3DataUri(buffer);
-  await playSourceOnAudio(dataUri, rate, { isBlob: false });
+  await playSourceOnAudio(dataUri, rate, { isBlob: false, volumeBoost });
 }
 
 async function speakWithOpenAI(text, lang, settings, { onSource } = {}) {
+  const boost = settings.ttsVolumeBoost ?? 2.2;
   let clip = await fetchOrLoadOpenAIBuffer(text, lang, settings);
   if (sequenceAborted) return;
 
   try {
     if (onSource) onSource({ engine: 'openai', fromCache: clip.fromCache, model: clip.model, voice: clip.voice });
-    await playAudioBuffer(clip.buffer, settings.ttsRate);
+    await playAudioBuffer(clip.buffer, settings.ttsRate, boost);
   } catch (playErr) {
     if (sequenceAborted) return;
     // Self-healing: if a cached clip ever fails to play, evict it and re-fetch once cleanly!
@@ -544,7 +618,7 @@ async function speakWithOpenAI(text, lang, settings, { onSource } = {}) {
       clip = await fetchOrLoadOpenAIBuffer(text, lang, settings, { bypassCache: true });
       if (sequenceAborted) return;
       if (onSource) onSource({ engine: 'openai', fromCache: false, model: clip.model, voice: clip.voice });
-      await playAudioBuffer(clip.buffer, settings.ttsRate);
+      await playAudioBuffer(clip.buffer, settings.ttsRate, boost);
       return;
     }
     throw playErr;

@@ -51,7 +51,7 @@ import {
   generateExtraExample
 } from './ai.js';
 
-const APP_VERSION = 'v5.5.0';
+const APP_VERSION = 'v5.6.0';
 
 /* ================= State ================= */
 const state = {
@@ -169,6 +169,13 @@ function isDue(card) {
   return !card.nextReviewAt || card.nextReviewAt <= Date.now();
 }
 
+function resolveEffectiveFontScale(settings) {
+  const raw = Number(settings?.fontScale || 0);
+  if (raw > 0) return raw;
+  // Auto: comfortable larger scale on iPad & iPhone, crisp 1.0 on PC desktop
+  return window.innerWidth <= 1080 ? 1.15 : 1.0;
+}
+
 function applyThemeAndPrefs() {
   document.documentElement.setAttribute('data-theme', state.settings.theme || 'dark');
   document.body.setAttribute('data-lang', state.lang);
@@ -179,6 +186,24 @@ function applyThemeAndPrefs() {
     btn.classList.toggle('active', btn.dataset.expLang === expLang);
   });
 
+  // Dynamic font scale + Focus/Simple View density
+  const effScale = resolveEffectiveFontScale(state.settings);
+  document.documentElement.style.setProperty('--fs-scale', String(effScale));
+  const density = state.settings.readingDensity || 'standard';
+  document.body.setAttribute('data-density', density);
+
+  const fontBtn = document.getElementById('fontSizeQuickBtn');
+  if (fontBtn) {
+    const pct = Math.round(effScale * 100);
+    fontBtn.textContent = pct === 100 ? 'Aa' : `Aa ${pct}%`;
+    fontBtn.classList.toggle('active-pill', pct > 100);
+  }
+  const densBtn = document.getElementById('densityQuickBtn');
+  if (densBtn) {
+    densBtn.textContent = density === 'focus' ? '◎ シンプル中' : '◎ 集中';
+    densBtn.classList.toggle('active-pill', density === 'focus');
+  }
+
   const isLight = state.settings.theme === 'light';
   const iconD = document.getElementById('themeIconDesktop');
   const labelD = document.getElementById('themeLabelDesktop');
@@ -188,7 +213,7 @@ function applyThemeAndPrefs() {
   if (btnM) btnM.textContent = isLight ? '☾' : '☀';
 
   const speedBtn = document.getElementById('speedQuickBtn');
-  if (speedBtn) speedBtn.textContent = `${Number(state.settings.ttsRate || 0.85).toFixed(2).replace(/0$/, '')}×`;
+  if (speedBtn) speedBtn.textContent = `${Number(state.settings.ttsRate || 0.9).toFixed(2).replace(/0$/, '')}×`;
   updateSyncButton();
 }
 
@@ -941,7 +966,7 @@ function renderVocab() {
                       </div>
                     </div>
 
-                    <div class="chip-row">
+                    <div class="chip-row focus-hide">
                       <span class="badge ${v.category === 'musicology' ? 'badge-musicology' : 'badge-academic'}">
                         ${v.category === 'musicology' ? '音楽学・人文学' : '学術基本'}
                       </span>
@@ -950,10 +975,10 @@ function renderVocab() {
                       ${v.sourceType === 'pdf' ? '<span class="badge badge-sage">PDF</span>' : ''}
                     </div>
 
-                    ${v.morphology ? `<div class="vocab-morph ${v.language}">${esc(v.morphology)}</div>` : ''}
+                    ${v.morphology ? `<div class="vocab-morph ${v.language} focus-hide">${esc(v.morphology)}</div>` : ''}
 
                     ${renderBilingual(v.meaningJa, v.meaningEn, { allowSplit: false })}
-                    ${v.nuanceJa || v.nuanceEn ? renderBilingual(v.nuanceJa, v.nuanceEn, { muted: true, allowSplit: false }) : ''}
+                    ${v.nuanceJa || v.nuanceEn ? `<div class="focus-hide">${renderBilingual(v.nuanceJa, v.nuanceEn, { muted: true, allowSplit: false })}</div>` : ''}
 
                     ${renderVocabExamples(v)}
 
@@ -1376,14 +1401,14 @@ function renderReader() {
       <section class="card" style="display:flex;flex-direction:column;gap:12px;">
         <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
           <div>
-            <div class="chip-row" style="margin-bottom:6px;">
+            <div class="chip-row focus-hide" style="margin-bottom:6px;">
               ${langBadge(active.language)}
               <span class="badge badge-musicology">${esc(active.discipline || 'Musicology')}</span>
               <span class="badge">${esc(active.difficulty)}</span>
               ${active.sourceType === 'pdf' ? '<span class="badge badge-sage">PDF拡張モジュール</span>' : ''}
             </div>
-            <h2 style="margin:0;font-family:var(--font-serif);font-size:20px;line-height:1.35;">${esc(active.title)}</h2>
-            <div class="paper-meta" style="margin-top:5px;">
+            <h2 style="margin:0;font-family:var(--font-serif);font-size:calc(20px * var(--fs-scale));line-height:1.38;">${esc(active.title)}</h2>
+            <div class="paper-meta focus-hide" style="margin-top:5px;">
               <span>${esc(active.author)} (${esc(active.year || 'n.d.')})</span>
               <span>·</span>
               <span>${esc(active.journal)}</span>
@@ -1400,7 +1425,7 @@ function renderReader() {
             ${active.sourceType !== 'seed' ? `<button class="btn btn-sm btn-danger" id="deleteExcerptBtn">削除</button>` : ''}
           </div>
         </div>
-        ${renderBilingual(active.overviewJa, active.overviewEn, { muted: true })}
+        <div class="focus-hide">${renderBilingual(active.overviewJa, active.overviewEn, { muted: true })}</div>
       </section>
 
       <div class="reader-split">
@@ -1837,10 +1862,21 @@ function renderSettings() {
             : ''
         }
 
-        <div class="field">
-          <label>読み上げ速度 / Speech Rate: <strong id="rateValLabel">${Number(s.ttsRate || 0.9).toFixed(2)}×</strong>（速度変更は端末側で処理するため追加課金ゼロ）</label>
-          <input type="range" id="setTtsRate" min="0.55" max="1.25" step="0.05" value="${s.ttsRate || 0.9}" />
+        <div class="form-grid">
+          <div class="field">
+            <label>読み上げ速度 / Speech Rate: <strong id="rateValLabel">${Number(s.ttsRate || 0.9).toFixed(2)}×</strong>（速度変更は追加課金ゼロ）</label>
+            <input type="range" id="setTtsRate" min="0.55" max="1.25" step="0.05" value="${s.ttsRate || 0.9}" />
+          </div>
+          <div class="field">
+            <label>API音声ボリューム増幅 / Volume Boost: <strong id="volBoostValLabel">${Math.round((Number(s.ttsVolumeBoost) || 2.2) * 100)}%</strong>（音割れ防止リミッター付き）</label>
+            <input type="range" id="setTtsVolumeBoost" min="1.0" max="3.2" step="0.1" value="${Number(s.ttsVolumeBoost) || 2.2}" />
+          </div>
         </div>
+
+        <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;">
+          <input type="checkbox" id="setAutoSpeakCard" ${s.autoSpeakCard ? 'checked' : ''} />
+          <span>フラッシュカード表示時に自動で発音を再生する（特にドイツ語の定着に効果的）</span>
+        </label>
 
         <details style="font-size:12.5px;color:var(--text-secondary);">
           <summary style="cursor:pointer;font-weight:600;">オフライン／フォールバック用の端末内蔵音声設定</summary>
@@ -1872,6 +1908,27 @@ function renderSettings() {
         <div>
           <h2 class="section-title">3. 表示レイアウト・データバックアップ / Display &amp; Backup</h2>
           <p class="section-sub">PCとスマホ間でのデータ移行にはJSONバックアップをご利用いただけます。</p>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label>文字サイズ / Font Size（iPad・スマホ対応・上部 Aa でも切替可）</label>
+            <select class="select" id="setFontScale">
+              <option value="0" ${Number(s.fontScale || 0) === 0 ? 'selected' : ''}>自動（PC: 100% / iPad・携帯: 115%）</option>
+              <option value="0.9" ${Number(s.fontScale) === 0.9 ? 'selected' : ''}>小さめ (90%)</option>
+              <option value="1" ${Number(s.fontScale) === 1 ? 'selected' : ''}>標準 (100%)</option>
+              <option value="1.15" ${Number(s.fontScale) === 1.15 ? 'selected' : ''}>大きめ (115%)</option>
+              <option value="1.3" ${Number(s.fontScale) === 1.3 ? 'selected' : ''}>特大 (130%・iPad/携帯推奨)</option>
+              <option value="1.45" ${Number(s.fontScale) === 1.45 ? 'selected' : ''}>最大 (145%・ゆったり読書)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>画面の情報量 / Reading Density（上部「◎ 集中」でも切替可）</label>
+            <select class="select" id="setReadingDensity">
+              <option value="standard" ${(s.readingDensity || 'standard') === 'standard' ? 'selected' : ''}>標準（全情報を表示）</option>
+              <option value="focus" ${s.readingDensity === 'focus' ? 'selected' : ''}>ゆったり・シンプル表示（タグや補足情報を隠して大きく表示）</option>
+            </select>
+          </div>
         </div>
 
         <div class="form-grid">
@@ -2543,6 +2600,26 @@ function bindViewEvents() {
     state.settings = saveSettings({ ...state.settings, ttsRate: val });
     applyThemeAndPrefs();
   });
+  document.getElementById('setTtsVolumeBoost')?.addEventListener('input', (e) => {
+    const val = Number(e.target.value);
+    const lbl = document.getElementById('volBoostValLabel');
+    if (lbl) lbl.textContent = `${Math.round(val * 100)}%`;
+    state.settings = saveSettings({ ...state.settings, ttsVolumeBoost: val });
+  });
+  document.getElementById('setAutoSpeakCard')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, autoSpeakCard: Boolean(e.target.checked) });
+    showToast(e.target.checked ? 'フラッシュカード自動発音を ON にしました' : '自動発音を OFF にしました');
+  });
+  document.getElementById('setFontScale')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, fontScale: Number(e.target.value) });
+    applyThemeAndPrefs();
+    showToast('文字サイズを変更しました');
+  });
+  document.getElementById('setReadingDensity')?.addEventListener('change', (e) => {
+    state.settings = saveSettings({ ...state.settings, readingDensity: e.target.value });
+    applyThemeAndPrefs();
+    showToast(e.target.value === 'focus' ? 'ゆったり・シンプル表示に切り替えました' : '標準表示に切り替えました');
+  });
   document.getElementById('setOpenAITts')?.addEventListener('change', (e) => {
     const checked = Boolean(e.target.checked);
     const keyInput = document.getElementById('setApiKey')?.value.trim();
@@ -2749,6 +2826,10 @@ async function handleSrsGrade(grade) {
   state.srsFlipped = false;
   scheduleAutoSync();
   render();
+  if (state.settings.autoSpeakCard && state.srsQueue[state.srsIndex]) {
+    const nextCard = state.srsQueue[state.srsIndex];
+    speakText(nextCard.term, nextCard.language, state.settings);
+  }
 }
 
 async function handlePdfFileSelected(file) {
@@ -2970,6 +3051,25 @@ function setupGlobalListeners() {
   };
   document.getElementById('themeToggleDesktop')?.addEventListener('click', toggleTheme);
   document.getElementById('themeToggleMobile')?.addEventListener('click', toggleTheme);
+
+  // Quick font size cycle button (PC / iPad / iPhone)
+  document.getElementById('fontSizeQuickBtn')?.addEventListener('click', () => {
+    const scales = [1.0, 1.15, 1.3, 1.45];
+    const curr = resolveEffectiveFontScale(state.settings);
+    const idx = scales.findIndex((x) => Math.abs(x - curr) < 0.05);
+    const next = scales[(idx + 1) % scales.length];
+    state.settings = saveSettings({ ...state.settings, fontScale: next });
+    applyThemeAndPrefs();
+    showToast(`文字サイズ: ${Math.round(next * 100)}%`);
+  });
+
+  // Quick Focus / Simple View toggle button
+  document.getElementById('densityQuickBtn')?.addEventListener('click', () => {
+    const next = (state.settings.readingDensity || 'standard') === 'focus' ? 'standard' : 'focus';
+    state.settings = saveSettings({ ...state.settings, readingDensity: next });
+    applyThemeAndPrefs();
+    showToast(next === 'focus' ? '◎ シンプル表示（情報を絞って見やすく）' : '▤ 標準表示（全情報を表示）');
+  });
 
   // Quick audio speed cycle button
   document.getElementById('speedQuickBtn')?.addEventListener('click', () => {

@@ -20,7 +20,10 @@ export const DEFAULT_SETTINGS = {
   theme: 'dark', // 'dark' | 'light'
   bilingualLayout: 'stack', // 'stack' | 'split'
   explanationLang: 'both', // 'both' | 'ja' | 'en'
+  fontScale: 0, // 0 = auto (1.0 PC / 1.15 iPad+iPhone), or explicit 0.9 | 1.0 | 1.15 | 1.3 | 1.45
+  readingDensity: 'standard', // 'standard' | 'focus' (simple, less clutter)
   ttsRate: 0.9,
+  ttsVolumeBoost: 2.2, // Web Audio gain multiplier (1.0 - 3.5, default 2.2 = ~+7dB louder)
   ttsVoiceDe: '',
   ttsVoiceKo: '',
   useOpenAITts: false,

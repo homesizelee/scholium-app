@@ -60,6 +60,7 @@
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", "Apple SD Gothic Neo", "Malgun Gothic", "Yu Gothic", sans-serif;
   --font-serif: "Iowan Old Style", Georgia, "Times New Roman", "Hiragino Mincho ProN", "AppleMyungjo", serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --fs-scale: 1;
 
   --shadow-card: 0 8px 28px rgba(0, 0, 0, 0.28);
 }
@@ -1811,4 +1812,81 @@ body[data-lang="ko"] .dropzone.dragover {
 @media (max-width: 430px) {
   .mobile-brand { font-size: 14px; }
   #speedQuickBtn { display: none; }
+}
+
+/* ================= Dynamic Font Size Scaler (--fs-scale) & Focus / Simple View ================= */
+.section-title { font-size: calc(18px * var(--fs-scale)); }
+.section-sub { font-size: calc(13px * var(--fs-scale)); line-height: 1.55; }
+.bi-row { font-size: calc(13.8px * var(--fs-scale)); line-height: 1.68; }
+.bi-row.muted .bi-text { font-size: calc(13px * var(--fs-scale)); line-height: 1.65; }
+.vocab-term { font-size: calc(20px * var(--fs-scale)); }
+.vocab-hanja { font-size: calc(15px * var(--fs-scale)); }
+.vocab-reading { font-size: calc(12.8px * var(--fs-scale)); }
+.vocab-morph { font-size: calc(12.5px * var(--fs-scale)); line-height: 1.55; }
+.vocab-example-text { font-size: calc(14.5px * var(--fs-scale)); line-height: 1.62; }
+.fc-term-big { font-size: calc(32px * var(--fs-scale)); }
+.sentence-original { font-size: calc(17.5px * var(--fs-scale)); line-height: 1.78; }
+.sentence-inline-trans { font-size: calc(13px * var(--fs-scale)); line-height: 1.62; }
+.sentence-inline-en { font-size: calc(12.5px * var(--fs-scale)); }
+body[data-exp-lang="en"] .sentence-inline-en { font-size: calc(13px * var(--fs-scale)); }
+.gloss-surface { font-size: calc(15.5px * var(--fs-scale)); }
+.gloss-meta { font-size: calc(12px * var(--fs-scale)); }
+.grammar-table { font-size: calc(13.5px * var(--fs-scale)); }
+.grammar-table th { font-size: calc(12px * var(--fs-scale)); }
+.grammar-table td { line-height: 1.6; }
+.drill-target { font-size: calc(17px * var(--fs-scale)); }
+.drill-opt span:first-child { font-size: calc(13.8px * var(--fs-scale)) !important; }
+.drill-opt span:last-child { font-size: calc(12.5px * var(--fs-scale)) !important; }
+.picker-trigger-title { font-size: calc(14.5px * var(--fs-scale)); }
+.picker-card-title { font-size: calc(13.2px * var(--fs-scale)); }
+.picker-card-sub { font-size: calc(11.5px * var(--fs-scale)); }
+
+/* Active indicator on quick density toggle */
+.icon-btn.active-pill {
+  background: var(--de-bg);
+  color: var(--de-color);
+  border-color: var(--de-border);
+}
+body[data-lang="ko"] .icon-btn.active-pill {
+  background: var(--ko-bg);
+  color: var(--ko-color);
+  border-color: var(--ko-border);
+}
+
+/* Focus / Simple View: reduce visual clutter on iPad & iPhone */
+body[data-density="focus"] .focus-hide {
+  display: none !important;
+}
+body[data-density="focus"] .vocab-card {
+  padding: 20px 18px;
+  gap: 14px;
+}
+body[data-density="focus"] .sentence-block {
+  padding: 16px 16px;
+}
+body[data-density="focus"] .card {
+  padding: 20px 18px;
+}
+@media (max-width: 1100px) {
+  body[data-density="focus"] .vocab-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  body[data-density="focus"] .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Slightly larger tap targets & breathing room on iPad / iPhone */
+@media (max-width: 1024px) {
+  .view-container {
+    padding: 16px 16px 34px;
+  }
+  .vocab-card, .card {
+    padding: 16px 15px;
+  }
+  .picker-trigger-title {
+    white-space: normal;
+    line-height: 1.35;
+  }
 }
