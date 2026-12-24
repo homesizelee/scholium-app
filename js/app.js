@@ -51,7 +51,7 @@ import {
   generateExtraExample
 } from './ai.js';
 
-const APP_VERSION = 'v5.6.0';
+const APP_VERSION = 'v5.6.1';
 
 /* ================= State ================= */
 const state = {
@@ -861,12 +861,12 @@ function renderVocab() {
       <div class="view-inner">
         ${toolbar}
         <div class="flashcard-stage">
-          <div style="display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--text-muted);">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;font-size:12.5px;color:var(--text-muted);">
             <span>カード ${state.srsIndex + 1} / ${state.srsQueue.length}</span>
-            <span>PCショートカット: Space=めくる · 1/2/3=評価 · A=音声</span>
+            <span class="desktop-only-hint">PCショートカット: Space=めくる · 1/2/3=評価 · A=音声</span>
           </div>
           <div class="flashcard-box" id="flashcardBox">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
               <div class="chip-row">
                 ${langBadge(current.language)}
                 <span class="badge ${current.category === 'musicology' ? 'badge-musicology' : 'badge-academic'}">
@@ -874,7 +874,7 @@ function renderVocab() {
                 </span>
                 ${current.pos ? `<span class="badge">${esc(current.pos)}</span>` : ''}
               </div>
-              <div style="display:flex;gap:6px;">
+              <div style="display:flex;gap:6px;flex-shrink:0;">
                 <button class="speak-btn" data-speak="${esc(current.term)}" data-speak-lang="${current.language}" data-stop-flip="1">🔊 発音</button>
                 <button class="icon-btn" data-toggle-fav="${esc(current.id)}" data-stop-flip="1">${current.favorite ? '★' : '☆'}</button>
               </div>
@@ -886,16 +886,16 @@ function renderVocab() {
                   <div class="fc-front-center">
                     <div class="fc-term-big">
                       ${esc(current.term)}
-                      ${current.hanja ? `<span class="vocab-hanja" style="font-size:20px;">(${esc(current.hanja)})</span>` : ''}
+                      ${current.hanja ? `<span class="vocab-hanja">(${esc(current.hanja)})</span>` : ''}
                     </div>
                     ${current.reading ? `<div class="vocab-reading">${esc(current.reading)}</div>` : ''}
                     <div class="fc-hint" style="margin-top:18px;">タップまたは Space で日本語・英語の解説を表示 / Tap to reveal JA + EN</div>
                   </div>
                 `
                 : `
-                  <div style="display:flex;flex-direction:column;gap:14px;">
-                    <div>
-                      <div class="vocab-term" style="font-size:24px;">
+                  <div style="display:flex;flex-direction:column;gap:14px;min-width:0;">
+                    <div style="min-width:0;">
+                      <div class="vocab-term vocab-term-lg">
                         ${esc(current.term)}
                         ${current.hanja ? `<span class="vocab-hanja">${esc(current.hanja)}</span>` : ''}
                       </div>
@@ -916,7 +916,7 @@ function renderVocab() {
                 `
             }
 
-            <div style="display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--text-muted);">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;font-size:11.5px;color:var(--text-muted);">
               <span>${current.tags?.join(' · ') || ''}</span>
               <span>習熟度: ${['未学習', '学習中', '定着中', '習得済'][current.mastery || 0]}</span>
             </div>
@@ -982,7 +982,7 @@ function renderVocab() {
 
                     ${renderVocabExamples(v)}
 
-                    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:4px;">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px;">
                       <span style="font-size:11.5px;color:var(--text-muted);">
                         ${['未学習', '学習中', '定着中', '習得済'][v.mastery || 0]}${(v.extraExamples?.length || 0) > 0 ? ` · 例文${1 + v.extraExamples.length}件` : ''}
                       </span>
@@ -1129,13 +1129,13 @@ function renderGrammar() {
         <section class="grammar-detail">
           <div class="card" style="display:flex;flex-direction:column;gap:14px;">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
-              <div>
+              <div style="min-width:0;flex:1;">
                 <div class="chip-row" style="margin-bottom:6px;">
                   ${langBadge(activeMod.language)}
                   <span class="badge">${levelLabels[activeMod.level] || activeMod.level}</span>
                   ${activeMod.sourceType === 'pdf' ? '<span class="badge badge-sage">PDF抽出</span>' : ''}
                 </div>
-                <h2 style="margin:0;font-family:var(--font-serif);font-size:21px;">${esc(activeMod.title)}</h2>
+                <h2 class="grammar-mod-title">${esc(activeMod.title)}</h2>
                 <div style="font-size:13.5px;color:var(--text-secondary);margin-top:3px;">${esc(activeMod.titleJa)} / ${esc(activeMod.titleEn)}</div>
               </div>
               <button class="btn btn-sm ${activeMod.completed ? 'btn-primary' : ''}" id="toggleGrammarDoneBtn">
@@ -1208,7 +1208,7 @@ function renderGrammar() {
                       <div class="vocab-example-box">
                         <div class="vocab-example-head">
                           <div>
-                            <div class="vocab-example-text" style="font-size:15.5px;">${esc(ex.text)}</div>
+                            <div class="vocab-example-text">${esc(ex.text)}</div>
                             ${ex.highlight ? `<div style="font-size:12px;color:var(--amber);margin-top:3px;">注目点 / Focus: ${esc(ex.highlight)}</div>` : ''}
                           </div>
                           <button class="speak-btn" data-speak="${esc(ex.text)}" data-speak-lang="${activeMod.language}">🔊 聴く</button>
@@ -1431,7 +1431,7 @@ function renderReader() {
       <div class="reader-split">
         <!-- Left: Interactive Sentences -->
         <section class="card passage-card">
-          <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
             <strong style="font-size:14px;">原典抜粋 / Original Excerpt（文をタップして右の詳細解説を表示）</strong>
             <span style="font-size:12px;color:var(--text-muted);">${sentences.length} sentences</span>
           </div>
@@ -1469,7 +1469,7 @@ function renderReader() {
             currentSentence
               ? `
                 <div class="card" style="display:flex;flex-direction:column;gap:14px;">
-                  <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
                     <span class="badge ${active.language === 'ko' ? 'badge-ko' : 'badge-de'}">SCHOLIUM · 文 ${state.selectedSentenceIdx + 1} / ${sentences.length}</span>
                     <div style="display:flex;gap:6px;">
                       <button class="icon-btn" id="prevSentBtn" ${state.selectedSentenceIdx === 0 ? 'disabled' : ''}>←</button>
@@ -1703,7 +1703,7 @@ function renderExtractedPreview() {
 
       <div class="card-subtle">
         <div style="font-weight:700;font-size:13.5px;margin-bottom:8px;">⊞ 抽出された語彙（保存する項目を選択: ${state.previewSelectedVocab.size}/${vocList.length}）</div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px;">
           ${vocList
             .map(
               (v, idx) => `

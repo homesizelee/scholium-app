@@ -1,4 +1,4 @@
-const CACHE_NAME = 'scholium-v5.6-readability-vol';
+const CACHE_NAME = 'scholium-v5.6.1-mobile-wrap';
 const ASSETS = [
   './',
   './index.html',
